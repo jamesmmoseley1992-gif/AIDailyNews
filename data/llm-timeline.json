@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:40:30.569Z",
+  "generatedAt": "2026-11-29T01:12:14.116Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -1017,7 +1017,7 @@
       "descriptionFull": true,
       "contextLength": 262144,
       "inputPerM": 0.5,
-      "outputPerM": 2.2,
+      "outputPerM": 2.15,
       "previous": null,
       "jump": "Top of the Nemotron 3 line: a 550B hybrid Transformer-Mamba MoE with 55B active parameters, built for agent orchestration, coding agents and deep research, still open.",
       "summary": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE).",
