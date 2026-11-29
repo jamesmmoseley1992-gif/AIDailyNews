@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:06:18.485Z",
+  "generatedAt": "2026-11-29T20:42:12.462Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -1406,7 +1406,7 @@
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that benefit from domain-specific customization.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.05,
+      "inputPerM": 0.07,
       "outputPerM": 0.2,
       "previous": null,
       "jump": "New small, fast member of the Nemotron 3.5 generation: 30B total with only 3B active, a 1M-token context and open weights for high-throughput agents and customised domain tasks.",
