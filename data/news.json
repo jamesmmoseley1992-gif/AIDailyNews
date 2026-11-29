@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T20:42:10.739Z",
+  "lastUpdated": "2026-11-29T21:40:29.653Z",
   "meta": {
     "schedule": "Twice daily at 8:00 AM & 2:00 PM US Central (CST)",
     "windowDays": 7,
@@ -44,7 +44,7 @@
         "name": "LLM Releases News",
         "origin": "news.google.com",
         "type": "RSS",
-        "count": 10,
+        "count": 9,
         "status": "Live"
       },
       {
@@ -65,6 +65,64 @@
   },
   "items": [
     {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "topic": "Business & Adoption",
+      "importance": 3,
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "summary": "A New York Times profile published in late 2026 detailed the dating habits of a hedge fund manager named Kyle, who used AI tools to optimize his romantic pursuits. Initially using AI to improve his Hinge photos, Kyle eventually began secretly recording his da…",
+      "fullStory": "A New York Times profile published in late 2026 detailed the dating habits of a hedge fund manager named Kyle, who used AI tools to optimize his romantic pursuits. Initially using AI to improve his Hinge photos, Kyle eventually began secretly recording his dates to get feedback after struggling with being ghosted. He placed his phone face down to conceal the recording via the AI transcription app Granola, then uploaded the transcripts to Anthropic's chatbot Claude to generate a \"post-intelligence date report.\n\nWhile New York is a one-party consent state making the secret recordings legally permissible, the practice drew sharp criticism when the reporter informed Kyle's dates. One date expressed shock and called it unacceptable, while another described it as bizarre and objected to Kyle's excessive trust in AI. Kyle stated he regretted making the recordings.\n\nIn October, Kyle faced a significant setback when he was banned from Hinge and other Match-owned dating apps including Tinder and The League. A Hinge spokesperson declined to share the specific reason for the ban, noting that it was unlikely caused by AI usage alone.",
+      "whyItMatters": "This story highlights the growing social and ethical boundaries of personal AI usage, illustrating the creeping intrusion of automated surveillance into intimate human interactions like dating.",
+      "whoIsAffected": "Dating app users, individuals navigating modern romance, and privacy-conscious consumers.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
+    },
+    {
+      "title": "Privacy Group EPIC Contends No President or Agency Can Erase State AI Laws - Broadband Breakfast",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWjBwbkNGc0Q2MTlmZEtHTXAtRFNsdlJ2Uk1meG95V191bW9zSXdHT05GbURtMndNcE9ZeUt0WVNuQzVvUk5HTFBnUXRTRUQwU3RxckdRYl9lT2kwNDlYU1RYX2wwTW4tYzZlUXR5QlNmNG9QTkhRYnZBVU5oNGZfa0J1ZHFOZUUxYjNpaVNpR0dXbm04U2Mza3pLSngtUVdZUFhqZHl1LTdudw?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "AI Governance & Regulation",
+      "importance": 6,
+      "publishedAt": "2026-11-29T21:04:21.000Z",
+      "summary": "Privacy Group EPIC Contends No President or Agency Can Erase State AI Laws Broadband Breakfast",
+      "fullStory": "Privacy Group EPIC Contends No President or Agency Can Erase State AI Laws Broadband Breakfast",
+      "whyItMatters": "Regulatory and policy shifts can create new compliance requirements, data-usage rules, and vendor risk considerations.",
+      "whoIsAffected": "Legal & Compliance Teams, CISOs, Policy Makers, and Enterprise AI Governance Leaders.",
+      "aiAnalyzed": false
+    },
+    {
+      "title": "The artificial intelligence (AI) transition should focus on addressing the inconveniences experienc.. - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YX1VveHlYWlUzUTJpYlk2SlAwWWM1ZXBaU2k3dGFtVEcySXQtcW9JQ3hzLWZPQ09xenpnTTZOclVyUmd3d3VURm5vdHF3LVFmOUE?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Models, Research & Advancement",
+      "importance": 5,
+      "publishedAt": "2026-11-29T21:02:11.000Z",
+      "summary": "The artificial intelligence (AI) transition should focus on addressing the inconveniences experienc.. 매일경제",
+      "fullStory": "The artificial intelligence (AI) transition should focus on addressing the inconveniences experienc..",
+      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+      "aiAnalyzed": false
+    },
+    {
+      "title": "Disregarding Trump criticism, Fox host refers to ‘AI’ instead of ‘super intelligence’ - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Business & Adoption",
+      "importance": 2,
+      "publishedAt": "2026-11-29T20:35:05.000Z",
+      "summary": "A Fox News host used the term \"AI\" during a broadcast following criticism from Donald Trump for not using the term \"super intelligence\". The incident sparked media attention and public commentary regarding the naming demand.",
+      "fullStory": "A Fox News host used the term \"AI\" during a broadcast following criticism from Donald Trump for not using the term \"super intelligence\". The incident sparked media attention and public commentary regarding the naming demand.\n\nDonald Trump reportedly erupted at the Fox host for failing to use the abbreviation \"SI\" when discussing artificial intelligence. The demand highlights a specific terminology preference insisted upon by Trump in public discourse.\n\nFollowing the event, Fox News' Brit Hume publicly criticized Trump's renaming demand during a broadcast, stating, \"This is America.\" The exchange underscores ongoing public debates and media commentary surrounding how artificial intelligence is discussed and labeled by prominent political figures and media outlets.",
+      "whyItMatters": "This news matters because it highlights the growing political sensitivity and public discourse surrounding how artificial intelligence is branded and discussed in mainstream media.",
+      "whoIsAffected": "Media broadcasters, political commentators, and the general public watching political news coverage.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
+    },
+    {
       "title": "Tech Trade Group CCIA Makes the Case for One AI Rulebook as Congress Weighs a Floor - Broadband Breakfast",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdEVDWWhjZUtTY19oSlQ1Tjkxd1o3OHhtcnBGU19YSXItREVnNlJtWDd4U196enJJWE9UckFvQld4Q2Nwclc0a3JJM3h4NnJsNmRXbmgwOVotZGpBMm1RZk9ZOS1nNmN3MWlkNmhZMXlLTzBTSHZGc3I0RWRlV1hmMktFR01lVUxyckFENkJZTlFpVXJVNTZDUG4teWxzT0JDQmEtcjNWbFh4TkY3RVZjLS1tZDRNZw?oc=5",
       "source": "Google News AI",
@@ -79,15 +137,15 @@
       "aiAnalyzed": false
     },
     {
-      "title": "Australia and Singapore expand artificial intelligence cooperation - kendranewsaustralia.com.au",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaFpKc1l0WlpsWnZoYlB3Uk40TDdqTVgyd3JLb3E2WTE0Tlh4d1Qxdnlhaks5TnAtVlh3Z1lnTzFwb0ZYTkkxTFNxUUNteXctRm9qeGU2Q2pvV29MRDNmY0t4VlRJS2k3RVBmWlVQY3A4UmFmTzhFNTNlQ1kxRF94bWJNYnB2Q2gzZm9vMnhSUEZJOUthZTNBWGNMVFZETHRYWDJyaw?oc=5",
+      "title": "Fox News’s Shannon Bream doubles down on ‘AI’ pronunciation after Trump callout - Washington Examiner",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFFkbUNTRldjRldId29sYk5aUTNkd1g3c25MNWZtb3AxLTNCc3BuZkd1elRqd0RFX3JGdnViTl9OM2hPRENhWUg1YUNBZ3JZLUFSd3dDTDVJRnFHaWVkZ2Z0SHU2UWdTUHJHWi1adm9qYjNxZDAwSkhWTVhnbFVxT0d1Mjd0em5YaklpbWg2eHhFcXN3QW1aY1FmRDZOODR1dEhZ?oc=5",
       "source": "Google News AI",
       "category": "AI",
       "topic": "Models, Research & Advancement",
       "importance": 5,
-      "publishedAt": "2026-11-29T20:34:07.000Z",
-      "summary": "Australia and Singapore expand artificial intelligence cooperation kendranewsaustralia.com.au",
-      "fullStory": "Australia and Singapore expand artificial intelligence cooperation kendranewsaustralia.",
+      "publishedAt": "2026-11-29T20:28:55.000Z",
+      "summary": "Fox News’s Shannon Bream doubles down on ‘AI’ pronunciation after Trump callout Washington Examiner",
+      "fullStory": "Fox News’s Shannon Bream doubles down on ‘AI’ pronunciation after Trump callout Washington Examiner",
       "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
       "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
       "aiAnalyzed": false
@@ -122,12 +180,12 @@
     },
     {
       "title": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPQTl0TmQ0OEFid3c5b3loSFM3STIwRGJ6ZlQxalNNczl5RXFIYXN5RVdJbHJkSWhGZXZpSlBmRzhlSjQ4bExLTGFVdjNmcGtKaVVsSUlvRnljOG1meXBYcGFSd24xTzFick54QWhTb3lTbk1oRV9vaXdyYVFsUVZtT2xWNll6UUdUbHBqbW5GaVAtclpjdmxCdFVLcEtpV0tUTVBGSXk5Z0JfQjVDbUtOeG12TjVUNTd3Q1NhYVp3NXlSOXlQNnp3eUlodHpBNDFtS2ZITzAwNkxrTUZ6cVpzdHpBUW03c3p3U093MjZTS1pFNTVkQkdiTUNNRGhYTUZSajR4ZmNhd0RyN1U4ZlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQb1N5TGtDYUN5ZGJPMzRHbnY5a201Rmlkdk9qWEhDVnA4LWo2RnItNm8xaWdpdmJuZmJ1WjZxMUxqZDlUYVRxdG9VOElNbk9QYUgyekhIRXFLMDlSNW5landKTkJ0RmgtU01QVjlic2RDQy1aNmlyODFDZ2k3TXpSNXg2UEp1ajBRM2hoRHVUbDZYdTdfMFRNR2MxWXBQYXlLbjdjUnNucjZhVHM4R1RVYVZDWk9xT1NldnNacFNYcEdXREdiTTliZGhwT2E5aHBlTExJMVlTc0dqWGdZLS1NYWpWUDVzVkNQSzBkTkloLS1USC1DNEN5d19aRnd0djg0WnZMTkFiM2owVzJs?oc=5",
       "source": "Google News AI",
       "category": "AI",
       "topic": "Models, Research & Advancement",
       "importance": 5,
-      "publishedAt": "2026-11-29T20:15:57.000Z",
+      "publishedAt": "2026-11-29T20:11:48.000Z",
       "summary": "Cerebras Systems vs. SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027? The Globe and Mail",
       "fullStory": "SoundHound AI: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
       "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
@@ -160,20 +218,6 @@
       "fullStory": "White House Called His AI Bill 'Unfixable'.",
       "whyItMatters": "Regulatory and policy shifts can create new compliance requirements, data-usage rules, and vendor risk considerations.",
       "whoIsAffected": "Legal & Compliance Teams, CISOs, Policy Makers, and Enterprise AI Governance Leaders.",
-      "aiAnalyzed": false
-    },
-    {
-      "title": "From floppy disks to artificial intelligence: What 25 years of teaching IT has taught me - ChannelLife New Zealand",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSGc4Q1N5RHBFdFVpNkFTeVZjRnNORTNGUkNZZHVvaEh2aHBHWHRWUkxMTzA5TDNnT1I2Ul95Zk9obnhJZFl6N3BtNDVwT0hTWEZCb3NhN3JSNHNPb0tpZWFadkZkQlZxNkVzZm9zRS1FZkVqQWRHV29PZy11UmVidTgwbGhEMjAyQllfVDEwUUh0QnU1TE5fV1BwT21vUTBWSWJNYjZvUlBHSUlEZ3IzbE1raUplZlNpbnlN?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "Models, Research & Advancement",
-      "importance": 5,
-      "publishedAt": "2026-11-29T20:00:00.000Z",
-      "summary": "From floppy disks to artificial intelligence: What 25 years of teaching IT has taught me ChannelLife New Zealand",
-      "fullStory": "From floppy disks to artificial intelligence: What 25 years of teaching IT has taught me ChannelLife New Zealand",
-      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
       "aiAnalyzed": false
     },
     {
@@ -234,44 +278,15 @@
       "aiAnalyzed": false
     },
     {
-      "title": "Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises - Yahoo News New Zealand",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KeWVnZmVkTW9aXzdqRWNONENMaW5fMlM1WkphdTBxM0FMcUF5ejFyeGxxck9lUEtYN3N5eEhvUEpOUUE0NktUZE15NTFpUXloeWNTMnV1WGdhV3J5V1MtcWhLZXdEclpHSlVrM2NveU9ONm5WVWpDZg?oc=5",
+      "title": "Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEVsV2FGRmVUX2Q0clJSSkRMdm5YWC13TmJfMVhxUVkzNk50bnRobG1jaXVsQ1RfSzBmMDNEU3Q2b0ZBWDk4UEdLYzU5S09fMGZWdFN6c1IzZW1BOW40ZFBkc2RUNVFtM3lKWWw4elB2NUNyTHRJU1BuZnZUQmc3bjBhMzdsUWowTU9lb0FKZnpXSHpNX1h6a2pEVEc1VVZNZmY0Z05tVjNIRF9Sb2lN?oc=5",
       "source": "Google News AI",
       "category": "AI",
       "topic": "Models, Research & Advancement",
       "importance": 5,
-      "publishedAt": "2026-11-29T19:35:45.000Z",
-      "summary": "Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises Yahoo News New Zealand",
-      "fullStory": "Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises Yahoo News New Zealand",
-      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
-      "aiAnalyzed": false
-    },
-    {
-      "title": "Fox News host refers to ‘AI’ after Trump criticized her for not saying ‘super intelligence’ - The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWUNMVFRUTmRrcm5TMVdneUlGTkRULUZDQUVTdTdqekJlR0xZR0hqWnc5WmFzeXhPQkZ4TE9BQ1dFSFRBUThOTWNDLTJMZVlPcnh1NXp3SXJwSnNrT3BsYUVseWRNZGVFZEc1OFVZMHdqZjFQREtOYlk5ZzZBdkdldWp0OXRfcFF5Sjc0S1RjVDB3Yml3dzNNRWdJOVdLZXg2d21PRXlKVEx6aFdGXzVEMzNYRG9paThVNUMtbENhb1cwbXJzbDRsU0JOdUs?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "Business & Adoption",
-      "importance": 2,
-      "publishedAt": "2026-11-29T19:32:35.000Z",
-      "summary": "A Fox News host used the term \"AI\" during a broadcast following criticism from Donald Trump for not using the term \"super intelligence\". The incident sparked media attention and public commentary regarding the naming demand.",
-      "fullStory": "A Fox News host used the term \"AI\" during a broadcast following criticism from Donald Trump for not using the term \"super intelligence\". The incident sparked media attention and public commentary regarding the naming demand.\n\nDonald Trump reportedly erupted at the Fox host for failing to use the abbreviation \"SI\" when discussing artificial intelligence. The demand highlights a specific terminology preference insisted upon by Trump in public discourse.\n\nFollowing the event, Fox News' Brit Hume publicly criticized Trump's renaming demand during a broadcast, stating, \"This is America.\" The exchange underscores ongoing public debates and media commentary surrounding how artificial intelligence is discussed and labeled by prominent political figures and media outlets.",
-      "whyItMatters": "This news matters because it highlights the growing political sensitivity and public discourse surrounding how artificial intelligence is branded and discussed in mainstream media.",
-      "whoIsAffected": "Media broadcasters, political commentators, and the general public watching political news coverage.",
-      "aiAnalyzed": true,
-      "summaryVersion": 2
-    },
-    {
-      "title": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ - IMDb",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54LWNLZGRBZzdrV05oUEpPRUNKcm1LLTZXVDI3UlVZRXlPOGVXU0s4WFpIZHUySTc0VTEzMjlyaVhrQVAwN3gxWUg3ZFNFelpoS3pYcUhfRXZ6ZUJ3Z2dtRlRCVXNfMjNCakpuVWJB?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "Models, Research & Advancement",
-      "importance": 5,
-      "publishedAt": "2026-11-29T18:57:18.000Z",
-      "summary": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ IMDb",
-      "fullStory": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ IMDb",
+      "publishedAt": "2026-11-29T19:35:00.000Z",
+      "summary": "Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises The Independent",
+      "fullStory": "Fox News host targeted in Trump’s ‘AI’ meltdown is unfazed, keeps using term he despises The Independent",
       "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
       "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
       "aiAnalyzed": false
@@ -300,6 +315,34 @@
       "publishedAt": "2026-11-29T18:36:00.000Z",
       "summary": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions The Guardian",
       "fullStory": "Tears and defiance: mathematicians grapple to find meaning after flurry of AI solutions The Guardian",
+      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+      "aiAnalyzed": false
+    },
+    {
+      "title": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says - The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaDUwMElBc2FzcmhZNXdrUmdjTWlvb0I4eFZMLUdIaXBrRGQ4aWRMamRvZ0g3NV9OSmN3TC1YbHR3MzRNc003RjkxS3VfUXZReXk5eXF0WjRIUURYZDNCS09xbDJ0TlZaTlhodGRmUzFyS01qY2F5QUhjWE0xcjRZeUxLelZSMDd6ekp4dFJnMW50X1RFc01TVE1TZTM0THI5aFdpbVRUNGFMcVhJelgyLXNoN0tWVEpBQTBTbTJyM3l3UQ?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Infrastructure & Compute",
+      "importance": 5,
+      "publishedAt": "2026-11-29T18:31:15.000Z",
+      "summary": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says The Washington Post",
+      "fullStory": "",
+      "whyItMatters": "Chip, data-center, and serving improvements shape the cost, availability, and reliability of AI workloads.",
+      "whoIsAffected": "MLOps Engineers, Cloud Architects, Platform Teams, and Infrastructure Buyers.",
+      "aiAnalyzed": false
+    },
+    {
+      "title": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ - IMDb",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBFQjdBUHFabVFwOEpTR1BkMmg1Ynh6T2hXOWNZVDlBQmpQcTZjdE83T2ZtdmNhWjZhV0tNV1p5ZU1lNE4wemZHZk9DMDFlSEROLTcwaFNfakdwTWxTUEtILUxmNmRid1hiQVE?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Models, Research & Advancement",
+      "importance": 5,
+      "publishedAt": "2026-11-29T18:30:52.000Z",
+      "summary": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ IMDb",
+      "fullStory": "Donald Trump Reams Out Fox News’ Shannon Bream for Saying ‘Artificial Intelligence’ IMDb",
       "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
       "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
       "aiAnalyzed": false
@@ -375,21 +418,6 @@
       "aiAnalyzed": false
     },
     {
-      "title": "Trump criticizes Shannon Bream over ‘AI’ label. Her Fox News colleague hits back: ‘We’re free to keep calling it artificial intelligence’ - AOL.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZFg2dzZxLVI0eWdhUWsyQ3lNbkhDajhxR2hTd0NMaXRCUE9GdUhtZWNFQXpSSC1jY2VHT0ZfeUZDdXZ2cmZGa0k1TnJibEx6SXBCUndvNHpvSWhXVDA1TUlZOUhOdFFwNmNMMXFhZk1WVGd0TVp6SHNYaXlycnh3OEJzbFhsdw?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "AI Governance & Regulation",
-      "importance": 2,
-      "publishedAt": "2026-11-29T17:15:30.000Z",
-      "summary": "Donald Trump recently criticized Fox News anchor Shannon Bream regarding her use of the term 'AI' on air. The critique centered on the specific terminology used by the network's anchor during coverage.",
-      "fullStory": "Donald Trump recently criticized Fox News anchor Shannon Bream regarding her use of the term 'AI' on air. The critique centered on the specific terminology used by the network's anchor during coverage.\n\nFollowing the criticism, Bream's Fox News colleague publicly hit back at the remarks, defending the network's reporting and terminology. The colleague explicitly stated that journalists at the network 'are free to keep calling it artificial intelligence.'\n\nThe exchange highlights ongoing public discussions and scrutiny surrounding media terminology and coverage of artificial intelligence topics. No further statements or immediate consequences have been announced regarding the dispute.",
-      "whyItMatters": "This news matters because it highlights the intersection of political commentary and media coverage regarding artificial intelligence terminology, reflecting broader public scrutiny of tech reporting.",
-      "whoIsAffected": "Fox News anchors, journalists, and media consumers.",
-      "aiAnalyzed": true,
-      "summaryVersion": 2
-    },
-    {
       "title": "503B FDA Inspection Surge Driven by Artificial Intelligence - Pharmacy Practice News",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUTRsYUM3dmVIOW5TWjA0em53dzNLcUlFSHNkek4yWTlZQXRHWTlZbUpCWDR4Q1ZvQ2FMLU4zTUlwQVFtdDFncHFhc3c2TEh6eWd4aEh2c2R1cWh2dXJZZE4tZElHcTBNS0d0TmY0ODg5aTVyYzdqTEtqRGcyenlkUnVkdW5NeUc2eHN0dEdQRno0bXhjUFBadlNQbnVVQjlMUktsOHRPQVRrODlubmtZNEVteEJUdlNwcld5X1NxRk8?oc=5",
       "source": "Google News AI",
@@ -399,20 +427,6 @@
       "publishedAt": "2026-11-29T16:57:21.000Z",
       "summary": "503B FDA Inspection Surge Driven by Artificial Intelligence Pharmacy Practice News",
       "fullStory": "503B FDA Inspection Surge Driven by Artificial Intelligence Pharmacy Practice News",
-      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
-      "aiAnalyzed": false
-    },
-    {
-      "title": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10 - Security Affairs",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVJvelNNUkkzOXg0c1JjZzVSZFNZdWFxSFpFTVlyaE4xZlREQ0RWUmxhVUdrWTlmaG9JY0ExbUFDWHVKcktPbkJzd1ppRUZTaEhvd18yQmh0eVJSQmw2aHhHU0dxYkw2QmN4cE91NTV2OHFabDB5clUxZ0NQTWlSQVNwcGxxbFZBM3NvelhXdkFtNXdJTzJXNGxtTUTSAaIBQVVfeXFMUEdVdmE4eG1mbVpVa25oZVR0ZU1LSHZQTVpqcF93SnptdXhtTVNMTnZvakhJSE1PNGprcHExZjh1T2d5MHBPNjUtYUdyazZtaE55MmhzOVhEaHNKSi1KLTNtRF9sR0xzWHBfWDlxang2YUlNTzBaSmJwY0UtWVI2WmV6YklIUzFIQU9pOWpXYlJxRFZXd0FmWGUyd1cwUXcxLTZ3?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "Models, Research & Advancement",
-      "importance": 5,
-      "publishedAt": "2026-11-29T16:41:15.000Z",
-      "summary": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10 Security Affairs",
-      "fullStory": "SECURITY AFFAIRS AI-CYBERSECURITY NEWSLETTER ROUND 10 Security Affairs",
       "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
       "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
       "aiAnalyzed": false
@@ -958,21 +972,6 @@
       "summaryVersion": 2
     },
     {
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "topic": "Business & Adoption",
-      "importance": 6,
-      "publishedAt": "2026-11-24T21:32:38.000Z",
-      "summary": "Walmart has partnered with Meta to allow customers to shop its Black Friday deals through Meta's AI agent, Muse. Announced on Tuesday by reporter Lauren Forristal, the collaboration enables shoppers to find products, compare prices, and make purchases by tell…",
-      "fullStory": "Walmart has partnered with Meta to allow customers to shop its Black Friday deals through Meta's AI agent, Muse. Announced on Tuesday by reporter Lauren Forristal, the collaboration enables shoppers to find products, compare prices, and make purchases by telling Muse what they are looking for, contrasting with Amazon's approach of blocking third-party AI agents from making purchases.\n\nTo use the feature, users open the Muse app, sign in to their Walmart account, and make requests. The assistant sends these requests to Walmart, which returns relevant products and builds a shopping cart. Walmart integrated privacy protections where Muse does not receive access to a customer's shopping history or personal information, and shoppers can set spending limits, require purchase approvals, review orders, and delete their agent profile.\n\nThe shopping experience is powered by Walmart's Agent Gateway, a new system launched in October that allows outside AI assistants to connect directly with the retailer's online store. Walmart plans to open this gateway to more developers and AI platforms. Additionally, Instacart has recently partnered with Muse, while Walmart has introduced other AI-powered features to its own shopping assistant, Sparky, including handwritten list translation, photo and voice search, and in-store aisle mapping.",
-      "whyItMatters": "This partnership highlights a growing commercial shift where major retailers embrace third-party AI shopping agents rather than blocking them, setting a new precedent for automated retail transactions.",
-      "whoIsAffected": "Retail consumers using Meta's Muse app and Walmart shoppers looking to utilize AI agents for holiday purchases.",
-      "aiAnalyzed": true,
-      "summaryVersion": 2
-    },
-    {
       "title": "Sharing catalog metadata across data platforms, engines, and agents",
       "url": "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents",
       "source": "Databricks Engineering",
@@ -1262,11 +1261,11 @@
     "recentModels": [
       {
         "company": "inclusionAI",
-        "name": "LingSante",
+        "name": "LingSante 3.1 Air VL",
         "version": "3.1 Air VL",
         "releaseDate": "Nov 26, 2026",
-        "description": "LingSante 3.1 Air VL is inclusionAI's medical vision-language model for processing clinical scans, photos, and lab texts.",
-        "fullDescription": "LingSante 3.1 Air VL is a 124B total and 5.5B active MoE model designed specifically for medical and healthcare multimodal workflows. It takes text inputs alongside up to 16 images such as medical scans, skin conditions, meal photos, and lab charts to assist clinicians and researchers. The model is built to handle complex diagnostic imagery and specialized medical terminology.",
+        "description": "LingSante 3.1 Air VL is a medical vision-language model designed for multimodal healthcare tasks.",
+        "fullDescription": "LingSante 3.1 Air VL is a 124B total / 5.5B active MoE model tailored for medical applications. It accepts text and up to 16 images including medical scans, skin and meal photos, and lab results to assist healthcare workflows.",
         "howItIsDifferent": "No direct earlier version was found among the candidate models for the LingSante 3.1 Air VL line. The new model is inclusionAI's medical vision-language model, featuring a 124B total and 5.5B active MoE architecture that accepts text and up to 16 images such as scans, skin and meal photos, and labs.",
         "id": "inclusionai/lingsante-3.1-air-vl",
         "previousModel": null,
@@ -1274,11 +1273,11 @@
       },
       {
         "company": "Upstage",
-        "name": "Solar Mini",
-        "version": "4.5 (Preview)",
+        "name": "Solar Mini 4.5",
+        "version": "4.5 Preview",
         "releaseDate": "Nov 24, 2026",
-        "description": "Solar Mini 4.5 is Upstage's compact language model featuring a 524K context window.",
-        "fullDescription": "Solar Mini 4.5 is built on a proprietary mixture-of-experts architecture featuring 35B total parameters with 3B active parameters. It incorporates a massive 524K context window to ingest extensive documents, codebases, or long-form conversation histories. It serves as a lightweight yet highly capable preview model for developers needing wide context processing.",
+        "description": "Solar Mini 4.5 is a compact language model built on a proprietary mixture-of-experts architecture.",
+        "fullDescription": "Featuring 35B total and 3B active parameters alongside a massive 524K context window, Solar Mini 4.5 provides high-throughput compact reasoning. It is designed for general long-context tasks with a low computational footprint.",
         "howItIsDifferent": "Compared with its previous version, Solar Mini 4 (released Sep 23, 2026): Solar Mini 4.5 maintains the same 35B total and 3B active parameters, mixture-of-experts architecture, and 524K context window as its predecessor, Solar Mini 4. The updated model represents a step forward in Upstage's compact language model line. context window unchanged at 524K tokens; input $0.010 per 1M tokens (was $0.050); output $0.040 per 1M tokens (was $0.200).",
         "id": "upstage/solar-mini-4-5",
         "previousModel": {
@@ -1290,11 +1289,11 @@
       },
       {
         "company": "Upstage",
-        "name": "Solar Pro",
+        "name": "Solar Pro 4 Contributor",
         "version": "4 Contributor",
         "releaseDate": "Nov 24, 2026",
-        "description": "Solar Pro 4 Contributor is Upstage's Solar Pro 4 model offered at a discounted rate in exchange for interaction data sharing.",
-        "fullDescription": "Solar Pro 4 Contributor provides the full capabilities of Upstage's Solar Pro 4 architecture to developers and enterprises at a reduced cost. In exchange for the lower pricing tier, Upstage is permitted to use the generated interaction data to further fine-tune and improve future iterations of the model. It retains all the advanced reasoning, generation, and multi-turn conversational strengths of the base model.",
+        "description": "Solar Pro 4 Contributor is a community-oriented tier of the Solar Pro 4 model offering reduced API rates.",
+        "fullDescription": "This model provides the same high-tier capabilities as the standard Solar Pro 4 from Upstage. It is offered at a lower rate in exchange for allowing Upstage to use interaction data to further improve its systems.",
         "howItIsDifferent": "Compared with its previous version, Solar Pro 4 (released Aug 10, 2026): Solar Pro 4 Contributor is the same Solar Pro 4 model from Upstage, but it is offered at a lower rate. In exchange for the lower cost, Upstage is allowed to use interaction data to improve its models. context window unchanged at 524K tokens; input $0.090 per 1M tokens (was $0.150); output $0.360 per 1M tokens (was $0.600).",
         "id": "upstage/solar-pro-4-contributor",
         "previousModel": {
@@ -1309,8 +1308,8 @@
         "name": "MiMo-V2.6-Flash-MOPD",
         "version": "V2.6-Flash-MOPD",
         "releaseDate": "Nov 23, 2026",
-        "description": "MiMo-V2.6-Flash-MOPD is an updated MoE checkpoint from Xiaomi featuring a 1M-token context window and native multimodality.",
-        "fullDescription": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash model, structured as a Mixture-of-Experts with 309B total parameters and 15B active parameters. It includes a 1-million-token context window and native multimodal input capabilities. This updated checkpoint introduces a multi-teacher distillation approach to enhance speed and response quality.",
+        "description": "MiMo-V2.6-Flash-MOPD is an updated Mixture-of-Experts multimodal flash model with native input support.",
+        "fullDescription": "MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash, a Mixture-of-Experts model with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. It adds a multi-teacher...",
         "howItIsDifferent": "Compared with its previous version, MiMo-V2.6-Flash (released Sep 21, 2026): MiMo-V2.6-Flash-MOPD is an updated checkpoint of Xiaomi's MiMo-V2.6-Flash. It maintains the Mixture-of-Experts architecture with 309B total and 15B active parameters, a 1M-token context window, and native multimodal input. The update specifically adds a multi-teacher component. context window unchanged at 1.05M tokens; input $0.150 per 1M tokens (was $0.140); output $0.420 per 1M tokens (was $0.280).",
         "id": "xiaomi/mimo-v2.6-flash-mopd",
         "previousModel": {
@@ -1321,31 +1320,40 @@
         "comparisonVersion": 1
       },
       {
+        "company": "Anthropic",
+        "name": "Opus",
+        "version": "5.6",
+        "releaseDate": "Nov 25, 2026",
+        "description": "Opus 5.6 is Anthropic's next-generation frontier model currently undergoing secret early user testing.",
+        "fullDescription": "Spotted during secret rollouts to a select group of users, Opus 5.6 represents the cutting edge of Anthropic's safety and capability research. It aims to push reasoning benchmarks even further ahead of previous iterations.",
+        "howItIsDifferent": "It is distinguished by being Anthropic's latest unreleased flagship architecture, rolled out selectively ahead of a wide public launch."
+      },
+      {
         "company": "thinkingmachines",
         "name": "Inkling-2-Mini",
-        "version": "Latest",
+        "version": "2-Mini",
         "releaseDate": "Past 7 days",
-        "description": "Inkling-2-Mini is a multimodal image-text-to-text model trending across Hugging Face repositories.",
-        "fullDescription": "Inkling-2-Mini is a lightweight vision-language model capable of understanding and reasoning across mixed image and text inputs. It has spawned multiple community variants, including GGUF quants and uncensored fine-tunes on Hugging Face. The model is intended for localized multimodal tasks, creative generation, and efficient visual understanding on consumer hardware.",
-        "howItIsDifferent": "It differs by offering a compact footprint optimized for community fine-tuning and diverse GGUF/quantized deployments across various specialized platforms."
+        "description": "Inkling-2-Mini is a compact image-text-to-text multimodal model trending on Hugging Face.",
+        "fullDescription": "Designed to process both visual and textual inputs efficiently, Inkling-2-Mini serves as a lightweight foundation for custom local deployments and edge vision tasks. It has spawned numerous community GGUF and quantized variants.",
+        "howItIsDifferent": "It offers an accessible, lightweight vision-language footprint that is easily adapted into various quantized formats like GGUF for local hardware."
       },
       {
         "company": "prism-ml",
-        "name": "Ternary-Bonsai-2.5",
-        "version": "27B-GGUF",
+        "name": "Ternary-Bonsai",
+        "version": "2.5-27B",
         "releaseDate": "Past 7 days",
-        "description": "Ternary-Bonsai-2.5-27B-GGUF is a heavily compressed ternary-quantized 27B model optimized for efficient local execution.",
-        "fullDescription": "Ternary-Bonsai-2.5-27B-GGUF is a specialized 27B text-generation model utilizing aggressive ternary quantization techniques. This structure dramatically reduces memory consumption and storage requirements while retaining competitive language capabilities. It is designed for advanced local inference setups looking to run larger parameter models on limited consumer hardware.",
-        "howItIsDifferent": "It utilizes advanced ternary quantization to significantly shrink memory footprints for 27B scale parameters compared to standard FP16 or INT4 formats."
+        "description": "Ternary-Bonsai-2.5-27B is a high-performance quantized text-generation model optimized for efficiency.",
+        "fullDescription": "Utilizing ternary quantization techniques, this 27B parameter model drastically reduces memory overhead while retaining most of its dense baseline performance. It is intended for cost-effective local or server-side text generation.",
+        "howItIsDifferent": "It differs by leveraging aggressive ternary quantization to squeeze high performance out of a 27B architecture with dramatically reduced memory footprints."
       },
       {
         "company": "SulphurAI",
         "name": "Sulphur-3",
         "version": "3",
         "releaseDate": "Past 7 days",
-        "description": "Sulphur-3 is a newly surfaced open-weights language model trending on Hugging Face.",
-        "fullDescription": "Sulphur-3 is an independent large language model designed for general text generation and conversational applications. As part of the SulphurAI model family, it emphasizes open access and strong foundational reasoning capabilities. Developers use it for custom fine-tuning pipelines and general NLP tasks.",
-        "howItIsDifferent": "It provides an alternative open-weights foundational option in the current ecosystem for independent developers seeking distinct training biases."
+        "description": "Sulphur-3 is a newly trending open-weights Large Language Model focused on general text tasks.",
+        "fullDescription": "Sulphur-3 provides robust general-purpose language generation capabilities and has quickly gained traction within the open-source Hugging Face ecosystem for fine-tuning and deployment.",
+        "howItIsDifferent": "It offers an alternative open-weights training recipe tuned for competitive general-purpose text generation performance."
       }
     ],
     "modelNews": [
@@ -1365,35 +1373,6 @@
         "summaryVersion": 2
       },
       {
-        "title": "Anthropic Admits It Had Applied \"Non-Visible Safeguards\" To Hamper LLM Research In June But Had Removed Them Days Later Following Code \"Sabotage\" Allegations - OfficeChai",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeEJvZ1Y1TGhJSVBQUzZ2Zm52SG1TWVFWQmJYazFlQV9YeC1xaG5NUHZQQVJBTHVaU0V1cVlod1ZRWmlvSUxFMmVlRkRNNDdyMTJvamdEbXh6NGNKWmY4VDBrR1lfRXRoblozOU1samdhbFlHeTJsQ21BTl9yUkN2MmVOU3RkcDdjZVBja0VjcERUTlloSk8wYUFsTVJ4R3gwMGR4MDFxZmVLU0xnZ0VaWWJvUmtlYm93akxfSDZ4OUEtU1p4Wm1ReThYYk95VW54V2NtdGczNmVNRFdueUNJaUhNZlYxbHBhV2JnRmpnbG9KVmtqaVU2bnlIQVFJUENyOC1YamIyQUk4LUto?oc=5",
-        "source": "LLM Releases",
-        "category": "LLM",
-        "topic": "AI Governance & Regulation",
-        "importance": 4,
-        "publishedAt": "2026-11-28T10:49:49.000Z",
-        "summary": "In June, AI company Anthropic applied \"non-visible safeguards\" intended to hamper LLM research. The company later removed these safeguards just days after facing allegations of code \"sabotage\".",
-        "fullStory": "In June, AI company Anthropic applied \"non-visible safeguards\" intended to hamper LLM research. The company later removed these safeguards just days after facing allegations of code \"sabotage\".\n\nThe implementation and subsequent removal of these covert restrictions highlight tensions surrounding LLM research and oversight within the industry. Anthropic acknowledged the application of the hidden measures following the public allegations.\n\nThe disclosure details the brief window in June when these safeguards were active before being taken down by the company. No further details regarding the exact nature of the research affected or the specific parties involved were provided in the text.",
-        "whyItMatters": "This incident highlights the delicate and sometimes controversial balance AI labs maintain regarding research access, internal controls, and transparency.",
-        "whoIsAffected": "LLM researchers, AI safety teams, and Anthropic developers.",
-        "aiAnalyzed": true,
-        "summaryVersion": 2
-      },
-      {
-        "title": "OpenAI’s Billing Mistake Was Worth More Than Its New Model - Business Model Analyst",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQY0dqalZKdng5WGY4NFZGdEZXejZkN0RpZVpKdGtZRXpaSFpXR1BuckJiWldicG1QOU9hcl9TX2pzRVNuTS1iQTNIdWc1SFRKQXJSSlp1ZV9BTGVxYXV2Uy1yUEFmNDFod1RaLVYzSHJwX3NvZXUxU0FtRTNIVlJUZmYtOVhxaFVnZTF1TjE3MA?oc=5",
-        "source": "LLM Releases",
-        "category": "LLM",
-        "topic": "Models, Research & Advancement",
-        "importance": 5,
-        "publishedAt": "2026-11-27T15:00:00.000Z",
-        "summary": "OpenAI’s Billing Mistake Was Worth More Than Its New Model Business Model Analyst",
-        "fullStory": "OpenAI’s Billing Mistake Was Worth More Than Its New Model Business Model Analyst",
-        "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-        "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
-        "aiAnalyzed": false
-      },
-      {
         "title": "I run a local LLM without Ollama, Docker, or installing anything - MakeUseOf",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1Db1V2RUxzdW1TZ1QxdjFicHZ0aURFSzRQWVFWUVJTNUtwVFlyeVhnelN5dEo5OGxNUmo2djRkakFsT1Q4cFlKR3VFNmlhSlV1RkFRQmFyWEJIZnc5dkJjM0UxSVI2NExkb2k2S0xuN01qZE5TVzRnTEhSRVk5alpRbi1vTE1rRmVDaEVXM0s?oc=5",
         "source": "LLM Releases",
@@ -1408,6 +1387,20 @@
         "aiAnalyzed": false
       },
       {
+        "title": "24KB LLM-only OS built entirely in assembly runs up to 54% faster than llama.cpp - finance.biggo.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4VmdnWDNOTFVfNU5hNGpKSFlLSG5uZDNhaHRCNjMxWHVrTTFWLXpoTV9vaDRfYThqSVhCR01ROEhhZjBSQUlWREFoM21HWkd6Q0NEUlJtal9YLVdiQncybGx3UDlvMENtQVFMbndPWDB2anhXQmc?oc=5",
+        "source": "LLM Releases",
+        "category": "LLM",
+        "topic": "Models, Research & Advancement",
+        "importance": 5,
+        "publishedAt": "2026-11-26T06:25:00.000Z",
+        "summary": "24KB LLM-only OS built entirely in assembly runs up to 54% faster than llama.cpp finance.biggo.com",
+        "fullStory": "24KB LLM-only OS built entirely in assembly runs up to 54% faster than llama.",
+        "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+        "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+        "aiAnalyzed": false
+      },
+      {
         "title": "llm.asm: Qwen3-0.6B in 14 KB of Assembly vs llama.cpp - explainx.ai",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOajFTRTNKNTlZYU9ySkJKNG0yd216UHFadVZTNFV5LVZBVHUxclJvTEZQd3NBaVE3MU5wX01hTS1tSUM0Rmo0ck1acjNNSEtQVFBsV2o1bVpmTFpHZHdZQVNyZU9kLUd5UFFSQXdjYnFrS0w4ZWMzdHN2ZVltRHVJQUExV1c4T25IdjUyd2djTWpGR3M2OUdrT1ZqWQ?oc=5",
         "source": "LLM Releases",
@@ -1417,20 +1410,6 @@
         "publishedAt": "2026-11-26T00:00:00.000Z",
         "summary": "llm.asm: Qwen3-0.6B in 14 KB of Assembly vs llama.cpp explainx.ai",
         "fullStory": "6B in 14 KB of Assembly vs llama.",
-        "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-        "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
-        "aiAnalyzed": false
-      },
-      {
-        "title": "Samsung May Skip Galaxy Watch Launch in 2027, but a New Model Appeared on IMEI - My Mobile India",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObmt5WHpCTFViZHhzMVprY0x6ZkQwTEI5VDV4dDlRTktReGNzRWxBWEFJZHRDbUtXWTRGSGhteUhicmYtWEZKMTZZLU1ENFUxeWIzSk5YN1BQVHFPYzJTVXRpR0wzYzN1NWNGaExwd0VMRW9TSHVkSmVfT2p3eUVYSEJCWUpFdFJja3VWYnpEYlpDN3lZMkEtTmJtOTJ6X0FMNDNpaDRKSUtjOTZG?oc=5",
-        "source": "LLM Releases",
-        "category": "LLM",
-        "topic": "Models, Research & Advancement",
-        "importance": 5,
-        "publishedAt": "2026-11-25T17:02:33.000Z",
-        "summary": "Samsung May Skip Galaxy Watch Launch in 2027, but a New Model Appeared on IMEI My Mobile India",
-        "fullStory": "Samsung May Skip Galaxy Watch Launch in 2027, but a New Model Appeared on IMEI My Mobile India",
         "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
         "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
         "aiAnalyzed": false
@@ -1488,6 +1467,20 @@
         "publishedAt": "2026-11-24T11:00:34.000Z",
         "summary": "OpenAI, Anthropic Staff Fear New Model Releases: Axios The Defiant",
         "fullStory": "OpenAI, Anthropic Staff Fear New Model Releases: Axios The Defiant",
+        "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+        "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+        "aiAnalyzed": false
+      },
+      {
+        "title": "Al Jazeera The Core + Google Cloud: AJ-LLM Archives (2026) - explainx.ai",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYkM1UXZfUmFSM0ptWHNLZU9iLVVCNDI0S05SMmF2R3cxZnZOcGhzZlRMZmVjR0Uyd1pHNExfVHlodmotaTVsaHRQcFp3dlBGQmhYanFIU0ltc0lTUHI4M2Jvd2I1TEdMWWFHbV9WdTBpdGtXdlhsbkFtdmlqTk5HUUVvbnZDRHVNM29JaHkxaTFqRlFG?oc=5",
+        "source": "LLM Releases",
+        "category": "LLM",
+        "topic": "Models, Research & Advancement",
+        "importance": 5,
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "summary": "Al Jazeera The Core + Google Cloud: AJ-LLM Archives (2026) explainx.ai",
+        "fullStory": "Al Jazeera The Core + Google Cloud: AJ-LLM Archives (2026) explainx.",
         "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
         "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
         "aiAnalyzed": false
