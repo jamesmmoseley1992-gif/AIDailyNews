@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:06:29.132Z",
+  "generatedAt": "2026-11-30T20:42:44.791Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -694,8 +694,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.843,
-      "outputPerM": 1.539,
+      "inputPerM": 0.686,
+      "outputPerM": 1.557,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -711,11 +711,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.843
+          "to": 0.686
         },
         "output": {
           "from": 0.38,
-          "to": 1.539
+          "to": 1.557
         }
       }
     },
@@ -1438,11 +1438,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.843,
+          "from": 0.686,
           "to": 0.1
         },
         "output": {
-          "from": 1.539,
+          "from": 1.557,
           "to": 5
         }
       }
