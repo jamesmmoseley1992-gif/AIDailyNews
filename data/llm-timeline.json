@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:21:57.808Z",
+  "generatedAt": "2026-12-01T14:06:36.801Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -49,22 +49,6 @@
     }
   ],
   "models": [
-    {
-      "id": "deepseek/deepseek-v3.2",
-      "provider": "deepseek",
-      "line": "chat",
-      "name": "DeepSeek V3.2",
-      "releaseDate": "2025-12-01",
-      "description": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance. It introduces DeepSeek Sparse Attention (DSA), a fine-grained sparse attention mechanism that reduces training and inference cost while preserving quality in long-context scenarios. A scalable reinforcement learning post-training framework further improves reasoning, with reported performance in the GPT-5 class, and the model has demonstrated gold-medal results on the 2025 IMO and IOI. V3.2 also uses a large-scale agentic task synthesis pipeline to better integrate reasoning into tool-use settings, boosting compliance and generalization in interactive environments.\n\nUsers can control the reasoning behaviour with the `reasoning` `enabled` boolean. [Learn more in our docs](https://openrouter.ai/docs/use-cases/reasoning-tokens#enable-reasoning-with-default-config)",
-      "descriptionFull": true,
-      "contextLength": 163840,
-      "inputPerM": 0.26,
-      "outputPerM": 0.38,
-      "previous": null,
-      "jump": "Debut of this window for DeepSeek. Adds DeepSeek Sparse Attention to cut long-context cost, plus RL post-training that reaches GPT-5-class reasoning and gold-medal IMO/IOI results, at roughly $0.26/$0.38 per million tokens.",
-      "summary": "DeepSeek-V3.2 is a large language model designed to harmonize high computational efficiency with strong reasoning and agentic tool-use performance.",
-      "deltas": null
-    },
     {
       "id": "mistralai/mistral-large-2512",
       "provider": "mistralai",
@@ -192,28 +176,10 @@
       "contextLength": 1048576,
       "inputPerM": 0.5,
       "outputPerM": 3,
-      "previous": {
-        "id": "google/gemini-2.5-flash",
-        "name": "Gemini 2.5 Flash",
-        "releaseDate": "2025-06-17"
-      },
+      "previous": null,
       "jump": "Near-Pro reasoning and tool use at much lower latency than larger Gemini models, with broad quality gains over Gemini 2.5 Flash in reasoning, multimodal understanding and reliability. Adds selectable thinking levels, and costs more at $0.50/$3.00 per million (up from $0.30/$2.50).",
       "summary": "Gemini 3 Flash Preview is a high speed, high value thinking model designed for agentic workflows, multi turn chat, and coding assistance.",
-      "deltas": {
-        "daysSince": 183,
-        "context": {
-          "from": 1048576,
-          "to": 1048576
-        },
-        "input": {
-          "from": 0.3,
-          "to": 0.5
-        },
-        "output": {
-          "from": 2.5,
-          "to": 3
-        }
-      }
+      "deltas": null
     },
     {
       "id": "anthropic/claude-opus-4.6",
@@ -327,14 +293,14 @@
       "inputPerM": 2,
       "outputPerM": 12,
       "previous": {
-        "id": "google/gemini-2.5-pro",
-        "name": "Gemini 2.5 Pro",
-        "releaseDate": "2025-06-17"
+        "id": "google/gemini-2.5-pro-preview",
+        "name": "Gemini 2.5 Pro Preview 06-05",
+        "releaseDate": "2025-06-05"
       },
       "jump": "Measurable gains on software-engineering benchmarks, more reliable autonomous task execution (finance and spreadsheet work) and better token efficiency, plus a new medium thinking level. Price rises from $1.25/$10 (Gemini 2.5 Pro) to $2/$12 per million. Note: the Gemini 3 Pro preview is no longer in the catalog, so the comparison is with 2.5 Pro.",
       "summary": "Gemini 3.1 Pro Preview is Google’s frontier reasoning model, delivering enhanced software engineering performance, improved agentic reliability, and more efficient token usage across complex workflows.",
       "deltas": {
-        "daysSince": 247,
+        "daysSince": 259,
         "context": {
           "from": 1048576,
           "to": 1048576
@@ -694,8 +660,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.888,
-      "outputPerM": 1.508,
+      "inputPerM": 0.857,
+      "outputPerM": 1.523,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -711,11 +677,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.888
+          "to": 0.857
         },
         "output": {
           "from": 0.38,
-          "to": 1.508
+          "to": 1.523
         }
       }
     },
@@ -1438,11 +1404,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.888,
+          "from": 0.857,
           "to": 0.111
         },
         "output": {
-          "from": 1.508,
+          "from": 1.523,
           "to": 4.3
         }
       }
@@ -2068,8 +2034,8 @@
       "description": "Gemini 4 Argon is Google's flagship reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, and autonomous multi-step agents. Google trained it to keep context across long, multi-step tasks and to turn long documents mixing text, tables, charts and images into a single grounded output. It leads the Vals Index across finance, legal, coding and tax work, and supports long decode of up to 1M output tokens in a single response.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 4,
+      "outputPerM": 20,
       "previous": {
         "id": "google/gemini-3.1-pro-preview",
         "name": "Gemini 3.1 Pro Preview",
@@ -2085,11 +2051,11 @@
         },
         "input": {
           "from": 2,
-          "to": 2
+          "to": 4
         },
         "output": {
           "from": 12,
-          "to": 10
+          "to": 20
         }
       }
     },
@@ -2288,8 +2254,8 @@
       "description": "Gemini 4 Carbon is a frontier Gemini 4 model from Google for coding, agentic and complex reasoning work. It takes text, image, audio, video and file input, supports long decode of up to 1M output tokens through continuation, and controls thinking depth with low, medium and high reasoning effort.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 2,
-      "outputPerM": 10,
+      "inputPerM": 4,
+      "outputPerM": 20,
       "previous": {
         "id": "google/gemini-4-argon",
         "name": "Gemini 4 Argon",
@@ -2304,12 +2270,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 2,
-          "to": 2
+          "from": 4,
+          "to": 4
         },
         "output": {
-          "from": 10,
-          "to": 10
+          "from": 20,
+          "to": 20
         }
       }
     },
@@ -2338,11 +2304,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 2,
+          "from": 4,
           "to": 1.5
         },
         "output": {
-          "from": 10,
+          "from": 20,
           "to": 7.5
         }
       }
