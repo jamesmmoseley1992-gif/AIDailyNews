@@ -489,6 +489,127 @@ async function fetchTrendingModels() {
   }
 }
 
+// ---------- Open-weight / local models (Hugging Face) ----------
+// Labs whose new Hugging Face repositories count as releases. Add or remove organization IDs here.
+const OPEN_WEIGHT_LABS = [
+  'meta-llama', 'Qwen', 'deepseek-ai', 'mistralai', 'google', 'openai', 'microsoft', 'nvidia',
+  'ibm-granite', 'allenai', 'zai-org', 'moonshotai', 'MiniMaxAI', 'CohereLabs', 'HuggingFaceTB',
+  'LiquidAI', 'tencent', 'baidu', 'XiaomiMiMo', 'stepfun-ai', 'inclusionAI', 'amazon', 'apple',
+  'tiiuae', 'ai21labs', 'NousResearch', 'arcee-ai', 'xai-org', 'thinkingmachines'
+];
+const LLM_TAGS = new Set(['text-generation', 'image-text-to-text', 'any-to-any']);
+// Re-packagings of an existing model (quantizations, format conversions, add-ons) are not new releases.
+const REPACK_NAME = /[-_.](gguf|ggml|mlx|awq|gptq|exl2|onnx|openvino|fp8|nvfp4|bnb|int[48]|\d+bit|qat|lora|adapter)(?=$|[-_.])/i;
+const REPACK_TAG = /^(gguf|base_model:(quantized|adapter|merge):.*)$/;
+const SIZE_TOKEN = /(^|[-_])(\d+(?:\.\d+)?[bm])(?=$|[-_])/gi;
+
+let hfCatalog = []; // every model seen from the labs above, used to find each new model's previous version
+
+// One release often ships as several repositories (sizes, base/instruct, training stages).
+const familyName = (repo) =>
+  repo
+    .replace(SIZE_TOKEN, '$1')
+    .replace(/[-_](stage\d+|base|instruct|it|chat|preview)(?=$|[-_])/gi, '')
+    .replace(/[-_]{2,}/g, '-')
+    .replace(/^[-_]+|[-_]+$/g, '');
+
+async function hfJson(url) {
+  const res = await fetch(url, { headers: { 'User-Agent': 'ai-databricks-daily-bot/1.0' }, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return res.json();
+}
+
+async function fetchModelCard(id) {
+  try {
+    const res = await fetch(`https://huggingface.co/${id}/raw/main/README.md`, {
+      headers: { 'User-Agent': 'ai-databricks-daily-bot/1.0' },
+      signal: AbortSignal.timeout(10000)
+    });
+    if (!res.ok) return '';
+    const text = (await res.text())
+      .replace(/^---\r?\n[\s\S]*?\r?\n---/, '')
+      .replace(/```[\s\S]*?```/g, '')
+      .replace(/<!--[\s\S]*?-->/g, '')
+      .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+      .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1');
+    const paragraphs = text
+      .split(/\r?\n\s*\r?\n/)
+      .map((p) => p.trim())
+      .filter((p) => !/^(#|\||[-*] |>)/.test(p))
+      .map((p) => stripHtml(p).replace(/\*\*|__|`/g, ''))
+      .filter((p) => p.length > 80 && /[.!?]/.test(p));
+    return truncate(paragraphs.slice(0, 2).join(' '), 900);
+  } catch {
+    return '';
+  }
+}
+
+async function fetchOpenWeightModels(trendingModels) {
+  const cutoffMs = Date.now() - DAYS_BACK * 24 * 60 * 60 * 1000;
+  const results = await Promise.allSettled(
+    OPEN_WEIGHT_LABS.map((lab) =>
+      hfJson(`https://huggingface.co/api/models?author=${lab}&sort=createdAt&direction=-1&limit=100&full=true`)
+    )
+  );
+  const failed = results.filter((r) => r.status === 'rejected').length;
+  if (failed) console.warn(`Warning: ${failed} of ${OPEN_WEIGHT_LABS.length} Hugging Face lab lookups failed.`);
+  const repos = results.flatMap((r) => (r.status === 'fulfilled' ? r.value : []));
+
+  // Trending repositories from other publishers count too, if they were really created inside the window.
+  const known = new Set(repos.map((r) => r.id));
+  const extra = await Promise.allSettled(
+    trendingModels.filter((m) => !known.has(m.id)).map((m) => hfJson(`https://huggingface.co/api/models/${m.id}`))
+  );
+  repos.push(...extra.flatMap((r) => (r.status === 'fulfilled' ? [r.value] : [])));
+
+  hfCatalog = repos
+    .filter((r) => {
+      const tags = r.tags || [];
+      return (
+        r.id && !r.private && LLM_TAGS.has(r.pipeline_tag) &&
+        !REPACK_NAME.test(r.id.split('/')[1] || '') && !tags.some((t) => REPACK_TAG.test(t))
+      );
+    })
+    .map((r) => ({
+      id: r.id,
+      name: r.id.split('/')[1],
+      created: Math.floor(Date.parse(r.createdAt) / 1000),
+      description: '',
+      likes: r.likes || 0,
+      license: ((r.tags || []).find((t) => t.startsWith('license:')) || '').slice(8),
+      access: 'open',
+      source: 'hf'
+    }));
+
+  const families = new Map();
+  for (const m of hfCatalog.filter((x) => x.created * 1000 >= cutoffMs)) {
+    const key = `${m.id.split('/')[0]}/${familyName(m.name)}`.toLowerCase();
+    if (!families.has(key)) families.set(key, []);
+    families.get(key).push(m);
+  }
+
+  const releases = await Promise.all(
+    [...families.values()].map(async (members) => {
+      const isStage = (m) => (/stage\d+/i.test(m.name) ? 1 : 0);
+      const main = [...members].sort((a, b) => isStage(a) - isStage(b) || b.likes - a.likes)[0];
+      const inMillions = (s) => parseFloat(s) * (s.endsWith('B') ? 1000 : 1);
+      const sizes = [...new Set(members.flatMap((m) => [...m.name.matchAll(SIZE_TOKEN)].map((x) => x[2].toUpperCase())))]
+        .sort((a, b) => inMillions(a) - inMillions(b));
+      return {
+        ...main,
+        name: familyName(main.name),
+        sizes,
+        created: Math.min(...members.map((m) => m.created)),
+        description: await fetchModelCard(main.id)
+      };
+    })
+  );
+  return releases.sort((a, b) => b.created - a.created);
+}
+
+const isOpenWeight = (m) =>
+  Boolean(m.hugging_face_id) || /\bopen[- ]weights?\b|\bopen[- ]source (model|llm)\b/i.test(m.description || '');
+
 let orCatalog = []; // every OpenRouter model, used to find each new model's previous version
 
 async function fetchOpenRouterRecentModels() {
@@ -508,11 +629,14 @@ async function fetchOpenRouterRecentModels() {
       description: stripHtml(m.description || ''),
       contextLength: m.context_length || null,
       promptPrice: m.pricing?.prompt ?? null,
-      completionPrice: m.pricing?.completion ?? null
+      completionPrice: m.pricing?.completion ?? null,
+      access: isOpenWeight(m) ? 'open' : 'closed'
     });
-    orCatalog = (json.data || []).filter((m) => typeof m.created === 'number').map(shape);
-    return (json.data || [])
-      .filter((m) => typeof m.created === 'number' && m.created >= cutoffSec)
+    // IDs starting with "~" are moving "latest" aliases, not releases.
+    const listed = (json.data || []).filter((m) => typeof m.created === 'number' && !String(m.id).startsWith('~'));
+    orCatalog = listed.map(shape);
+    return listed
+      .filter((m) => m.created >= cutoffSec)
       // Variants like ":batch" or ":free" are the same model; keep one entry per base model.
       .sort((a, b) => b.created - a.created)
       .filter((m) => {
@@ -528,7 +652,7 @@ async function fetchOpenRouterRecentModels() {
   }
 }
 
-async function buildRecentModelsList(modelNews, trendingModels, openRouterModels) {
+async function buildRecentModelsList(modelNews, openRouterModels) {
   const fmtDate = (ms) =>
     new Date(ms).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
 
@@ -541,30 +665,13 @@ async function buildRecentModelsList(modelNews, trendingModels, openRouterModels
       releaseDate: fmtDate(m.created * 1000),
       description: truncate(m.description || 'Newly released LLM added in the past 7 days.', 130),
       fullDescription: m.description || 'Newly released LLM added in the past 7 days.',
-      howItIsDifferent: 'Newly launched model available across major AI providers.'
+      howItIsDifferent: 'Newly launched model available across major AI providers.',
+      access: m.access
     };
   };
-  const orFallback = openRouterModels.map(toEntry);
+  const fallback = openRouterModels.map(toEntry);
 
-  const hfFallback = trendingModels.slice(0, 8).map((m) => {
-    const [company, ...rest] = m.id.split('/');
-    return {
-      company: company || 'Hugging Face',
-      name: rest.join('/') || m.id,
-      version: m.tag || 'Open Weights',
-      releaseDate: 'Past 7 days',
-      description: `Trending ${m.tag || 'LLM'} repository from the past 7 days.`,
-      fullDescription: `Open-weights ${m.tag || 'language'} model published by ${company || 'the community'}, trending among enterprise and developer builders.`,
-      howItIsDifferent: 'Available as open weights for private VPC or self-hosted inference rather than closed API-only access.'
-    };
-  });
-
-  const fallback = orFallback.length > 0 ? orFallback : hfFallback;
-
-  if (
-    !GEMINI_API_KEY ||
-    (openRouterModels.length === 0 && modelNews.length === 0 && trendingModels.length === 0)
-  ) {
+  if (!GEMINI_API_KEY || (openRouterModels.length === 0 && modelNews.length === 0)) {
     return fallback;
   }
 
@@ -576,12 +683,7 @@ async function buildRecentModelsList(modelNews, trendingModels, openRouterModels
       .slice(0, 8)
       .map((n) => `- ${n.title} [${fmtDate(Date.parse(n.publishedAt))}]: ${n.summary}`)
       .join('\n');
-    const hfContext = trendingModels
-      .slice(0, 6)
-      .map((m) => `- ${m.id} (${m.tag || 'LLM'})`)
-      .join('\n');
-
-    const prompt = `From these newly released models (past 7 days), AI news items, and trending Hugging Face models, include EVERY new LLM listed in the OpenRouter list (do not skip or merge any), plus any other notable newly released model mentioned in the news or Hugging Face lists that is not already covered. Return ONLY a JSON array of objects, each with:
+    const prompt = `From these newly released models (past 7 days) and AI news items, include EVERY new LLM listed in the OpenRouter list (do not skip or merge any), plus any other notable newly released model mentioned in the news that is not already covered. Return ONLY a JSON array of objects, each with:
 - "company": Organization or lab name (e.g., Google, OpenAI, Anthropic, Meta, Mistral, Qwen, DeepSeek)
 - "name": Model name
 - "version": Version, size, or release tag (e.g., "4 Hydrogen", "2.5 Flash", "70B", or "Latest")
@@ -589,15 +691,13 @@ async function buildRecentModelsList(modelNews, trendingModels, openRouterModels
 - "description": 1 concise sentence describing what the model is for
 - "fullDescription": 2-3 sentences explaining the model's capabilities and intended use cases
 - "howItIsDifferent": 1-2 sentences explaining how this model differs from alternatives (speed, cost, size, reasoning, open-weights, etc.)
+- "openWeights": true if the model's weights can be downloaded and run locally, false if it is only available as a hosted product or API
 
 New OpenRouter models (past 7 days):
 ${orContext || 'None'}
 
 News headlines:
-${newsContext || 'None'}
-
-Trending Hugging Face models:
-${hfContext || 'None'}`;
+${newsContext || 'None'}`;
 
     const parsed = await callGeminiJson(prompt);
     if (Array.isArray(parsed) && parsed.length > 0) {
@@ -608,7 +708,8 @@ ${hfContext || 'None'}`;
         releaseDate: String(m.releaseDate || 'Past 7 days'),
         description: String(m.description || ''),
         fullDescription: String(m.fullDescription || m.description || ''),
-        howItIsDifferent: String(m.howItIsDifferent || '')
+        howItIsDifferent: String(m.howItIsDifferent || ''),
+        access: m.openWeights === true ? 'open' : 'closed'
       }));
 
       // Safety net: never drop a model that Gemini overlooked; the 7-day window is the only limit.
@@ -626,6 +727,35 @@ ${hfContext || 'None'}`;
   }
 
   return fallback;
+}
+
+// Adds the verified Hugging Face releases, merging any model the list already contains.
+function addOpenWeightModels(models, openModels) {
+  const norm = (t) => String(t).toLowerCase().replace(/[^a-z0-9]/g, '');
+  for (const m of openModels) {
+    const [company] = m.id.split('/');
+    const keys = [norm(m.name), norm(m.id.split('/')[1])];
+    const existing = models.find((x) => keys.includes(norm(String(x.name).split(':').pop())));
+    if (existing) {
+      existing.access = 'open';
+      continue;
+    }
+    const text = m.description || `Open-weight model published on Hugging Face by ${company}. No model card summary is available yet.`;
+    models.push({
+      id: m.id,
+      company,
+      name: m.name,
+      version: m.sizes.join(' / ') || 'Open Weights',
+      releaseDate: new Date(m.created * 1000).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }),
+      description: truncate(text, 130),
+      fullDescription: text,
+      howItIsDifferent: '',
+      access: 'open',
+      license: m.license,
+      url: `https://huggingface.co/${m.id}`
+    });
+  }
+  return models;
 }
 
 // ---------- Model comparison vs. the direct previous version ----------
@@ -649,8 +779,10 @@ const perMillion = (v) => {
 // Same lab, released earlier, one entry per base model (":free"/":batch" variants collapse).
 function predecessorCandidates(model) {
   const seen = new Set([baseId(model.id)]);
-  return orCatalog
+  return (model.source === 'hf' ? hfCatalog : orCatalog)
     .filter((c) => authorOf(c.id) === authorOf(model.id) && c.created < model.created)
+    // Another size or stage of the same release is a sibling, not a previous version.
+    .filter((c) => c.source !== 'hf' || familyName(c.name).toLowerCase() !== familyName(model.name).toLowerCase())
     .sort((a, b) => b.created - a.created)
     .filter((c) => {
       const b = baseId(c.id);
@@ -721,7 +853,8 @@ async function addComparisons(models, recentOr, previousModels) {
   for (const m of models) {
     // Match this entry to its OpenRouter record so we can use the full description and specs.
     const key = normName(String(m.name).split(':').pop());
-    const match = recentOr.find((o) => {
+    const match = recentOr.find((o) => o.id === m.id) || recentOr.find((o) => {
+      if (o.source === 'hf') return false; // Hugging Face records only match by exact ID
       const on = normName(String(o.name).split(':').pop());
       return key && on && (on.includes(key) || key.includes(on) || normName(baseId(o.id).split('/')[1]).includes(key));
     });
@@ -733,6 +866,7 @@ async function addComparisons(models, recentOr, previousModels) {
     }
 
     m.id = match.id;
+    m.access = match.access;
     if (match.description && match.description.length > (m.fullDescription || '').length) {
       m.fullDescription = match.description;
     }
@@ -846,9 +980,12 @@ async function main() {
 
   const enrichedItems = await enrichItems(items.slice(0, MAX_TOTAL_ITEMS), cache);
   const enrichedModelNews = await enrichItems(modelNewsRaw, cache);
+  const openModels = await fetchOpenWeightModels(trendingModels);
+  sourceStats.push({ name: 'Hugging Face Lab Releases', origin: 'huggingface.co', type: 'API', count: openModels.length, status: openModels.length ? 'Live' : 'Empty' });
+
   const recentModels = await addComparisons(
-    await buildRecentModelsList(enrichedModelNews, trendingModels, openRouterModels),
-    openRouterModels,
+    addOpenWeightModels(await buildRecentModelsList(enrichedModelNews, openRouterModels), openModels),
+    [...openRouterModels, ...openModels],
     await loadPreviousModels(outPath)
   );
 

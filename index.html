@@ -88,6 +88,9 @@
   .model .co { display: inline-block; background: var(--c); color: var(--f); font-size: 11px; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; border-radius: 4px; padding: 1px 7px; }
   .model b { display: block; margin: 8px 0 2px; font-size: 15px; }
   .model small { color: var(--muted); font-size: 12px; }
+  .model.open { border-top-style: dashed; }
+  .model .acc { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 700; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
+  .model small a { color: var(--blue); font-weight: 600; }
   .models-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: clamp(14px, 1.2vw, 22px); align-items: start; }
   .models-grid .model { padding: 18px 20px; }
   .models-grid .model p { margin: 8px 0 0; font-size: 14px; color: var(--body); }
@@ -292,7 +295,15 @@ const ALL = [...DATA.items, ...((DATA.llmTracker && DATA.llmTracker.modelNews) |
   .map((i) => ({ ...i, topic: LEGACY[i.topic] || i.topic }))
   .sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 
-const MODELS = (DATA.llmTracker && DATA.llmTracker.recentModels) || [];
+// Data written before models carried an "access" field falls back to what the listing text says.
+const accessOf = (m) => m.access || (/open[- ]weights?/i.test(`${m.version} ${m.fullDescription || m.description}`) ? 'open' : 'closed');
+const MODELS = ((DATA.llmTracker && DATA.llmTracker.recentModels) || [])
+  .filter((m) => !String(m.id || '').startsWith('~'))
+  .sort((a, b) => (Date.parse(b.releaseDate) || 0) - (Date.parse(a.releaseDate) || 0));
+const MODEL_GROUPS = [
+  ['closed', 'Closed models', 'hosted by the vendor, used through an app or API'],
+  ['open', 'Open-weight &amp; local models', 'weights can be downloaded and run on your own hardware']
+].map(([key, label, note]) => ({ key, label, note, list: MODELS.filter((m) => accessOf(m) === key) }));
 const NOW = new Date();
 const TODAY = NOW.toDateString();
 
@@ -400,7 +411,9 @@ const row = (i) => `
 
 function modelCard(m, full) {
   const b = brand(companyOf(m));
-  return `<div class="model" style="--c:${b.bg};--f:${b.fg}"><span class="co">${esc(companyOf(m))}</span><b>${esc(nameOf(m))}</b><small>Released ${esc(m.releaseDate)}</small>
+  const open = accessOf(m) === 'open';
+  const url = String(m.url || '').startsWith('https://huggingface.co/') ? m.url : '';
+  return `<div class="model ${open ? 'open' : ''}" style="--c:${b.bg};--f:${b.fg}"><span class="co">${esc(companyOf(m))}</span><span class="acc">${open ? 'Open weight' : 'Closed'}</span><b>${esc(nameOf(m))}</b><small>Released ${esc(m.releaseDate)}${m.license ? ` &middot; License: ${esc(m.license)}` : ''}${full && url ? ` &middot; <a href="${esc(url)}" target="_blank" rel="noopener">Model card &#8599;</a>` : ''}</small>
     ${full ? `${m.fullDescription || m.description ? `<p>${esc(m.fullDescription || m.description)}</p>` : ''}${m.howItIsDifferent ? `<div class="diff"><b>${m.previousModel ? 'Versus previous version: ' + esc(nameOf(m.previousModel)) : 'How it is different'}</b>${esc(m.howItIsDifferent)}</div>` : ''}` : ''}</div>`;
 }
 
@@ -422,7 +435,7 @@ function overview() {
   const stats = [
     ['ai', todays.length, 'Stories today', `${todays.filter((i) => i.aiAnalyzed).length} fully summarized`],
     ['db', db.length, 'Databricks updates', 'this week'],
-    ['models', MODELS.length, 'New LLM models', MODELS.slice(0, 2).map(nameOf).join(', ')],
+    ['models', MODELS.length, 'New LLM models', MODEL_GROUPS.map((g) => `${g.list.length} ${g.key === 'open' ? 'open weight' : 'closed'}`).join(', ')],
     ['ai', topTopic ? topTopic[1] : 0, 'Top AI topic', topTopic ? topTopic[0] : '']
   ].map(([t, n, l, s]) => `<button class="stat" data-go="${t}"><b>${esc(n)}</b><span>${esc(l)}</span><small>${esc(s)}</small></button>`).join('');
 
@@ -444,8 +457,8 @@ function overview() {
       <ol>${also.map((i) => `<li>${alsoItem(i)}</li>`).join('')}</ol>
     </aside>
   </section>
-  <section class="block"><h2 class="sec">New LLM models<a data-go="models">View all ${MODELS.length} &rarr;</a></h2>
-    <div class="models-strip">${MODELS.slice(0, 6).map((m) => modelCard(m, false)).join('')}</div></section>
+  ${MODEL_GROUPS.map((g) => `<section class="block"><h2 class="sec">New: ${g.label}<a data-go="models" data-view="week">View all ${g.list.length} &rarr;</a></h2>
+    ${g.list.length ? `<div class="models-strip">${g.list.slice(0, 6).map((m) => modelCard(m, false)).join('')}</div>` : '<div class="empty">None released in the past 7 days.</div>'}</section>`).join('')}
   <section class="snap block">
     <div class="snap-card ai"><h2 class="sec">AI news by topic<span>jump to a topic</span></h2><div class="tiles">${tiles(AI_TOPICS, 'ai', aiC)}</div></div>
     <div class="snap-card db"><h2 class="sec">Databricks by topic<span>jump to a topic</span></h2><div class="tiles">${tiles(DB_TOPICS, 'db', dbC)}</div></div>
@@ -487,7 +500,8 @@ function newsResults(kind) {
 }
 
 /* ---------- Models + Sources ---------- */
-const weekView = () => `<h2 class="sec">New LLM models<span>${MODELS.length} released in the past 7 days</span></h2><div class="models-grid">${MODELS.map((m) => modelCard(m, true)).join('')}</div>`;
+const weekView = () => MODEL_GROUPS.map((g) => `<section class="block"><h2 class="sec">${g.label}<span>${g.list.length} released in the past 7 days &middot; ${g.note}</span></h2>
+  ${g.list.length ? `<div class="models-grid">${g.list.map((m) => modelCard(m, true)).join('')}</div>` : '<div class="empty">None released in the past 7 days.</div>'}</section>`).join('');
 
 /* ---------- LLM timeline: 12 months, by provider ---------- */
 const fgFor = (hex) => {
@@ -628,7 +642,7 @@ $('view').addEventListener('click', (e) => {
     return;
   }
   const g = e.target.closest('[data-go]');
-  if (g) { go(g.dataset.go, g.dataset.topic); return; }
+  if (g) { if (g.dataset.view) state.mview = g.dataset.view; go(g.dataset.go, g.dataset.topic); return; }
   const t = e.target.closest('[data-topic]');
   if (t && (state.tab === 'ai' || state.tab === 'db')) { state[state.tab] = t.dataset.topic; render(); }
 });
