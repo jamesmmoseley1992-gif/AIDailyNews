@@ -430,7 +430,7 @@ function dayLabel(iso) {
 // Google News headlines end with " - Publisher"; split that off for cleaner display.
 function parts(i) {
   const m = /^(.*\S)\s+[-–—]\s+([^-–—]{2,40})$/.exec(i.title);
-  if (m && /google|llm releases/i.test(i.source)) return { title: m[1], publisher: m[2] };
+  if (m && /google news|llm releases/i.test(i.source)) return { title: m[1], publisher: m[2] };
   return { title: i.title, publisher: i.source };
 }
 const headline = (i) => parts(i).title;

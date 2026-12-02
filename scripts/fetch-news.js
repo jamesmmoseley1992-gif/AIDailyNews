@@ -2,12 +2,16 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import Parser from 'rss-parser';
 
-const parser = new Parser({
-  timeout: 15000,
-  headers: {
-    'User-Agent': 'ai-databricks-daily-bot/1.0 (+https://github.com)'
-  }
-});
+const parser = new Parser();
+const FEED_HEADERS = { 'User-Agent': 'ai-databricks-daily-bot/1.0 (+https://github.com)' };
+
+// Feeds are downloaded here rather than by rss-parser, whose own requests can stay open after a
+// redirect or timeout and keep the whole script from exiting.
+async function downloadFeed(url) {
+  const res = await fetch(url, { headers: FEED_HEADERS, signal: AbortSignal.timeout(15000) });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  return parser.parseString(await res.text());
+}
 
 const FEEDS = [
   {
@@ -30,25 +34,36 @@ const FEEDS = [
     category: 'AI',
     url: 'https://techcrunch.com/category/artificial-intelligence/feed/'
   },
+  // Direct publisher feeds: their links lead to the article, so the text can be read and summarized.
+  { name: 'The Verge AI', category: 'AI', url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', max: 8 },
+  { name: 'Ars Technica AI', category: 'AI', url: 'https://arstechnica.com/ai/feed/', max: 8 },
+  { name: 'MIT Technology Review AI', category: 'AI', url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed', max: 8 },
+  { name: 'The Decoder', category: 'AI', url: 'https://the-decoder.com/feed/', max: 8 },
+  { name: 'SiliconANGLE AI', category: 'AI', url: 'https://siliconangle.com/category/ai/feed/', max: 8 },
+  { name: 'Wired AI', category: 'AI', url: 'https://www.wired.com/feed/tag/ai/latest/rss', max: 8 },
+  { name: 'OpenAI News', category: 'AI', url: 'https://openai.com/news/rss.xml', max: 8 },
+  { name: 'Google AI Blog', category: 'AI', url: 'https://blog.google/technology/ai/rss/', max: 6 },
+  { name: 'Google DeepMind', category: 'AI', url: 'https://deepmind.google/blog/rss.xml', max: 6 },
+  // Google News adds breadth, but its links hide the article, so most of these stay headline-only.
   {
     name: 'Google News AI',
     category: 'AI',
-    url: 'https://news.google.com/rss/search?q=artificial+intelligence&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=artificial+intelligence&hl=en-US&gl=US&ceid=US:en',
+    max: 10
   }
 ];
 
-const MODEL_NEWS_FEED = {
-  name: 'LLM Releases',
-  category: 'LLM',
-  url: 'https://news.google.com/rss/search?q=%22new+model%22+OR+%22LLM%22+release+OR+OpenAI+OR+Anthropic+OR+Gemini+OR+Llama&hl=en-US&gl=US&ceid=US:en'
-};
+// Stories from the feeds above that announce a model; used as context for the weekly model checker.
+const RELEASE_VERB = /\b(launch\w*|releas\w*|unveil\w*|introduc\w*|announc\w*|debut\w*|ships?|open[- ]sourc\w*)\b/i;
+const MODEL_WORD = /\b(models?|llms?|gpt[-\w.]*|claude|gemini|gemma|llama|qwen|mistral|grok|deepseek|kimi|glm[-\w.]*)\b/i;
 
 const DAYS_BACK = 7;
 const MAX_PER_SOURCE = 25;
-const MAX_TOTAL_ITEMS = 120;
+const MAX_TOTAL_ITEMS = 150;
 const MAX_AI_PER_RUN = 40;
 const SUMMARY_VERSION = 2; // bump to force re-analysis of cached summaries
 const ARTICLE_CHARS = 12000;
+const FULL_TEXT_CHARS = 2500; // feed text shorter than this is treated as an excerpt
 const AI_DELAY_MS = 1500;
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 // Set GEMINI_MODEL in the workflow to switch models without editing code.
@@ -275,7 +290,11 @@ async function fetchArticleText(url) {
       .replace(/<style[\s\S]*?<\/style>/gi, ' ')
       .replace(/<nav[\s\S]*?<\/nav>/gi, ' ')
       .replace(/<footer[\s\S]*?<\/footer>/gi, ' ');
-    return truncate(stripHtml(cleaned), ARTICLE_CHARS);
+    // Prefer the <article> element, which leaves out menus, sidebars and related-story lists.
+    const article = [...cleaned.matchAll(/<article\b[\s\S]*?<\/article>/gi)]
+      .map((m) => stripHtml(m[0]))
+      .sort((a, b) => b.length - a.length)[0] || '';
+    return truncate(article.length >= 1000 ? article : stripHtml(cleaned), ARTICLE_CHARS);
   } catch {
     return '';
   }
@@ -327,7 +346,8 @@ async function callGeminiJson(prompt, grounded = false) {
 
 async function analyzeWithGemini(item) {
   let contextText = item.rawText || '';
-  if (contextText.length < 250 && item.url) {
+  // Many feeds carry only a teaser, so read the article page whenever the feed text is short.
+  if (contextText.length < FULL_TEXT_CHARS && item.url) {
     const pageText = await fetchArticleText(item.url);
     if (pageText.length > contextText.length) contextText = pageText;
   }
@@ -425,7 +445,7 @@ async function enrichItems(items, cache) {
 }
 
 async function fetchFeed(feed, maxItems = MAX_PER_SOURCE) {
-  const parsed = await parser.parseURL(feed.url);
+  const parsed = await downloadFeed(feed.url);
   const cutoffMs = Date.now() - DAYS_BACK * 24 * 60 * 60 * 1000;
 
   return (parsed.items || [])
@@ -935,17 +955,15 @@ async function main() {
   const outPath = path.resolve('data/news.json');
   const cache = await loadExistingCache(outPath);
 
-  const [feedResults, trendingModels, openRouterModels, modelNewsRaw] = await Promise.all([
-    Promise.allSettled(FEEDS.map((f) => fetchFeed(f, MAX_PER_SOURCE))),
+  const [feedResults, trendingModels, openRouterModels] = await Promise.all([
+    Promise.allSettled(FEEDS.map((f) => fetchFeed(f, f.max || MAX_PER_SOURCE))),
     fetchTrendingModels(),
-    fetchOpenRouterRecentModels(),
-    fetchFeed(MODEL_NEWS_FEED, 10).catch((err) => {
-      console.warn(`Warning: Failed to fetch LLM release news: ${err.message}`);
-      return [];
-    })
+    fetchOpenRouterRecentModels()
   ]);
 
   const seenUrls = new Set();
+  const seenHeadlines = new Set();
+  const headlineKey = (t) => t.toLowerCase().replace(/[^a-z0-9]/g, '');
   const items = [];
   const sourceStats = [];
 
@@ -963,15 +981,18 @@ async function main() {
     sourceStats.push({ name: feed.name, origin: host, type: 'RSS', count: result.value.length, status: 'Live' });
 
     for (const item of result.value) {
-      if (!seenUrls.has(item.url)) {
+      // A Google News copy of a story already taken from its publisher adds nothing.
+      const isGoogle = feed.name === 'Google News AI';
+      const headline = headlineKey(isGoogle ? item.title.replace(/\s+[-\u2013\u2014]\s+[^-\u2013\u2014]{2,40}$/, '') : item.title);
+      if (!seenUrls.has(item.url) && !(isGoogle && seenHeadlines.has(headline))) {
         seenUrls.add(item.url);
+        seenHeadlines.add(headline);
         items.push(item);
       }
     }
   }
 
   sourceStats.push(
-    { name: 'LLM Releases News', origin: 'news.google.com', type: 'RSS', count: modelNewsRaw.length, status: modelNewsRaw.length ? 'Live' : 'Empty' },
     { name: 'OpenRouter Models', origin: 'openrouter.ai', type: 'API', count: openRouterModels.length, status: openRouterModels.length ? 'Live' : 'Empty' },
     { name: 'Hugging Face Trending', origin: 'huggingface.co', type: 'API', count: trendingModels.length, status: trendingModels.length ? 'Live' : 'Empty' }
   );
@@ -979,12 +1000,14 @@ async function main() {
   items.sort((a, b) => Date.parse(b.publishedAt) - Date.parse(a.publishedAt));
 
   const enrichedItems = await enrichItems(items.slice(0, MAX_TOTAL_ITEMS), cache);
-  const enrichedModelNews = await enrichItems(modelNewsRaw, cache);
+  const releaseNews = enrichedItems.filter(
+    (i) => i.category === 'AI' && RELEASE_VERB.test(i.title) && MODEL_WORD.test(i.title)
+  );
   const openModels = await fetchOpenWeightModels(trendingModels);
   sourceStats.push({ name: 'Hugging Face Lab Releases', origin: 'huggingface.co', type: 'API', count: openModels.length, status: openModels.length ? 'Live' : 'Empty' });
 
   const recentModels = await addComparisons(
-    addOpenWeightModels(await buildRecentModelsList(enrichedModelNews, openRouterModels), openModels),
+    addOpenWeightModels(await buildRecentModelsList(releaseNews, openRouterModels), openModels),
     [...openRouterModels, ...openModels],
     await loadPreviousModels(outPath)
   );
@@ -999,8 +1022,7 @@ async function main() {
     },
     items: enrichedItems,
     llmTracker: {
-      recentModels,
-      modelNews: enrichedModelNews
+      recentModels
     }
   };
 
