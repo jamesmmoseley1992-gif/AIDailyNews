@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T14:06:25.816Z",
+  "generatedAt": "2026-12-02T16:03:39.584Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -626,8 +626,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.837,
-      "outputPerM": 1.544,
+      "inputPerM": 0.805,
+      "outputPerM": 1.558,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -643,11 +643,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.837
+          "to": 0.805
         },
         "output": {
           "from": 0.38,
-          "to": 1.544
+          "to": 1.558
         }
       }
     },
@@ -1370,11 +1370,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.837,
+          "from": 0.805,
           "to": 0.111
         },
         "output": {
-          "from": 1.544,
+          "from": 1.558,
           "to": 4.3
         }
       }
@@ -1661,7 +1661,7 @@
       "descriptionFull": true,
       "contextLength": 1048576,
       "inputPerM": 0.051,
-      "outputPerM": 0.567,
+      "outputPerM": 0.48,
       "previous": {
         "id": "deepseek/deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -1681,7 +1681,7 @@
         },
         "output": {
           "from": 0.27,
-          "to": 0.567
+          "to": 0.48
         }
       }
     },
@@ -2088,7 +2088,7 @@
           "to": 0.02
         },
         "output": {
-          "from": 0.567,
+          "from": 0.48,
           "to": 0.2
         }
       }
