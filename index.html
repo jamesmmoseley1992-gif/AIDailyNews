@@ -163,7 +163,14 @@
   .model > b { display: block; margin: var(--space-xs) 0 .15rem; font: 600 var(--text-lg)/1.2 var(--font-display); }
   .model small { display: block; color: var(--muted); font-size: var(--text-xs); }
   .model small a { color: var(--blue); font-weight: 700; }
-  .model > p { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--body); }
+  .model > p:not(.who) { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--body); }
+  .who { max-width: var(--measure); margin-top: var(--space-sm); padding-block: var(--space-xs); border-block: 1px solid var(--line); font-size: var(--text-sm); color: var(--muted); }
+  .who b { display: inline-block; margin-right: .5rem; font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
+  .who-tip { padding: .15rem 0; border: 0; background: none; font: inherit; letter-spacing: inherit; text-align: left; cursor: help; text-decoration: underline dotted var(--line-2) 2px; text-underline-offset: .25em; }
+  .who-tip:hover, .who-tip[aria-describedby] { text-decoration-color: var(--blue); }
+  #tip { position: fixed; z-index: 40; width: min(22rem, 100vw - 2rem); padding: var(--space-sm) var(--space-md); background: var(--surface); border: 1px solid var(--line-2); border-top: 4px solid var(--gold); box-shadow: var(--shadow-2); font-size: var(--text-sm); color: var(--body); }
+  #tip[hidden] { display: none; }
+  #tip b { display: block; font-size: var(--text-xs); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); }
   .model .diff { margin-top: var(--space-sm); background: var(--gold-soft); padding: var(--space-sm) var(--space-md); font-size: var(--text-sm); color: var(--body); }
 
   /* ---------- topic index ---------- */
@@ -246,6 +253,11 @@
   .seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line-2); border-radius: var(--radius); padding: 3px; gap: 3px; }
   .seg button { min-height: 40px; padding: 0 1rem; border: 0; background: none; border-radius: var(--radius); font-size: var(--text-sm); font-weight: 600; color: var(--muted); }
   .seg button[aria-pressed="true"] { background: var(--blue); color: var(--on-blue); }
+  .tl-key { align-self: center; color: var(--muted); font-size: var(--text-sm); }
+  .tl-dot.open { background: var(--bg); border: 3px solid var(--c); }
+  .tl-item.open .tl-node { background: var(--bg); border: 3px solid var(--c); }
+  .tl-specs .acc { background: transparent; border: 1px solid var(--line-2); }
+  .tl-item.open .tl-specs .acc { border-style: dashed; }
   .tl-chart { overflow-x: auto; margin-bottom: var(--space-section); border-block: 1px solid var(--line-2); padding-bottom: var(--space-xs); }
   .tl-inner { min-width: 62rem; }
   .tl-row { display: flex; align-items: stretch; }
@@ -327,6 +339,7 @@
 <nav class="nav" aria-label="Sections"><div class="wrap tabs" id="tabs"></div></nav>
 <main class="wrap" id="view" tabindex="-1"><p class="empty">Loading the latest briefing&hellip;</p></main>
 <footer class="wrap foot">Stories and model listings are gathered automatically from public feeds. Summaries may be machine-written, so check the original source before relying on them.</footer>
+<div id="tip" role="tooltip" hidden></div>
 <noscript><p class="wrap empty">This briefing needs JavaScript to display the latest stories.</p></noscript>
 
 <script>
@@ -474,7 +487,7 @@ const countBy = (arr, key) => arr.reduce((m, i) => (m[i[key]] = (m[i[key]] || 0)
 const TABS = [
   ['overview', 'Overview'], ['ai', 'AI News'], ['db', 'Databricks'], ['models', 'LLM Models'], ['sources', 'Sources']
 ];
-const state = { tab: 'overview', ai: 'All', db: 'All', q: '', mview: 'timeline', prov: 'All' };
+const state = { tab: 'overview', ai: 'All', db: 'All', q: '', mview: 'timeline', prov: 'All', access: 'all' };
 const DOTS_AI = ['#00448e', '#7c3aed', '#0ea5a4', '#d97706', '#475569', '#16a34a', '#be185d'];
 const DOTS_DB = ['#ff6a55', '#3b82f6', '#8b5cf6', '#0d9488', '#d97706', '#db2777', '#64748b'];
 const $ = (id) => document.getElementById(id);
@@ -516,12 +529,62 @@ const row = (i) => `
     </div>
   </details>`;
 
+/* ---------- who is behind each model ---------- */
+// Hand-written profiles: [country of headquarters, short description, other IDs the publisher appears under].
+// Add a line here when a new publisher shows up; unknown ones are labelled as such rather than guessed.
+const COMPANIES = {
+  openai: ['United States', 'San Francisco AI company behind ChatGPT and the GPT models.'],
+  anthropic: ['United States', 'San Francisco AI company focused on AI safety; maker of the Claude models.'],
+  google: ['United States', 'Alphabet’s technology company; Google DeepMind builds the Gemini and Gemma models.'],
+  meta: ['United States', 'Parent company of Facebook, Instagram and WhatsApp, with a large in-house AI research effort.', 'metallama facebook'],
+  xai: ['United States', 'AI company founded by Elon Musk, maker of the Grok models; part of SpaceX since 2026.', 'xaiorg'],
+  microsoft: ['United States', 'Software and cloud company; builds its own models alongside its Azure AI services.'],
+  amazon: ['United States', 'E-commerce and cloud company; offers its models through Amazon Web Services.', 'amazonfmr'],
+  nvidia: ['United States', 'Leading maker of AI chips; publishes the Nemotron models.'],
+  apple: ['United States', 'Consumer technology company with a focus on models that run on its own devices.'],
+  ibm: ['United States', 'Long-established enterprise technology company; publishes the Granite models.', 'ibmgranite'],
+  allenai: ['United States', 'Allen Institute for AI, a Seattle nonprofit research institute that releases openly documented models.', 'ai2'],
+  liquid: ['United States', 'MIT spin-off building small, efficient models for use on devices.', 'liquidai'],
+  nousresearch: ['United States', 'Independent research group known for open-weight fine-tuned models.'],
+  arceeai: ['United States', 'Company building compact open-weight models for businesses.'],
+  thinkingmachines: ['United States', 'AI lab founded by former OpenAI technology chief Mira Murati.', 'thinkingmachineslab'],
+  huggingface: ['United States and France', 'Runs the main public hub for sharing open models; also releases its own small models.', 'huggingfacetb'],
+  mistralai: ['France', 'Paris AI company offering both open-weight and commercial models.', 'mistral'],
+  cohere: ['Canada', 'Toronto company building models for business use, including the Command family.', 'coherelabs'],
+  deepseek: ['China', 'Hangzhou AI lab backed by the High-Flyer investment fund, known for low-cost open-weight models.', 'deepseekai'],
+  qwen: ['China', 'Model family from Alibaba, the Hangzhou e-commerce and cloud company.', 'alibaba alibabaqwen'],
+  zai: ['China', 'Beijing AI company formerly known as Zhipu AI, a Tsinghua University spin-off; maker of the GLM models.', 'zaiorg zhipu zhipuai'],
+  moonshotai: ['China', 'Beijing AI startup behind the Kimi assistant and models.', 'moonshot moonshotkimi'],
+  minimax: ['China', 'Shanghai AI company making language, voice and video models.', 'minimaxai'],
+  stepfun: ['China', 'Shanghai AI startup building the Step family of language and multimodal models.', 'stepfunai'],
+  inclusionai: ['China', 'Open-source AI initiative of Ant Group, the company behind Alipay.', 'antgroup'],
+  baidu: ['China', 'Beijing search and AI company; maker of the ERNIE models.'],
+  tencent: ['China', 'Shenzhen internet company behind WeChat; publishes the Hunyuan (Hy) models.'],
+  xiaomi: ['China', 'Beijing electronics and electric-vehicle maker; publishes the MiMo models.', 'xiaomimimo'],
+  bytedance: ['China', 'Beijing parent company of TikTok; its Seed team builds AI models.', 'bytedanceseed'],
+  upstage: ['South Korea', 'AI company making the Solar models, with a focus on business documents.'],
+  ai21: ['Israel', 'Tel Aviv company building language models for enterprise use.', 'ai21labs'],
+  tii: ['United Arab Emirates', 'Technology Innovation Institute, an Abu Dhabi government research centre; maker of the Falcon models.', 'tiiuae']
+};
+const companyKey = (v) => String(v || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+const PROFILE_BY_KEY = new Map();
+for (const [key, [country, about, aliases]] of Object.entries(COMPANIES)) {
+  for (const k of [key, ...String(aliases || '').split(' ').filter(Boolean)]) PROFILE_BY_KEY.set(k, { country, about });
+}
+// The publisher ID is the most reliable clue; the display name is the fallback.
+const profileOf = (...names) => names.map((n) => PROFILE_BY_KEY.get(companyKey(n))).find(Boolean) || null;
+const profileHtml = (p) => (p
+  ? `<p class="who"><b>${esc(p.country)}</b> ${esc(p.about)}</p>`
+  : '<p class="who"><b>Country not on file</b> No company profile has been added for this publisher yet.</p>');
+
+const whoButton = (pv) => `<button type="button" class="who-tip" data-who="${esc(pv.key)}" data-label="${esc(pv.label)}">${esc(pv.label)}</button>`;
+
 function modelCard(m, full) {
   const b = brand(companyOf(m));
   const open = accessOf(m) === 'open';
   const url = String(m.url || '').startsWith('https://huggingface.co/') ? m.url : '';
   return `<article class="model ${open ? 'open' : ''}" style="--c:${b.bg};--f:${b.fg}"><span class="co">${esc(companyOf(m))}</span><span class="acc">${open ? 'Open weight' : 'Closed'}</span><b>${esc(nameOf(m))}</b><small>Released ${esc(m.releaseDate)}${m.license ? ` &middot; License: ${esc(m.license)}` : ''}${full && url ? ` &middot; <a href="${esc(url)}" target="_blank" rel="noopener">Model card &#8599;</a>` : ''}</small>
-    ${full ? `${m.fullDescription || m.description ? `<p>${esc(m.fullDescription || m.description)}</p>` : ''}${m.howItIsDifferent ? `<div class="diff"><b>${m.previousModel ? 'Versus previous version: ' + esc(nameOf(m.previousModel)) : 'How it is different'}</b>${esc(m.howItIsDifferent)}</div>` : ''}` : ''}</article>`;
+    ${full ? `${profileHtml(profileOf(String(m.id || '').split('/')[0], m.company))}${m.fullDescription || m.description ? `<p>${esc(m.fullDescription || m.description)}</p>` : ''}${m.howItIsDifferent ? `<div class="diff"><b>${m.previousModel ? 'Versus previous version: ' + esc(nameOf(m.previousModel)) : 'How it is different'}</b>${esc(m.howItIsDifferent)}</div>` : ''}` : ''}</article>`;
 }
 
 /* ---------- Overview ---------- */
@@ -641,9 +704,10 @@ function tlCard(m) {
        <div class="tl-deltas">${deltaChip('Context', d.context.from, d.context.to, fmtCtx, 'up')}${deltaChip('Input price', d.input.from, d.input.to, fmtUsd, 'down')}${deltaChip('Output price', d.output.from, d.output.to, fmtUsd, 'down')}</div>
        ${m.jump ? `<p>${esc(m.jump)}</p>` : ''}`
     : `<b>First in its line<small>no earlier version to compare against in this window</small></b>${m.jump ? `<p>${esc(m.jump)}</p>` : ''}`;
-  return `<li class="tl-item" id="${mid(m.id)}"><span class="tl-node"></span><article class="tl-card">
+  const access = m.access ? `<span class="acc">${m.access === 'open' ? 'Open weight' : 'Closed'}</span>` : '';
+  return `<li class="tl-item ${m.access === 'open' ? 'open' : ''}" id="${mid(m.id)}"><span class="tl-node"></span><article class="tl-card">
     <div class="tl-top"><h4>${esc(m.name)}</h4><time datetime="${esc(m.releaseDate)}">${esc(fmtDay(m.releaseDate))}</time></div>
-    <div class="tl-specs">${specs.map((s) => `<span>${esc(s)}</span>`).join('')}</div>
+    <div class="tl-specs">${access}${specs.map((s) => `<span>${esc(s)}</span>`).join('')}</div>
     <div class="tl-desc">${first.map((t) => `<p>${esc(t)}</p>`).join('')}${rest.length ? `<details><summary>Read the full description</summary>${rest.map((t) => `<p>${esc(t)}</p>`).join('')}</details>` : ''}</div>
     <div class="tl-jump">${jump}</div></article></li>`;
 }
@@ -670,9 +734,9 @@ function tlChart(provs, models) {
       if (r < 0) r = rowEnd.length;
       rowEnd[r] = t;
       const tip = `${m.name} • ${fmtDay(m.releaseDate)}\n${m.summary || ''}`;
-      return `<button class="tl-dot" data-pick="${esc(m.id)}" style="left:${pct(t).toFixed(2)}%;top:${10 + r * 20}px" title="${esc(tip)}" aria-label="${esc(m.name + ', ' + fmtDay(m.releaseDate))}"></button>`;
+      return `<button class="tl-dot ${m.access === 'open' ? 'open' : ''}" data-pick="${esc(m.id)}" style="left:${pct(t).toFixed(2)}%;top:${10 + r * 20}px" title="${esc(tip)}" aria-label="${esc(m.name + ', ' + fmtDay(m.releaseDate) + (m.access ? (m.access === 'open' ? ', open weight' : ', closed') : ''))}"></button>`;
     }).join('');
-    return `<div class="tl-row tl-lane" style="--c:${pv.color}"><div class="tl-lab"><i></i>${esc(pv.label)}<small>${mine.length}</small></div><div class="tl-plot" style="height:${rowEnd.length * 20 + 14}px">${grid(false)}${dots}</div></div>`;
+    return `<div class="tl-row tl-lane" style="--c:${pv.color}"><div class="tl-lab"><i></i>${whoButton(pv)}<small>${mine.length}</small></div><div class="tl-plot" style="height:${rowEnd.length * 20 + 14}px">${grid(false)}${dots}</div></div>`;
   }).join('');
   return `<div class="tl-chart"><div class="tl-inner" role="group" aria-label="Release timeline of major models by provider">
     <div class="tl-row tl-axis"><div class="tl-lab"></div><div class="tl-plot">${grid(true)}</div></div>${lanes}</div></div>`;
@@ -680,25 +744,31 @@ function tlChart(provs, models) {
 
 function timelineView() {
   if (!TL || !TL.models || !TL.models.length) return '<div class="empty">The 12-month timeline is not available yet. Run <code>node scripts/build-timeline.js</code> to generate it.</div>';
-  const counts = countBy(TL.models, 'provider');
-  const provs = TL.providers.filter((p) => state.prov === 'All' || p.key === state.prov);
-  const models = TL.models.filter((m) => state.prov === 'All' || m.provider === state.prov);
-  const chips = `<button type="button" class="chip" aria-pressed="${state.prov === 'All'}" data-prov="All">All providers<span class="n">${TL.models.length}</span></button>` +
+  // Data written before entries carried an "access" field gets no open/closed filter.
+  const hasAccess = TL.models.some((m) => m.access);
+  const inAccess = TL.models.filter((m) => !hasAccess || state.access === 'all' || m.access === state.access);
+  const counts = countBy(inAccess, 'provider');
+  const models = inAccess.filter((m) => state.prov === 'All' || m.provider === state.prov);
+  const provs = TL.providers.filter((p) => models.some((m) => m.provider === p.key));
+  const accBtn = (v, label) => `<button type="button" aria-pressed="${state.access === v}" data-access="${v}">${label} (${v === 'all' ? TL.models.length : TL.models.filter((m) => m.access === v).length})</button>`;
+  const accessBar = hasAccess ? `<div class="toolbar"><div class="seg" role="group" aria-label="Filter by availability">${accBtn('all', 'All')}${accBtn('closed', 'Closed')}${accBtn('open', 'Open weight')}</div><p class="tl-key">Solid dot: closed. Hollow dot: open weight.</p></div>` : '';
+  const chips = `<button type="button" class="chip" aria-pressed="${state.prov === 'All'}" data-prov="All">All providers<span class="n">${inAccess.length}</span></button>` +
     TL.providers.map((p) => `<button type="button" class="chip" aria-pressed="${state.prov === p.key}" data-prov="${esc(p.key)}" style="--c:${p.color}"><i></i>${esc(p.label)}<span class="n">${counts[p.key] || 0}</span></button>`).join('');
   const sections = provs.map((pv) => {
     const mine = models.filter((m) => m.provider === pv.key).slice().sort((a, b) => b.releaseDate.localeCompare(a.releaseDate));
-    return `<section class="tl-prov" id="prov-${esc(pv.key)}" style="--c:${pv.color}"><h3 class="tl-ph"><i></i>${esc(pv.label)}<span>${mine.length} models &middot; ${esc(fmtMon(mine[mine.length - 1].releaseDate))} &ndash; ${esc(fmtMon(mine[0].releaseDate))} &middot; newest first</span></h3>
+    return `<section class="tl-prov" id="prov-${esc(pv.key)}" style="--c:${pv.color}"><h3 class="tl-ph"><i></i>${whoButton(pv)}<span>${mine.length} ${mine.length === 1 ? 'model' : 'models'} &middot; ${esc(fmtMon(mine[mine.length - 1].releaseDate))} &ndash; ${esc(fmtMon(mine[0].releaseDate))} &middot; newest first</span></h3>
       <ol class="tl-list">${mine.map(tlCard).join('')}</ol></section>`;
   }).join('');
-  return `<div class="toolbar"><div class="chips" role="group" aria-label="Filter by provider">${chips}</div></div>
-    ${tlChart(provs, models)}${sections}
-    <p class="tl-note">Release dates, context windows and prices come from the OpenRouter catalogue; descriptions are the model listings. Each model is compared with the previous model in the same line or tier from the same provider, which can pre-date this window. Prices are per million tokens at list price. The catalogue has no new Meta or Microsoft entries for this period.</p>`;
+  const note = `<p class="tl-note">Tracked providers: ${esc(TL.providers.map((p) => p.label).join(', '))}. Image and audio models, most size variants and releases from other publishers are not plotted; recent ones may appear under &ldquo;New this week&rdquo;. Release dates, context windows and prices come from the OpenRouter catalog, so a date is when the model was listed there. Descriptions are the model listings. Each model is compared with an earlier model in the same line or tier from the same provider, where one exists. Prices are list prices per million tokens.</p>`;
+  return `${accessBar}<div class="toolbar"><div class="chips" role="group" aria-label="Filter by provider">${chips}</div></div>
+    ${models.length ? tlChart(provs, models) + sections : '<div class="empty">No models match these filters.</div>'}
+    ${note}`;
 }
 
 function modelsView() {
   const btn = (v, label) => `<button type="button" aria-pressed="${state.mview === v}" data-mview="${v}">${label}</button>`;
   const seg = `<div class="seg" role="group" aria-label="Model view">${btn('timeline', `12-month timeline${TL ? ` (${TL.models.length})` : ''}`)}${btn('week', `New this week (${MODELS.length})`)}</div>`;
-  return `<h2 class="page-title">Language models</h2><div class="models-head">${seg}<p>${state.mview === 'timeline' ? 'Every major release from the leading providers over the last 12 months, each compared with its direct predecessor.' : 'Models first listed in the past 7 days.'}</p></div><div>${state.mview === 'timeline' ? timelineView() : weekView()}</div>`;
+  return `<h2 class="page-title">Language models</h2><div class="models-head">${seg}<p>${state.mview === 'timeline' ? 'Notable releases from tracked providers over the last 12 months, compared with earlier versions where one exists.' : 'Models first listed in the past 7 days.'}</p></div><div>${state.mview === 'timeline' ? timelineView() : weekView()}</div>`;
 }
 function sourcesView() {
   const meta = DATA.meta || {};
@@ -712,6 +782,7 @@ function sourcesView() {
 /* ---------- routing ---------- */
 const hashFor = () => '#' + state.tab + ((state.tab === 'ai' || state.tab === 'db') && state[state.tab] !== 'All' ? '/' + encodeURIComponent(state[state.tab]) : '');
 function render(keepScroll) {
+  hideTip();
   renderTabs();
   const v = $('view');
   if (state.tab === 'overview') v.innerHTML = overview();
@@ -746,6 +817,45 @@ function readRoute() {
 }
 window.addEventListener('popstate', () => { if (readRoute()) render(); });
 
+/* ---------- company tooltip (hover, keyboard focus or tap) ---------- */
+const tip = $('tip');
+let tipFor = null, tipTimer = 0;
+function placeTip() {
+  const r = tipFor.getBoundingClientRect(), gap = 8;
+  const below = r.bottom + gap + tip.offsetHeight <= innerHeight;
+  tip.style.left = `${Math.max(16, Math.min(r.left, document.documentElement.clientWidth - tip.offsetWidth - 16))}px`;
+  tip.style.top = `${below ? r.bottom + gap : r.top - gap - tip.offsetHeight}px`;
+}
+function showTip(el) {
+  clearTimeout(tipTimer);
+  if (tipFor && tipFor !== el) tipFor.removeAttribute('aria-describedby');
+  const p = profileOf(el.dataset.who, el.dataset.label);
+  tip.innerHTML = p ? `<b>${esc(p.country)}</b>${esc(p.about)}` : '<b>Country not on file</b>No company profile has been added for this publisher yet.';
+  tip.hidden = false;
+  tipFor = el;
+  el.setAttribute('aria-describedby', 'tip');
+  placeTip();
+}
+function hideTip() {
+  clearTimeout(tipTimer);
+  if (tipFor) tipFor.removeAttribute('aria-describedby');
+  tipFor = null;
+  tip.hidden = true;
+}
+// A short delay lets the pointer travel from the name onto the tooltip.
+const hideSoon = () => { clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 150); };
+const whoOf = (e) => e.target.closest('[data-who]');
+$('view').addEventListener('mouseover', (e) => { const el = whoOf(e); if (el) showTip(el); });
+$('view').addEventListener('mouseout', (e) => { if (whoOf(e)) hideSoon(); });
+$('view').addEventListener('focusin', (e) => { const el = whoOf(e); if (el) showTip(el); });
+$('view').addEventListener('focusout', (e) => { if (whoOf(e)) hideTip(); });
+tip.addEventListener('mouseenter', () => clearTimeout(tipTimer));
+tip.addEventListener('mouseleave', hideSoon);
+document.addEventListener('click', (e) => { const el = whoOf(e); if (el) showTip(el); else if (!tip.contains(e.target)) hideTip(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') hideTip(); });
+window.addEventListener('scroll', () => { if (tipFor) placeTip(); }, { capture: true, passive: true });
+window.addEventListener('resize', hideTip);
+
 // Only one "also making news" summary open at a time keeps the overview layout steady.
 $('view').addEventListener('toggle', (e) => {
   const d = e.target;
@@ -761,6 +871,8 @@ $('tabs').addEventListener('click', (e) => {
 $('view').addEventListener('click', (e) => {
   const mv = e.target.closest('[data-mview]');
   if (mv) { state.mview = mv.dataset.mview; render(true); refocus('data-mview', state.mview); return; }
+  const ac = e.target.closest('[data-access]');
+  if (ac) { state.access = ac.dataset.access; render(true); refocus('data-access', state.access); return; }
   const pv = e.target.closest('[data-prov]');
   if (pv) { state.prov = pv.dataset.prov; render(true); refocus('data-prov', state.prov); return; }
   const dot = e.target.closest('[data-pick]');

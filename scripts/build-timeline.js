@@ -17,57 +17,96 @@ const UA = { 'User-Agent': 'ai-databricks-daily-bot/1.0' };
 
 // Each provider lists the model lines worth plotting. `line` decides which earlier model counts as
 // the "previous version"; `fallback` is the line to look in when a line has no earlier model yet.
+// The patterns accept any version number, so new generations are picked up without editing them.
 // Returning null skips a model (image/audio/code-variant/size-variant models are not milestones).
+// `size` marks releases that ship in several sizes: only the largest of a batch is plotted.
+const line = (name, fallback = [], size = 0) => ({ line: name, fallback, size });
+
 const PROVIDERS = [
-  { key: 'openai', label: 'OpenAI', color: '#10a37f', prefix: 'openai/', classify(slug) {
-    if (/codex|audio|image|chat-latest|-pro$/.test(slug)) return null;
-    const m = /^gpt-([\d.]+)(?:-(astra|sol|terra|luna|mini|nano))?$/.exec(slug);
+  { key: 'openai', label: 'OpenAI', color: '#10a37f', prefixes: ['openai/'], classify(slug) {
+    const oss = /^gpt-oss(?:-[\d.]+)?-(\d+)b$/.exec(slug);
+    if (oss) return line('oss', [], +oss[1]);
+    if (/codex|audio|image|chat|search|realtime|transcribe|tts|-pro$/.test(slug)) return null;
+    const m = /^gpt-[\d.]+(?:-([a-z]+))?$/.exec(slug);
     if (!m) return null;
-    const tier = m[2] || 'core';
-    return { line: tier === 'astra' ? 'core' : tier, fallback: ['core'] };
+    const tier = !m[1] || m[1] === 'astra' ? 'core' : m[1];
+    return line(tier, ['core']);
   } },
-  { key: 'anthropic', label: 'Anthropic', color: '#d97757', prefix: 'anthropic/', classify(slug) {
-    const m = /^claude-(opus|sonnet|haiku|fable)-[\d.]+$/.exec(slug);
-    return m ? { line: m[1], fallback: m[1] === 'fable' ? ['opus'] : [] } : null;
+  { key: 'anthropic', label: 'Anthropic', color: '#d97757', prefixes: ['anthropic/'], classify(slug) {
+    const m = /^claude-([a-z]+)-[\d.]+$/.exec(slug);
+    return m ? line(m[1], ['opus', 'sonnet', 'haiku'].includes(m[1]) ? [] : ['opus']) : null;
   } },
-  { key: 'google', label: 'Google', color: '#4285f4', prefix: 'google/', classify(slug) {
-    if (/image|lyria|customtools|nano-banana/.test(slug)) return null;
-    if (/^gemma-4-31b/.test(slug)) return { line: 'gemma', fallback: [] };
-    if (/^gemma/.test(slug)) return null;
-    if (/^gemini-omni/.test(slug)) return { line: 'omni', fallback: [] };
-    if (/^gemini-4-/.test(slug)) return { line: 'gemini4', fallback: ['pro', 'flash'] };
-    if (/flash-lite/.test(slug)) return { line: 'flash-lite', fallback: [] };
-    if (/flash/.test(slug)) return { line: 'flash', fallback: [] };
-    if (/pro/.test(slug)) return { line: 'pro', fallback: [] };
-    return null;
+  { key: 'google', label: 'Google', color: '#4285f4', prefixes: ['google/'], classify(slug) {
+    if (/image|lyria|customtools|nano-banana|embed|tts|audio/.test(slug)) return null;
+    const gemma = /^gemma-[\d.]+-(\d+)b(?:-a\d+b)?(?:-it)?$/.exec(slug);
+    if (gemma) return line('gemma', [], +gemma[1]);
+    if (!/^gemini-/.test(slug)) return null;
+    if (/^gemini-omni/.test(slug)) return line('omni');
+    if (/flash-lite/.test(slug)) return line('flash-lite');
+    if (/flash/.test(slug)) return line('flash');
+    if (/-pro(-|$)/.test(slug)) return line('pro');
+    return /^gemini-[\d.]+-[a-z]+$/.test(slug) ? line('named', ['pro', 'flash']) : null;
   } },
-  { key: 'x-ai', label: 'xAI', color: '#2b2b2b', prefix: 'x-ai/', classify(slug) {
-    return /^grok-4[\d.]*$/.test(slug) ? { line: 'grok', fallback: [] } : null;
+  { key: 'meta', label: 'Meta', color: '#0a7cff', prefixes: ['meta/', 'meta-llama/'], classify(slug) {
+    if (/contributor|guard/.test(slug)) return null;
+    const muse = /^muse-([a-z]+(?:-open)?)(?:-[\d.]+)?(?:-\d+b)?$/.exec(slug);
+    if (muse) return line(muse[1], muse[1].endsWith('-open') ? [muse[1].slice(0, -5)] : []);
+    const llama = /^llama-[\d.]+-(?:(scout|maverick|behemoth)|(\d+)b-instruct)$/.exec(slug);
+    return llama ? line(llama[1] || 'llama', [], +(llama[2] || 0)) : null;
   } },
-  { key: 'deepseek', label: 'DeepSeek', color: '#4d6bfe', prefix: 'deepseek/', classify(slug) {
-    if (/vision|exp/.test(slug)) return null;
-    if (/flash/.test(slug)) return { line: 'flash', fallback: ['chat'] };
-    if (/pro/.test(slug)) return { line: 'pro', fallback: ['chat'] };
-    return /^deepseek-v3\.2$/.test(slug) ? { line: 'chat', fallback: [] } : null;
+  { key: 'x-ai', label: 'xAI', color: '#2b2b2b', prefixes: ['x-ai/'], classify(slug) {
+    return /^grok-\d+(\.\d+)?$/.test(slug) ? line('grok') : null;
   } },
-  { key: 'qwen', label: 'Alibaba Qwen', color: '#615cef', prefix: 'qwen/', classify(slug) {
-    if (/^qwen3\.5-397b|max|^qwen3\.8-2\.4t/.test(slug)) return { line: 'flagship', fallback: [] };
-    if (/^qwen3\.5-plus-02-15$|^qwen3\.[67]-plus$/.test(slug)) return { line: 'plus', fallback: [] };
-    if (/^qwen3\.\d-flash/.test(slug)) return { line: 'flash', fallback: [] };
-    return null;
+  { key: 'deepseek', label: 'DeepSeek', color: '#4d6bfe', prefixes: ['deepseek/'], classify(slug) {
+    if (/vision|exp|distill|terminus/.test(slug)) return null;
+    if (/^deepseek-r\d+(-\d{4})?$/.test(slug)) return line('reasoning');
+    const m = /^deepseek-v[\d.]+(?:-(flash|pro))?(?:-\d{4})?$/.exec(slug);
+    return m ? (m[1] ? line(m[1], ['chat']) : line('chat')) : null;
   } },
-  { key: 'mistralai', label: 'Mistral', color: '#fa520f', prefix: 'mistralai/', classify(slug) {
-    const m = /^(mistral-large|mistral-medium|mistral-small|devstral)/.exec(slug);
-    return m ? { line: m[1], fallback: [] } : null;
+  { key: 'qwen', label: 'Alibaba Qwen', color: '#615cef', prefixes: ['qwen/'], classify(slug) {
+    if (/^qwen[\d.]+-max(-prime|-\d{4})?$/.test(slug)) return line('flagship');
+    const big = /^qwen[\d.]+-([\d.]+)(b|t)-a\d+b$/.exec(slug);
+    if (big) return big[2] === 't' || +big[1] >= 300 ? line('flagship') : null;
+    if (/^qwen[\d.]+-plus(-\d\d-\d\d)?$/.test(slug)) return line('plus');
+    return /^qwen[\d.]+-flash(-\d\d-\d\d)?$/.test(slug) ? line('flash') : null;
   } },
-  { key: 'nvidia', label: 'NVIDIA', color: '#76b900', prefix: 'nvidia/', classify(slug) {
-    const m = /^nemotron-3(?:\.5)?-(nano|super|ultra|lightning)/.exec(slug);
-    return m ? { line: m[1], fallback: [] } : null;
+  { key: 'mistralai', label: 'Mistral', color: '#fa520f', prefixes: ['mistralai/'], classify(slug) {
+    const m = /^(mistral-(?:large|medium|small|ultra)|devstral|magistral)(?=-|$)/.exec(slug);
+    return m ? line(m[1]) : null;
   } },
-  { key: 'amazon', label: 'Amazon', color: '#ff9900', prefix: 'amazon/', classify(slug) {
-    return /^nova-2/.test(slug) ? { line: 'nova', fallback: [] } : null;
+  { key: 'z-ai', label: 'Z.ai', color: '#2f5597', prefixes: ['z-ai/'], classify(slug) {
+    const m = /^glm-[\d.]+(?:-(flash|turbo|prime|air))?$/.exec(slug);
+    return m ? line(m[1] || 'core', ['core']) : null;
+  } },
+  { key: 'moonshotai', label: 'Moonshot Kimi', color: '#0f9d9a', prefixes: ['moonshotai/'], classify(slug) {
+    const m = /^kimi-k[\d.]+(?:-(code|pro|thinking))?(?:-\d{4})?$/.exec(slug);
+    return m ? line(m[1] === 'code' ? 'code' : 'core', ['core']) : null;
+  } },
+  { key: 'minimax', label: 'MiniMax', color: '#e5356b', prefixes: ['minimax/'], classify(slug) {
+    const m = /^minimax-m[\d.]+(?:-(flash|pro))?$/.exec(slug);
+    return m ? line(m[1] || 'core', ['core']) : null;
+  } },
+  { key: 'stepfun', label: 'StepFun', color: '#8b5cf6', prefixes: ['stepfun/'], classify(slug) {
+    const m = /^step-[\d.]+(?:-(flash|preview))?$/.exec(slug);
+    return m ? line(m[1] === 'flash' ? 'flash' : 'core', ['core']) : null;
+  } },
+  { key: 'cohere', label: 'Cohere', color: '#39594d', prefixes: ['cohere/'], classify(slug) {
+    if (/vision|translate|embed|rerank/.test(slug)) return null;
+    return /^command-[a-z](-plus|-reasoning)?(-\d\d-\d{4})?$/.test(slug) ? line('command') : null;
+  } },
+  { key: 'nvidia', label: 'NVIDIA', color: '#76b900', prefixes: ['nvidia/'], classify(slug) {
+    const m = /^nemotron-[\d.]+-(nano|super|ultra|lightning)(?=-|$)/.exec(slug);
+    return m ? line(m[1]) : null;
+  } },
+  { key: 'amazon', label: 'Amazon', color: '#ff9900', prefixes: ['amazon/'], classify(slug) {
+    if (/^ergo(-|$)/.test(slug)) return line('ergo');
+    const m = /^nova(?:-\d+)?-(micro|lite|pro|premier)(?=-|$)/.exec(slug);
+    return m ? line(`nova-${m[1]}`) : null;
   } }
 ];
+
+const isOpenWeight = (m) =>
+  Boolean(m.hugging_face_id) || /\bopen[- ]weights?\b|\bopen[- ]source (model|llm)\b/i.test(m.description || '');
 
 const fmtTokens = (n) => (!n ? null : n >= 1e6 ? `${+(n / 1e6).toFixed(2)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}K` : String(n));
 const perM = (v) => { const n = Number(v) * 1e6; return Number.isFinite(n) && n > 0 ? +n.toFixed(3) : null; };
@@ -144,16 +183,22 @@ async function main() {
   const all = [];
   for (const prov of PROVIDERS) {
     for (const m of catalog) {
-      if (!m.id.startsWith(prov.prefix)) continue;
-      const c = prov.classify(m.id.slice(prov.prefix.length));
+      const prefix = prov.prefixes.find((p) => m.id.startsWith(p));
+      if (!prefix) continue;
+      const c = prov.classify(m.id.slice(prefix.length));
       if (!c) continue;
       all.push({
-        id: m.id, provider: prov.key, line: c.line, fallback: c.fallback, created: m.created,
+        id: m.id, provider: prov.key, line: c.line, fallback: c.fallback, size: c.size, created: m.created,
+        access: isOpenWeight(m) ? 'open' : 'closed',
         name: cleanName(m.name), releaseDate: iso(m.created), shortDescription: String(m.description || '').replace(/<[^>]+>/g, '').trim(),
         contextLength: m.context_length || null, inputPerM: perM(m.pricing?.prompt), outputPerM: perM(m.pricing?.completion)
       });
     }
   }
+  // Of several sizes released within two weeks of each other, keep only the largest.
+  const outsized = new Set(all.filter((m) => m.size && all.some((o) =>
+    o.provider === m.provider && o.line === m.line && o.size > m.size && Math.abs(o.created - m.created) < 14 * 86400)));
+  all.splice(0, all.length, ...all.filter((m) => !outsized.has(m)));
   all.sort((a, b) => a.created - b.created);
 
   const picked = all.filter((m) => m.created >= cutoffSec);
@@ -168,11 +213,12 @@ async function main() {
     const old = cache.get(m.id) || {};
     const description = old.description && old.descriptionFull ? old.description : await fullDescription(m.id, m.shortDescription);
     const entry = {
-      id: m.id, provider: m.provider, line: m.line, name: m.name, releaseDate: m.releaseDate, description,
+      id: m.id, provider: m.provider, line: m.line, access: m.access, name: m.name, releaseDate: m.releaseDate, description,
       descriptionFull: description.length > m.shortDescription.length || !!old.descriptionFull,
       contextLength: m.contextLength, inputPerM: m.inputPerM, outputPerM: m.outputPerM,
       previous: prev ? { id: prev.id, name: prev.name, releaseDate: prev.releaseDate } : null,
-      jump: old.jump || '', summary: old.summary || ''
+      // A saved comparison is only valid while it refers to the same predecessor.
+      jump: (old.previous?.id || null) === (prev?.id || null) ? old.jump || '' : '', summary: old.summary || ''
     };
     entry.deltas = deltasOf(entry, prev);
     models.push({ entry, prev });
