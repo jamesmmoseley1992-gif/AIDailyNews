@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:42:44.147Z",
+  "generatedAt": "2026-12-02T12:25:13.200Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -49,40 +49,6 @@
     }
   ],
   "models": [
-    {
-      "id": "mistralai/mistral-large-2512",
-      "provider": "mistralai",
-      "line": "mistral-large",
-      "name": "Mistral Large 3 2512",
-      "releaseDate": "2025-12-01",
-      "description": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
-      "descriptionFull": false,
-      "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 1.5,
-      "previous": {
-        "id": "mistralai/mistral-large-2407",
-        "name": "Mistral Large 2407",
-        "releaseDate": "2024-11-19"
-      },
-      "jump": "A full generational leap over Mistral Large 2 (2407): a sparse mixture-of-experts design with 41B active of 675B total parameters, released under Apache 2.0. Context doubles from 131K to 262K tokens while price falls by 75%, from $2/$6 to $0.50/$1.50 per million.",
-      "summary": "Mistral Large 3 2512 is Mistral’s most capable model to date, featuring a sparse mixture-of-experts architecture with 41B active parameters (675B total), and released under the Apache 2.0 license.",
-      "deltas": {
-        "daysSince": 377,
-        "context": {
-          "from": 131072,
-          "to": 262144
-        },
-        "input": {
-          "from": 2,
-          "to": 0.5
-        },
-        "output": {
-          "from": 6,
-          "to": 1.5
-        }
-      }
-    },
     {
       "id": "amazon/nova-2-lite-v1",
       "provider": "amazon",
@@ -626,8 +592,8 @@
       "description": "DeepSeek V4 Flash is an efficiency-optimized Mixture-of-Experts model from DeepSeek with 284B total parameters and 13B activated parameters, supporting a 1M-token context window. It is designed for fast inference and high-throughput workloads, while maintaining strong reasoning and coding performance.\n\nThe model includes hybrid attention for efficient long-context processing. Reasoning efforts `high` and `xhigh` are supported; `xhigh` maps to max reasoning. It is well suited for applications such as coding assistants, chat systems, and agent workflows where responsiveness and cost efficiency are important.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.09,
-      "outputPerM": 0.18,
+      "inputPerM": 0.12,
+      "outputPerM": 0.17,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -643,11 +609,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.09
+          "to": 0.12
         },
         "output": {
           "from": 0.38,
-          "to": 0.18
+          "to": 0.17
         }
       }
     },
@@ -660,8 +626,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.796,
-      "outputPerM": 1.551,
+      "inputPerM": 0.888,
+      "outputPerM": 1.508,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -677,11 +643,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.796
+          "to": 0.888
         },
         "output": {
           "from": 0.38,
-          "to": 1.551
+          "to": 1.508
         }
       }
     },
@@ -1354,11 +1320,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.09,
+          "from": 0.12,
           "to": 0.046
         },
         "output": {
-          "from": 0.18,
+          "from": 0.17,
           "to": 0.27
         }
       }
@@ -1372,8 +1338,8 @@
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that benefit from domain-specific customization.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.07,
-      "outputPerM": 0.2,
+      "inputPerM": 0.05,
+      "outputPerM": 0.16,
       "previous": null,
       "jump": "New small, fast member of the Nemotron 3.5 generation: 30B total with only 3B active, a 1M-token context and open weights for high-throughput agents and customised domain tasks.",
       "summary": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
@@ -1404,11 +1370,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.796,
+          "from": 0.888,
           "to": 0.111
         },
         "output": {
-          "from": 1.551,
+          "from": 1.508,
           "to": 4.3
         }
       }
