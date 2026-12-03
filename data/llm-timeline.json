@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:43:44.128Z",
+  "generatedAt": "2026-12-03T14:10:44.573Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -245,8 +245,8 @@
       "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed visual and text tokens, it delivers strong performance in general reasoning, visual coding, and agentic tool-calling.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.6,
-      "outputPerM": 3,
+      "inputPerM": 0.5,
+      "outputPerM": 2.5,
       "previous": null,
       "jump": "",
       "summary": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm.",
@@ -905,11 +905,11 @@
           "to": 262144
         },
         "input": {
-          "from": 0.6,
+          "from": 0.5,
           "to": 0.65
         },
         "output": {
-          "from": 3,
+          "from": 2.5,
           "to": 3.41
         }
       }
@@ -959,8 +959,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.671,
-      "outputPerM": 1.566,
+      "inputPerM": 0.847,
+      "outputPerM": 1.523,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -976,11 +976,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.671
+          "to": 0.847
         },
         "output": {
           "from": 0.38,
-          "to": 1.566
+          "to": 1.523
         }
       }
     },
@@ -1832,7 +1832,7 @@
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.046,
+      "inputPerM": 0.045,
       "outputPerM": 0.27,
       "previous": {
         "id": "deepseek/deepseek-v4-flash",
@@ -1849,7 +1849,7 @@
         },
         "input": {
           "from": 0.09,
-          "to": 0.046
+          "to": 0.045
         },
         "output": {
           "from": 0.18,
@@ -1919,7 +1919,7 @@
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that benefit from domain-specific customization.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.05,
+      "inputPerM": 0.06,
       "outputPerM": 0.16,
       "previous": null,
       "jump": "New small, fast member of the Nemotron 3.5 generation: 30B total with only 3B active, a 1M-token context and open weights for high-throughput agents and customised domain tasks.",
@@ -1936,8 +1936,8 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 0.275,
-      "outputPerM": 4.3,
+      "inputPerM": 0.166,
+      "outputPerM": 4.4,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek V4 Pro 0423",
@@ -1952,12 +1952,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.671,
-          "to": 0.275
+          "from": 0.847,
+          "to": 0.166
         },
         "output": {
-          "from": 1.566,
-          "to": 4.3
+          "from": 1.523,
+          "to": 4.4
         }
       }
     },
@@ -2083,7 +2083,7 @@
         "name": "GLM 5.2",
         "releaseDate": "2026-06-16"
       },
-      "jump": "",
+      "jump": "GLM 5.3 improves on GLM 5.2 in coding capabilities and the balance between performance and token efficiency, while updating reasoning effort options to include low, high, and max as default. Additionally, its pricing shifted from $0.007 input and $5.8 output per million tokens to $0.07 input and $1.4 output per million tokens, while maintaining the same 1M-token context window.",
       "summary": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks.",
       "deltas": {
         "daysSince": 63,
@@ -2099,8 +2099,7 @@
           "from": 5.8,
           "to": 1.4
         }
-      },
-      "jumpIsSpecsOnly": true
+      }
     },
     {
       "id": "qwen/qwen3.8-flash",
@@ -2154,7 +2153,7 @@
         "name": "GLM 4.7 Flash",
         "releaseDate": "2026-01-19"
       },
-      "jump": "",
+      "jump": "GLM 5.3 Flash transitions to a native multimodal model with a hybrid sparse and linear attention architecture, expanding its context window to 1,048,576 tokens while pricing shifts to $0.15 per 1M input tokens and $0.5 per 1M output tokens. It is suited for efficient coding and long-horizon agent tasks compared to the previous 30B-class GLM 4.7 Flash which had a 131,072 token context and priced at $0.061 per 1M input and $0.4 per 1M output tokens.",
       "summary": "GLM-5.3-Flash is a native multimodal model from Z.ai.",
       "deltas": {
         "daysSince": 219,
@@ -2170,8 +2169,7 @@
           "from": 0.4,
           "to": 0.5
         }
-      },
-      "jumpIsSpecsOnly": true
+      }
     },
     {
       "id": "anthropic/claude-fable-5.1",
@@ -2374,7 +2372,7 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.046,
+          "from": 0.045,
           "to": 0.051
         },
         "output": {
@@ -2769,23 +2767,6 @@
       }
     },
     {
-      "id": "stepfun/step-5-preview",
-      "provider": "stepfun",
-      "line": "core",
-      "access": "open",
-      "name": "Step 5 Preview",
-      "releaseDate": "2026-10-08",
-      "description": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters). It performs strongly in software engineering and professional knowledge work, with particular strength in finance.\n\nIt is designed for extended tasks that span large codebases and documents, using tools and refining results over multiple steps.",
-      "descriptionFull": true,
-      "contextLength": 262144,
-      "inputPerM": 1,
-      "outputPerM": 2.7,
-      "previous": null,
-      "jump": "",
-      "summary": "Step 5 Preview is StepFun's flagship model for agentic work, built on a sparse Mixture-of-Experts architecture (27B active / 600B total parameters).",
-      "deltas": null
-    },
-    {
       "id": "meta/muse-wonder",
       "provider": "meta",
       "line": "wonder",
@@ -2952,8 +2933,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2969,11 +2950,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
@@ -2994,7 +2975,7 @@
         "name": "Kimi K3",
         "releaseDate": "2026-07-16"
       },
-      "jump": "",
+      "jump": "Kimi K3.1 Pro expands its predecessor's capabilities by adding native video understanding, 3D creation, financial research, and end-to-end agentic knowledge work while maintaining the 1M-token context window. Financially, its pricing shifted from $0.192 input and $16 output per million tokens in Kimi K3 to $0.253 input and $8.8 output per million tokens.",
       "summary": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window.",
       "deltas": {
         "daysSince": 99,
@@ -3010,8 +2991,7 @@
           "from": 16,
           "to": 8.8
         }
-      },
-      "jumpIsSpecsOnly": true
+      }
     },
     {
       "id": "openai/gpt-6.1-terra",
@@ -3374,29 +3354,10 @@
       "contextLength": 1000000,
       "inputPerM": 1,
       "outputPerM": 2.7,
-      "previous": {
-        "id": "stepfun/step-5-preview",
-        "name": "Step 5 Preview",
-        "releaseDate": "2026-10-08"
-      },
+      "previous": null,
       "jump": "",
       "summary": "Step 5 is StepFun’s latest flagship model for agentic work, built on a sparse Mixture-of-Experts (MoE) architecture with 27B active and 600B total parameters.",
-      "deltas": {
-        "daysSince": 53,
-        "context": {
-          "from": 262144,
-          "to": 1000000
-        },
-        "input": {
-          "from": 1,
-          "to": 1
-        },
-        "output": {
-          "from": 2.7,
-          "to": 2.7
-        }
-      },
-      "jumpIsSpecsOnly": true
+      "deltas": null
     },
     {
       "id": "amazon/ergo-1.0",
