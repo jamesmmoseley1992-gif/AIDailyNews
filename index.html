@@ -47,8 +47,8 @@
 
     --space-xs: .5rem; --space-sm: .8rem; --space-md: 1.15rem; --space-lg: 1.75rem; --space-xl: 2.6rem;
     --space-section: clamp(3rem, 2.2rem + 3vw, 5.5rem);
-    --gutter: clamp(1rem, .4rem + 2.6vw, 3rem);
-    --wrap: 84rem; --measure: 65ch; --radius: 2px;
+    --gutter: clamp(1.125rem, 1.7vw, 2.5rem);
+    --measure: 65ch; --radius: 2px;
     --shadow-2: 0 1px 2px rgba(18,26,43,.05), 0 10px 28px -10px rgba(18,26,43,.16);
     --ease-out: cubic-bezier(.22, 1, .36, 1);
     color-scheme: light;
@@ -78,7 +78,7 @@
   a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
   ::selection { background: color-mix(in srgb, var(--gold) 40%, transparent); }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--radius); }
-  .wrap { width: min(100% - 2 * var(--gutter), var(--wrap)); margin-inline: auto; }
+  .wrap { margin-inline: var(--gutter); }
   .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .skip { position: absolute; left: var(--gutter); top: -4rem; z-index: 50; background: var(--blue); color: var(--on-blue); padding: .6rem 1rem; font-weight: 700; }
   .skip:focus { top: .5rem; }
