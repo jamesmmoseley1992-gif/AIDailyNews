@@ -6,7 +6,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>AI &amp; Databricks Daily</title>
+<title>AI &amp; Data Daily</title>
 <meta name="description" content="A twice-daily briefing on AI news, Databricks updates, and newly released closed and open-weight language models." />
 <meta name="theme-color" content="#00448e" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%2300448e'/%3E%3Cpath d='M7 9h18M7 14h18' stroke='%23d5ad36' stroke-width='2'/%3E%3Cpath d='M7 21h11' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E" />
@@ -365,7 +365,7 @@
 <body>
 <a class="skip" href="#view">Skip to content</a>
 <header class="wrap mast">
-  <div><p class="eyebrow" id="edition">Daily briefing</p><h1>AI &amp; Databricks Daily</h1></div>
+  <div><p class="eyebrow" id="edition">Daily briefing</p><h1>AI &amp; Data Daily</h1></div>
   <div class="head-right"><p class="stamp" id="stamp">Loading latest briefing&hellip;</p><button class="theme-btn" id="theme-toggle" type="button">Dark mode</button></div>
 </header>
 <nav class="nav" aria-label="Sections"><div class="wrap tabs" id="tabs"></div></nav>
@@ -535,7 +535,7 @@ function renderTabs() {
   document.body.classList.toggle('db', state.tab === 'db');
   const on = $('tabs').querySelector('[aria-current]'); // keep the active tab visible on narrow screens
   $('tabs').scrollLeft = on.offsetLeft - ($('tabs').clientWidth - on.offsetWidth) / 2;
-  document.title = state.tab === 'overview' ? 'AI & Databricks Daily' : `${TABS.find(([k]) => k === state.tab)[1]} | AI & Databricks Daily`;
+  document.title = state.tab === 'overview' ? 'AI & Data Daily' : `${TABS.find(([k]) => k === state.tab)[1]} | AI & Data Daily`;
 }
 
 const matches = (i) => !state.q || [i.title, i.summary, i.source, i.topic].some((t) => String(t || '').toLowerCase().includes(state.q.toLowerCase()));
