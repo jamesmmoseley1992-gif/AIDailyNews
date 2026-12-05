@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:57:32.949Z",
+  "generatedAt": "2026-12-05T02:24:51.320Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -889,8 +889,8 @@
       "description": "Kimi K2.6 is Moonshot AI's next-generation multimodal model, designed for long-horizon coding, coding-driven UI/UX generation, and multi-agent orchestration. It handles complex end-to-end coding tasks across Python, Rust, and Go, and can convert prompts and visual inputs into production-ready interfaces. Its agent swarm architecture scales to hundreds of parallel sub-agents for autonomous task decomposition - delivering documents, websites, and spreadsheets in a single run without human oversight.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.65,
-      "outputPerM": 3.41,
+      "inputPerM": 0.95,
+      "outputPerM": 4,
       "previous": {
         "id": "moonshotai/kimi-k2.5",
         "name": "Kimi K2.5",
@@ -906,11 +906,11 @@
         },
         "input": {
           "from": 0.5,
-          "to": 0.65
+          "to": 0.95
         },
         "output": {
           "from": 2.5,
-          "to": 3.41
+          "to": 4
         }
       }
     },
@@ -940,11 +940,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.26,
+          "from": 0.259,
           "to": 0.09
         },
         "output": {
-          "from": 0.38,
+          "from": 0.8,
           "to": 0.18
         }
       }
@@ -959,8 +959,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.666,
-      "outputPerM": 1.557,
+      "inputPerM": 0.554,
+      "outputPerM": 1.543,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -975,12 +975,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.26,
-          "to": 0.666
+          "from": 0.259,
+          "to": 0.554
         },
         "output": {
-          "from": 0.38,
-          "to": 1.557
+          "from": 0.8,
+          "to": 1.543
         }
       }
     },
@@ -1411,11 +1411,11 @@
           "to": 262144
         },
         "input": {
-          "from": 0.65,
+          "from": 0.95,
           "to": 0.63
         },
         "output": {
-          "from": 3.41,
+          "from": 4,
           "to": 3.5
         }
       }
@@ -1673,11 +1673,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.65,
+          "from": 0.95,
           "to": 0.192
         },
         "output": {
-          "from": 3.41,
+          "from": 4,
           "to": 15.9
         }
       }
@@ -1952,11 +1952,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.666,
+          "from": 0.554,
           "to": 0.131
         },
         "output": {
-          "from": 1.557,
+          "from": 1.543,
           "to": 4.4
         }
       }
@@ -2933,8 +2933,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2950,11 +2950,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
