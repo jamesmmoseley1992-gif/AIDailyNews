@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T14:06:54.593Z",
+  "generatedAt": "2026-12-05T20:42:38.578Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -79,23 +79,6 @@
     }
   ],
   "models": [
-    {
-      "id": "mistralai/devstral-2512",
-      "provider": "mistralai",
-      "line": "devstral",
-      "access": "open",
-      "name": "Devstral 2 2512",
-      "releaseDate": "2025-12-09",
-      "description": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding. It is a 123B-parameter dense transformer model supporting a 256K context window.\n\nDevstral 2 supports exploring codebases and orchestrating changes across multiple files while maintaining architecture-level context. It tracks framework dependencies, detects failures, and retries with corrections—solving challenges like bug fixing and modernizing legacy systems. The model can be fine-tuned to prioritize specific languages or optimize for large enterprise codebases. It is available under a modified MIT license.",
-      "descriptionFull": true,
-      "contextLength": 262144,
-      "inputPerM": 0.4,
-      "outputPerM": 2,
-      "previous": null,
-      "jump": "Debut of Mistral's second-generation coding line: a 123B dense open model with a 256K window built to explore whole codebases, track dependencies, detect failures and retry with fixes.",
-      "summary": "Devstral 2 is a state-of-the-art open-source model by Mistral AI specializing in agentic coding.",
-      "deltas": null
-    },
     {
       "id": "openai/gpt-5.2",
       "provider": "openai",
@@ -960,7 +943,7 @@
       "descriptionFull": true,
       "contextLength": 1048576,
       "inputPerM": 0.89,
-      "outputPerM": 1.585,
+      "outputPerM": 1.507,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -980,7 +963,7 @@
         },
         "output": {
           "from": 0.42,
-          "to": 1.585
+          "to": 1.507
         }
       }
     },
@@ -1956,7 +1939,7 @@
           "to": 0.131
         },
         "output": {
-          "from": 1.585,
+          "from": 1.507,
           "to": 4.4
         }
       }
@@ -2933,8 +2916,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2950,11 +2933,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.15
+          "to": 0.075
         },
         "output": {
           "from": 1.2,
-          "to": 0.6
+          "to": 0.3
         }
       }
     },
