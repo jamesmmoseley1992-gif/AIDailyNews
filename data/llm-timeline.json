@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T21:51:24.334Z",
+  "generatedAt": "2026-12-06T01:37:27.540Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -923,11 +923,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.28,
+          "from": 0.259,
           "to": 0.09
         },
         "output": {
-          "from": 0.42,
+          "from": 0.8,
           "to": 0.18
         }
       }
@@ -958,11 +958,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.28,
+          "from": 0.259,
           "to": 0.89
         },
         "output": {
-          "from": 0.42,
+          "from": 0.8,
           "to": 1.507
         }
       }
@@ -1815,8 +1815,8 @@
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.046,
-      "outputPerM": 0.27,
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
       "previous": {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek V4 Flash 0423",
@@ -1832,11 +1832,11 @@
         },
         "input": {
           "from": 0.09,
-          "to": 0.046
+          "to": 0.06
         },
         "output": {
           "from": 0.18,
-          "to": 0.27
+          "to": 0.18
         }
       }
     },
@@ -2355,11 +2355,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.046,
+          "from": 0.06,
           "to": 0.05
         },
         "output": {
-          "from": 0.27,
+          "from": 0.18,
           "to": 0.48
         }
       }
@@ -2916,8 +2916,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2933,11 +2933,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
@@ -2952,7 +2952,7 @@
       "descriptionFull": true,
       "contextLength": 1048576,
       "inputPerM": 0.253,
-      "outputPerM": 8.8,
+      "outputPerM": 8.1,
       "previous": {
         "id": "moonshotai/kimi-k3",
         "name": "Kimi K3",
@@ -2972,7 +2972,7 @@
         },
         "output": {
           "from": 15.9,
-          "to": 8.8
+          "to": 8.1
         }
       }
     },
