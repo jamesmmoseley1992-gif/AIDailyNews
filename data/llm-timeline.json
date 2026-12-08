@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T06:44:58.917Z",
+  "generatedAt": "2026-12-08T14:08:12.636Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -942,8 +942,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.89,
-      "outputPerM": 1.507,
+      "inputPerM": 0.859,
+      "outputPerM": 1.522,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -959,11 +959,11 @@
         },
         "input": {
           "from": 0.28,
-          "to": 0.89
+          "to": 0.859
         },
         "output": {
           "from": 0.42,
-          "to": 1.507
+          "to": 1.522
         }
       }
     },
@@ -1291,8 +1291,8 @@
       "description": "Qwen3.7-Plus is a cost-effective model in Alibaba's Qwen3.7 series. It supports text and image input with text output, building on the series' text capabilities with a comprehensive upgrade to its vision-language abilities while retaining full-stack, agent-level intelligence for coding, tool use, and productivity workflows. Its distinguishing trait is multi-modal interactive hybrid agent capability: it can perceive real-world scenes, read screens and interact with GUIs, generate code from visual references, and perform end-to-end navigation within mobile apps.",
       "descriptionFull": true,
       "contextLength": 1000000,
-      "inputPerM": 0.32,
-      "outputPerM": 1.28,
+      "inputPerM": 0.221,
+      "outputPerM": 0.881,
       "previous": {
         "id": "qwen/qwen3.6-plus",
         "name": "Qwen3.6 Plus",
@@ -1308,11 +1308,11 @@
         },
         "input": {
           "from": 0.325,
-          "to": 0.32
+          "to": 0.221
         },
         "output": {
           "from": 1.95,
-          "to": 1.28
+          "to": 0.881
         }
       }
     },
@@ -1815,8 +1815,8 @@
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.06,
-      "outputPerM": 0.18,
+      "inputPerM": 0.046,
+      "outputPerM": 0.27,
       "previous": {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek V4 Flash 0423",
@@ -1832,11 +1832,11 @@
         },
         "input": {
           "from": 0.09,
-          "to": 0.06
+          "to": 0.046
         },
         "output": {
           "from": 0.18,
-          "to": 0.18
+          "to": 0.27
         }
       }
     },
@@ -1919,7 +1919,7 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 0.3,
+      "inputPerM": 0.195,
       "outputPerM": 4.4,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
@@ -1935,11 +1935,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.89,
-          "to": 0.3
+          "from": 0.859,
+          "to": 0.195
         },
         "output": {
-          "from": 1.507,
+          "from": 1.522,
           "to": 4.4
         }
       }
@@ -2094,8 +2094,8 @@
       "description": "Qwen3.8 Flash is a multimodal reasoning model from Alibaba. It is suited for coding assistance, agentic workflows, visual understanding, document and codebase analysis, desktop interaction, chart analysis, and long-video analysis.",
       "descriptionFull": false,
       "contextLength": 1000000,
-      "inputPerM": 0.15,
-      "outputPerM": 0.47,
+      "inputPerM": 0.113,
+      "outputPerM": 0.382,
       "previous": {
         "id": "qwen/qwen3.7-flash",
         "name": "Qwen3.7 Flash",
@@ -2111,11 +2111,11 @@
         },
         "input": {
           "from": 0.03,
-          "to": 0.15
+          "to": 0.113
         },
         "output": {
           "from": 0.13,
-          "to": 0.47
+          "to": 0.382
         }
       }
     },
@@ -2355,11 +2355,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.06,
+          "from": 0.046,
           "to": 0.05
         },
         "output": {
-          "from": 0.18,
+          "from": 0.27,
           "to": 0.48
         }
       }
