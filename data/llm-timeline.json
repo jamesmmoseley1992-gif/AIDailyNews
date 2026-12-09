@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:39:40.835Z",
+  "generatedAt": "2026-12-09T04:42:30.823Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -1326,8 +1326,8 @@
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it supports text input and output with a context window of up to 1M tokens. It is suited for long-running agentic workflows, including agent orchestration, coding agents, deep research, and complex enterprise tasks.\n\nIt is particularly strong at multi-step reasoning and planning, with high-throughput inference designed for high-volume agent pipelines. It is part of the NVIDIA Nemotron family of open models for agentic AI.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 2.2,
+      "inputPerM": 0.6,
+      "outputPerM": 2.4,
       "previous": null,
       "jump": "Top of the Nemotron 3 line: a 550B hybrid Transformer-Mamba MoE with 55B active parameters, built for agent orchestration, coding agents and deep research, still open.",
       "summary": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE).",
@@ -1919,7 +1919,7 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 0.3,
+      "inputPerM": 0.296,
       "outputPerM": 4.4,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
@@ -1936,7 +1936,7 @@
         },
         "input": {
           "from": 0.89,
-          "to": 0.3
+          "to": 0.296
         },
         "output": {
           "from": 1.507,
@@ -2129,8 +2129,8 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.105,
-      "outputPerM": 0.34,
+      "inputPerM": 0.042,
+      "outputPerM": 0.184,
       "previous": {
         "id": "z-ai/glm-4.7-flash",
         "name": "GLM 4.7 Flash",
@@ -2146,11 +2146,11 @@
         },
         "input": {
           "from": 0.061,
-          "to": 0.105
+          "to": 0.042
         },
         "output": {
           "from": 0.4,
-          "to": 0.34
+          "to": 0.184
         }
       }
     },
@@ -2916,8 +2916,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2933,11 +2933,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
