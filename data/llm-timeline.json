@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:08:02.388Z",
+  "generatedAt": "2026-12-09T20:42:50.056Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -942,8 +942,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.849,
-      "outputPerM": 1.536,
+      "inputPerM": 0.686,
+      "outputPerM": 1.55,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -959,11 +959,11 @@
         },
         "input": {
           "from": 0.28,
-          "to": 0.849
+          "to": 0.686
         },
         "output": {
           "from": 0.42,
-          "to": 1.536
+          "to": 1.55
         }
       }
     },
@@ -1815,8 +1815,8 @@
       "description": "DeepSeek V4 Flash 0731 is a sparse mixture-of-experts model from DeepSeek, with 13B active parameters out of 284B total. This re-post-trained revision is suited for coding, reasoning, and agent workflows. This is the GA release of DeepSeek V4 Flash.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.046,
-      "outputPerM": 0.27,
+      "inputPerM": 0.06,
+      "outputPerM": 0.18,
       "previous": {
         "id": "deepseek/deepseek-v4-flash",
         "name": "DeepSeek V4 Flash 0423",
@@ -1832,11 +1832,11 @@
         },
         "input": {
           "from": 0.09,
-          "to": 0.046
+          "to": 0.06
         },
         "output": {
           "from": 0.18,
-          "to": 0.27
+          "to": 0.18
         }
       }
     },
@@ -1935,11 +1935,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.849,
+          "from": 0.686,
           "to": 0.129
         },
         "output": {
-          "from": 1.536,
+          "from": 1.55,
           "to": 4.4
         }
       }
@@ -2355,11 +2355,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.046,
+          "from": 0.06,
           "to": 0.12
         },
         "output": {
-          "from": 0.27,
+          "from": 0.18,
           "to": 0.48
         }
       }
@@ -2916,8 +2916,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2933,11 +2933,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.15
+          "to": 0.075
         },
         "output": {
           "from": 1.2,
-          "to": 0.6
+          "to": 0.3
         }
       }
     },
