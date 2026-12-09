@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:43:51.101Z",
+  "generatedAt": "2026-12-09T00:39:40.835Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -802,8 +802,8 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on a single task for more than 8 hours, autonomously planning, executing, and improving itself throughout the process, ultimately delivering complete, engineering-grade results.",
       "descriptionFull": true,
       "contextLength": 204800,
-      "inputPerM": 0.764,
-      "outputPerM": 2.402,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
       "previous": {
         "id": "z-ai/glm-5",
         "name": "GLM 5",
@@ -819,11 +819,11 @@
         },
         "input": {
           "from": 1,
-          "to": 0.764
+          "to": 1.4
         },
         "output": {
           "from": 3.2,
-          "to": 2.402
+          "to": 4.4
         }
       }
     },
@@ -942,8 +942,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.683,
-      "outputPerM": 1.551,
+      "inputPerM": 0.89,
+      "outputPerM": 1.507,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -959,11 +959,11 @@
         },
         "input": {
           "from": 0.28,
-          "to": 0.683
+          "to": 0.89
         },
         "output": {
           "from": 0.42,
-          "to": 1.551
+          "to": 1.507
         }
       }
     },
@@ -1326,8 +1326,8 @@
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it supports text input and output with a context window of up to 1M tokens. It is suited for long-running agentic workflows, including agent orchestration, coding agents, deep research, and complex enterprise tasks.\n\nIt is particularly strong at multi-step reasoning and planning, with high-throughput inference designed for high-volume agent pipelines. It is part of the NVIDIA Nemotron family of open models for agentic AI.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.25,
-      "outputPerM": 2,
+      "inputPerM": 0.5,
+      "outputPerM": 2.2,
       "previous": null,
       "jump": "Top of the Nemotron 3 line: a 550B hybrid Transformer-Mamba MoE with 55B active parameters, built for agent orchestration, coding agents and deep research, still open.",
       "summary": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE).",
@@ -1429,11 +1429,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.764,
+          "from": 1.4,
           "to": 0.007
         },
         "output": {
-          "from": 2.402,
+          "from": 4.4,
           "to": 5.8
         }
       }
@@ -1919,7 +1919,7 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 0.126,
+      "inputPerM": 0.3,
       "outputPerM": 4.4,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
@@ -1935,11 +1935,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.683,
-          "to": 0.126
+          "from": 0.89,
+          "to": 0.3
         },
         "output": {
-          "from": 1.551,
+          "from": 1.507,
           "to": 4.4
         }
       }
@@ -2339,7 +2339,7 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision Exp](https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp).\n\nIt is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis. Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds [V4 Pro](https://openrouter.ai/deepseek/deepseek-v4-pro-0813) on performance, speed, and task completion time.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.05,
+      "inputPerM": 0.12,
       "outputPerM": 0.48,
       "previous": {
         "id": "deepseek/deepseek-v4-flash-0731",
@@ -2356,7 +2356,7 @@
         },
         "input": {
           "from": 0.046,
-          "to": 0.05
+          "to": 0.12
         },
         "output": {
           "from": 0.27,
@@ -2897,7 +2897,7 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.05,
+          "from": 0.12,
           "to": 0.02
         },
         "output": {
