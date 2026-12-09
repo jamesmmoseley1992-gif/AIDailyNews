@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T04:42:30.823Z",
+  "generatedAt": "2026-12-09T14:08:02.388Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -802,8 +802,8 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on a single task for more than 8 hours, autonomously planning, executing, and improving itself throughout the process, ultimately delivering complete, engineering-grade results.",
       "descriptionFull": true,
       "contextLength": 204800,
-      "inputPerM": 1.4,
-      "outputPerM": 4.4,
+      "inputPerM": 0.939,
+      "outputPerM": 2.952,
       "previous": {
         "id": "z-ai/glm-5",
         "name": "GLM 5",
@@ -819,11 +819,11 @@
         },
         "input": {
           "from": 1,
-          "to": 1.4
+          "to": 0.939
         },
         "output": {
           "from": 3.2,
-          "to": 4.4
+          "to": 2.952
         }
       }
     },
@@ -942,8 +942,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.89,
-      "outputPerM": 1.507,
+      "inputPerM": 0.849,
+      "outputPerM": 1.536,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -959,11 +959,11 @@
         },
         "input": {
           "from": 0.28,
-          "to": 0.89
+          "to": 0.849
         },
         "output": {
           "from": 0.42,
-          "to": 1.507
+          "to": 1.536
         }
       }
     },
@@ -1429,11 +1429,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 1.4,
+          "from": 0.939,
           "to": 0.007
         },
         "output": {
-          "from": 4.4,
+          "from": 2.952,
           "to": 5.8
         }
       }
@@ -1919,7 +1919,7 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 0.296,
+      "inputPerM": 0.129,
       "outputPerM": 4.4,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
@@ -1935,11 +1935,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.89,
-          "to": 0.296
+          "from": 0.849,
+          "to": 0.129
         },
         "output": {
-          "from": 1.507,
+          "from": 1.536,
           "to": 4.4
         }
       }
