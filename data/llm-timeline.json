@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:02:46.075Z",
+  "generatedAt": "2026-12-12T10:30:50.687Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -908,7 +908,7 @@
       "descriptionFull": true,
       "contextLength": 1048576,
       "inputPerM": 0.89,
-      "outputPerM": 1.579,
+      "outputPerM": 1.507,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -928,7 +928,7 @@
         },
         "output": {
           "from": 0.42,
-          "to": 1.579
+          "to": 1.507
         }
       }
     },
@@ -1904,7 +1904,7 @@
           "to": 0.55
         },
         "output": {
-          "from": 1.579,
+          "from": 1.507,
           "to": 2
         }
       }
