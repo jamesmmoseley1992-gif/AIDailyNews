@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T05:35:39.091Z",
+  "generatedAt": "2026-12-13T08:29:04.912Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -123,8 +123,8 @@
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while delivering more natural conversational experiences and superior front-end aesthetics.",
       "descriptionFull": true,
       "contextLength": 202752,
-      "inputPerM": 0.6,
-      "outputPerM": 2.2,
+      "inputPerM": 0.4,
+      "outputPerM": 1.75,
       "previous": {
         "id": "z-ai/glm-4.6",
         "name": "GLM 4.6",
@@ -140,11 +140,11 @@
         },
         "input": {
           "from": 0.5,
-          "to": 0.6
+          "to": 0.4
         },
         "output": {
           "from": 2,
-          "to": 2.2
+          "to": 1.75
         }
       }
     },
@@ -174,11 +174,11 @@
           "to": 131072
         },
         "input": {
-          "from": 0.6,
+          "from": 0.4,
           "to": 0.061
         },
         "output": {
-          "from": 2.2,
+          "from": 1.75,
           "to": 0.4
         }
       }
@@ -261,11 +261,11 @@
           "to": 204800
         },
         "input": {
-          "from": 0.6,
+          "from": 0.4,
           "to": 1
         },
         "output": {
-          "from": 2.2,
+          "from": 1.75,
           "to": 3.2
         }
       }
