@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T20:42:36.668Z",
+  "generatedAt": "2026-12-13T05:35:39.091Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -123,8 +123,8 @@
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while delivering more natural conversational experiences and superior front-end aesthetics.",
       "descriptionFull": true,
       "contextLength": 202752,
-      "inputPerM": 0.4,
-      "outputPerM": 1.75,
+      "inputPerM": 0.6,
+      "outputPerM": 2.2,
       "previous": {
         "id": "z-ai/glm-4.6",
         "name": "GLM 4.6",
@@ -140,11 +140,11 @@
         },
         "input": {
           "from": 0.5,
-          "to": 0.4
+          "to": 0.6
         },
         "output": {
           "from": 2,
-          "to": 1.75
+          "to": 2.2
         }
       }
     },
@@ -174,11 +174,11 @@
           "to": 131072
         },
         "input": {
-          "from": 0.4,
+          "from": 0.6,
           "to": 0.061
         },
         "output": {
-          "from": 1.75,
+          "from": 2.2,
           "to": 0.4
         }
       }
@@ -261,11 +261,11 @@
           "to": 204800
         },
         "input": {
-          "from": 0.4,
+          "from": 0.6,
           "to": 1
         },
         "output": {
-          "from": 1.75,
+          "from": 2.2,
           "to": 3.2
         }
       }
@@ -1378,8 +1378,8 @@
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering, and complex multi-step automation.\n\nReasoning efforts `high` and `xhigh` are supported; `xhigh` maps to max reasoning. It is particularly strong at coding and tool use across long-running tasks, able to maintain engineering context and follow standards consistently through a full development workflow, from requirements to multi-platform deployment, in a single task.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.007,
-      "outputPerM": 5.8,
+      "inputPerM": 0.62,
+      "outputPerM": 2.42,
       "previous": {
         "id": "z-ai/glm-5.1",
         "name": "GLM 5.1",
@@ -1395,11 +1395,11 @@
         },
         "input": {
           "from": 0.939,
-          "to": 0.007
+          "to": 0.62
         },
         "output": {
           "from": 2.952,
-          "to": 5.8
+          "to": 2.42
         }
       }
     },
@@ -1518,8 +1518,8 @@
       "description": "GPT-5.6 Sol is the flagship model in OpenAI's GPT-5.6 series. It is suited for complex reasoning, coding, and agentic workflows, and is particularly strong at command-line and multi-step coding tasks and long-horizon problem solving.",
       "descriptionFull": true,
       "contextLength": 1050000,
-      "inputPerM": 5,
-      "outputPerM": 30,
+      "inputPerM": 5.5,
+      "outputPerM": 33,
       "previous": {
         "id": "openai/gpt-5.5",
         "name": "GPT-5.5",
@@ -1535,11 +1535,11 @@
         },
         "input": {
           "from": 5,
-          "to": 5
+          "to": 5.5
         },
         "output": {
           "from": 30,
-          "to": 30
+          "to": 33
         }
       }
     },
@@ -2040,11 +2040,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.007,
+          "from": 0.62,
           "to": 0.07
         },
         "output": {
-          "from": 5.8,
+          "from": 2.42,
           "to": 1.4
         }
       }
@@ -2304,8 +2304,8 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision Exp](https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp).\n\nIt is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis. Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds [V4 Pro](https://openrouter.ai/deepseek/deepseek-v4-pro-0813) on performance, speed, and task completion time.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.2,
+      "inputPerM": 0.05,
+      "outputPerM": 0.48,
       "previous": {
         "id": "deepseek/deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -2321,11 +2321,11 @@
         },
         "input": {
           "from": 0.06,
-          "to": 0.15
+          "to": 0.05
         },
         "output": {
           "from": 0.18,
-          "to": 0.2
+          "to": 0.48
         }
       }
     },
@@ -2495,11 +2495,11 @@
           "to": 1050000
         },
         "input": {
-          "from": 5,
+          "from": 5.5,
           "to": 2
         },
         "output": {
-          "from": 30,
+          "from": 33,
           "to": 10
         }
       }
@@ -2862,11 +2862,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.15,
+          "from": 0.05,
           "to": 0.15
         },
         "output": {
-          "from": 0.2,
+          "from": 0.48,
           "to": 0.6
         }
       }
@@ -2881,8 +2881,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2898,11 +2898,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
