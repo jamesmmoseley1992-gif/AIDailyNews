@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T11:21:44.612Z",
+  "generatedAt": "2026-12-15T14:07:07.162Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -3562,8 +3562,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.018,
-      "outputPerM": 0.38,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3579,11 +3579,11 @@
         },
         "input": {
           "from": 0.036,
-          "to": 0.018
+          "to": 0.15
         },
         "output": {
           "from": 0.5,
-          "to": 0.38
+          "to": 0.6
         }
       }
     }
