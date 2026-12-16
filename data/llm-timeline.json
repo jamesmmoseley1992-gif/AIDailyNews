@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:45:36.317Z",
+  "generatedAt": "2026-12-16T22:10:40.107Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -890,8 +890,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.725,
-      "outputPerM": 1.524,
+      "inputPerM": 0.695,
+      "outputPerM": 1.544,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -907,11 +907,11 @@
         },
         "input": {
           "from": 0.28,
-          "to": 0.725
+          "to": 0.695
         },
         "output": {
           "from": 0.42,
-          "to": 1.524
+          "to": 1.544
         }
       }
     },
@@ -1883,11 +1883,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.725,
+          "from": 0.695,
           "to": 0.66
         },
         "output": {
-          "from": 1.524,
+          "from": 1.544,
           "to": 1.98
         }
       }
@@ -2829,8 +2829,8 @@
       "description": "DeepSeek V4.1 Flash 1017 is the October 17, 2026 snapshot of DeepSeek V4.1 Flash, served by DeepSeek under the `deepseek-flash` API model name. V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision Exp](https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp).\n\nIt is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis. Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds [V4 Pro](https://openrouter.ai/deepseek/deepseek-v4-pro-0813) on performance, speed, and task completion time.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.045,
-      "outputPerM": 0.25,
+      "inputPerM": 0.1,
+      "outputPerM": 0.4,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash",
         "name": "DeepSeek V4.1 Flash",
@@ -2846,11 +2846,11 @@
         },
         "input": {
           "from": 0.05,
-          "to": 0.045
+          "to": 0.1
         },
         "output": {
           "from": 0.48,
-          "to": 0.25
+          "to": 0.4
         }
       }
     },
@@ -3613,11 +3613,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.045,
+          "from": 0.1,
           "to": 0.035
         },
         "output": {
-          "from": 0.25,
+          "from": 0.4,
           "to": 0.22
         }
       }
