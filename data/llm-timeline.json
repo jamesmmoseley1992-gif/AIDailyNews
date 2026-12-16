@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T09:11:22.574Z",
+  "generatedAt": "2026-12-16T14:06:52.114Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -1867,8 +1867,8 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 1.32,
-      "outputPerM": 3.96,
+      "inputPerM": 0.66,
+      "outputPerM": 1.98,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek V4 Pro 0423",
@@ -1884,11 +1884,11 @@
         },
         "input": {
           "from": 0.888,
-          "to": 1.32
+          "to": 0.66
         },
         "output": {
           "from": 1.508,
-          "to": 3.96
+          "to": 1.98
         }
       }
     },
@@ -3597,8 +3597,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3614,11 +3614,11 @@
         },
         "input": {
           "from": 0.045,
-          "to": 0.3
+          "to": 0.15
         },
         "output": {
           "from": 0.25,
-          "to": 1.2
+          "to": 0.6
         }
       }
     }
