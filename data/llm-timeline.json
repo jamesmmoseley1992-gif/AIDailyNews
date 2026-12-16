@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T07:00:28.987Z",
+  "generatedAt": "2026-12-16T09:11:22.574Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -750,8 +750,8 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on a single task for more than 8 hours, autonomously planning, executing, and improving itself throughout the process, ultimately delivering complete, engineering-grade results.",
       "descriptionFull": true,
       "contextLength": 204800,
-      "inputPerM": 0.939,
-      "outputPerM": 2.952,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
       "previous": {
         "id": "z-ai/glm-5",
         "name": "GLM 5",
@@ -767,11 +767,11 @@
         },
         "input": {
           "from": 1,
-          "to": 0.939
+          "to": 1.4
         },
         "output": {
           "from": 3.2,
-          "to": 2.952
+          "to": 4.4
         }
       }
     },
@@ -890,8 +890,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.49,
-      "outputPerM": 1.503,
+      "inputPerM": 0.888,
+      "outputPerM": 1.508,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -907,11 +907,11 @@
         },
         "input": {
           "from": 0.28,
-          "to": 0.49
+          "to": 0.888
         },
         "output": {
           "from": 0.42,
-          "to": 1.503
+          "to": 1.508
         }
       }
     },
@@ -1377,11 +1377,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.939,
+          "from": 1.4,
           "to": 0.62
         },
         "output": {
-          "from": 2.952,
+          "from": 4.4,
           "to": 2.42
         }
       }
@@ -1883,11 +1883,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.49,
+          "from": 0.888,
           "to": 1.32
         },
         "output": {
-          "from": 1.503,
+          "from": 1.508,
           "to": 3.96
         }
       }
@@ -3514,6 +3514,41 @@
         "output": {
           "from": 1.2,
           "to": 3.1
+        }
+      }
+    },
+    {
+      "id": "meta/muse-ember-1.1",
+      "provider": "meta",
+      "line": "ember",
+      "access": "closed",
+      "name": "Muse Ember 1.1",
+      "releaseDate": "2026-12-08",
+      "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document processing, and chat responses, and is built to run the steps agents repeat all day efficiently. Pair it with [Muse Wonder](/meta/muse-wonder) or [Muse Spark](/meta/muse-spark-1.3) for deeper reasoning.",
+      "descriptionFull": true,
+      "contextLength": 1048576,
+      "inputPerM": 0.07,
+      "outputPerM": 0.35,
+      "previous": {
+        "id": "meta/muse-ember",
+        "name": "Muse Ember",
+        "releaseDate": "2026-11-09"
+      },
+      "jump": "Muse Ember 1.1 reduces pricing from $0.1/$0.5 to $0.07/$0.35 per 1M tokens compared to its predecessor. Additionally, it shifts positioning from a model designed for complex reasoning execution to a lightweight execution model suited for high-volume coding and agent work.",
+      "summary": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember).",
+      "deltas": {
+        "daysSince": 29,
+        "context": {
+          "from": 1048576,
+          "to": 1048576
+        },
+        "input": {
+          "from": 0.1,
+          "to": 0.07
+        },
+        "output": {
+          "from": 0.5,
+          "to": 0.35
         }
       }
     },
