@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T20:44:05.743Z",
+  "generatedAt": "2026-12-17T23:32:23.591Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -89,8 +89,8 @@
       "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while delivering more natural conversational experiences and superior front-end aesthetics.",
       "descriptionFull": true,
       "contextLength": 202752,
-      "inputPerM": 0.4,
-      "outputPerM": 1.75,
+      "inputPerM": 0.6,
+      "outputPerM": 2.2,
       "previous": {
         "id": "z-ai/glm-4.6",
         "name": "GLM 4.6",
@@ -106,11 +106,11 @@
         },
         "input": {
           "from": 0.5,
-          "to": 0.4
+          "to": 0.6
         },
         "output": {
           "from": 2,
-          "to": 1.75
+          "to": 2.2
         }
       }
     },
@@ -140,11 +140,11 @@
           "to": 131072
         },
         "input": {
-          "from": 0.4,
+          "from": 0.6,
           "to": 0.061
         },
         "output": {
-          "from": 1.75,
+          "from": 2.2,
           "to": 0.4
         }
       }
@@ -227,11 +227,11 @@
           "to": 204800
         },
         "input": {
-          "from": 0.4,
+          "from": 0.6,
           "to": 1
         },
         "output": {
-          "from": 1.75,
+          "from": 2.2,
           "to": 3.2
         }
       }
@@ -854,11 +854,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.26,
+          "from": 0.28,
           "to": 0.09
         },
         "output": {
-          "from": 0.38,
+          "from": 0.42,
           "to": 0.18
         }
       }
@@ -889,11 +889,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.26,
+          "from": 0.28,
           "to": 0.843
         },
         "output": {
-          "from": 0.38,
+          "from": 0.42,
           "to": 1.538
         }
       }
@@ -2060,8 +2060,8 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.074,
-      "outputPerM": 0.24,
+      "inputPerM": 0.042,
+      "outputPerM": 0.184,
       "previous": {
         "id": "z-ai/glm-4.7-flash",
         "name": "GLM 4.7 Flash",
@@ -2077,11 +2077,11 @@
         },
         "input": {
           "from": 0.061,
-          "to": 0.074
+          "to": 0.042
         },
         "output": {
           "from": 0.4,
-          "to": 0.24
+          "to": 0.184
         }
       }
     },
