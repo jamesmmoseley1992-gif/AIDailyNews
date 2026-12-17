@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:24:17.202Z",
+  "generatedAt": "2026-12-17T14:09:51.591Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -750,8 +750,8 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on a single task for more than 8 hours, autonomously planning, executing, and improving itself throughout the process, ultimately delivering complete, engineering-grade results.",
       "descriptionFull": true,
       "contextLength": 204800,
-      "inputPerM": 0.939,
-      "outputPerM": 2.952,
+      "inputPerM": 1.4,
+      "outputPerM": 4.4,
       "previous": {
         "id": "z-ai/glm-5",
         "name": "GLM 5",
@@ -767,11 +767,11 @@
         },
         "input": {
           "from": 1,
-          "to": 0.939
+          "to": 1.4
         },
         "output": {
           "from": 3.2,
-          "to": 2.952
+          "to": 4.4
         }
       }
     },
@@ -871,11 +871,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.28,
+          "from": 0.26,
           "to": 0.09
         },
         "output": {
-          "from": 0.42,
+          "from": 0.38,
           "to": 0.18
         }
       }
@@ -890,8 +890,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.612,
-      "outputPerM": 1.509,
+      "inputPerM": 0.888,
+      "outputPerM": 1.508,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -906,12 +906,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.28,
-          "to": 0.612
+          "from": 0.26,
+          "to": 0.888
         },
         "output": {
-          "from": 0.42,
-          "to": 1.509
+          "from": 0.38,
+          "to": 1.508
         }
       }
     },
@@ -1274,8 +1274,8 @@
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it supports text input and output with a context window of up to 1M tokens. It is suited for long-running agentic workflows, including agent orchestration, coding agents, deep research, and complex enterprise tasks.\n\nIt is particularly strong at multi-step reasoning and planning, with high-throughput inference designed for high-volume agent pipelines. It is part of the NVIDIA Nemotron family of open models for agentic AI.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 2.2,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "previous": null,
       "jump": "Top of the Nemotron 3 line: a 550B hybrid Transformer-Mamba MoE with 55B active parameters, built for agent orchestration, coding agents and deep research, still open.",
       "summary": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE).",
@@ -1377,11 +1377,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.939,
+          "from": 1.4,
           "to": 0.62
         },
         "output": {
-          "from": 2.952,
+          "from": 4.4,
           "to": 2.42
         }
       }
@@ -1867,8 +1867,8 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 1.32,
-      "outputPerM": 3.96,
+      "inputPerM": 0.66,
+      "outputPerM": 1.98,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek V4 Pro 0423",
@@ -1883,12 +1883,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.612,
-          "to": 1.32
+          "from": 0.888,
+          "to": 0.66
         },
         "output": {
-          "from": 1.509,
-          "to": 3.96
+          "from": 1.508,
+          "to": 1.98
         }
       }
     },
@@ -2077,8 +2077,8 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.074,
-      "outputPerM": 0.24,
+      "inputPerM": 0.042,
+      "outputPerM": 0.184,
       "previous": {
         "id": "z-ai/glm-4.7-flash",
         "name": "GLM 4.7 Flash",
@@ -2094,11 +2094,11 @@
         },
         "input": {
           "from": 0.061,
-          "to": 0.074
+          "to": 0.042
         },
         "output": {
           "from": 0.4,
-          "to": 0.24
+          "to": 0.184
         }
       }
     },
@@ -2899,7 +2899,7 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D creation, financial research, and end-to-end agentic knowledge work, with native image and video understanding.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.21,
+      "inputPerM": 0.207,
       "outputPerM": 8.1,
       "previous": {
         "id": "moonshotai/kimi-k3",
@@ -2916,7 +2916,7 @@
         },
         "input": {
           "from": 0.192,
-          "to": 0.21
+          "to": 0.207
         },
         "output": {
           "from": 15.9,
