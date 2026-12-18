@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:32:23.591Z",
+  "generatedAt": "2026-12-18T14:08:28.279Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -663,8 +663,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function calling, and multilingual support across 140+ languages. Strong on coding, reasoning, and document understanding tasks. Apache 2.0 license.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.2,
-      "outputPerM": 0.4,
+      "inputPerM": 0.1,
+      "outputPerM": 0.34,
       "previous": {
         "id": "google/gemma-3-27b-it",
         "name": "Gemma 3 27B",
@@ -680,11 +680,11 @@
         },
         "input": {
           "from": 0.08,
-          "to": 0.2
+          "to": 0.1
         },
         "output": {
           "from": 0.16,
-          "to": 0.4
+          "to": 0.34
         }
       }
     },
@@ -854,11 +854,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.28,
+          "from": 0.26,
           "to": 0.09
         },
         "output": {
-          "from": 0.42,
+          "from": 0.38,
           "to": 0.18
         }
       }
@@ -873,8 +873,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.843,
-      "outputPerM": 1.538,
+      "inputPerM": 0.888,
+      "outputPerM": 1.508,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -889,12 +889,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.28,
-          "to": 0.843
+          "from": 0.26,
+          "to": 0.888
         },
         "output": {
-          "from": 0.42,
-          "to": 1.538
+          "from": 0.38,
+          "to": 1.508
         }
       }
     },
@@ -1866,11 +1866,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.843,
+          "from": 0.888,
           "to": 0.66
         },
         "output": {
-          "from": 1.538,
+          "from": 1.508,
           "to": 1.98
         }
       }
@@ -2847,8 +2847,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2864,11 +2864,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
@@ -3423,8 +3423,8 @@
       "description": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work. It is a mixture-of-experts transformer with 1.1T total and 55B active parameters. The weights are open, so you can download, self-host and fine-tune it.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 1,
-      "outputPerM": 3,
+      "inputPerM": 0.78,
+      "outputPerM": 2.34,
       "previous": null,
       "jump": "",
       "summary": "Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development work.",
@@ -3581,7 +3581,7 @@
       "descriptionFull": true,
       "contextLength": 1048576,
       "inputPerM": 0.034,
-      "outputPerM": 0.46,
+      "outputPerM": 0.55,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3601,7 +3601,7 @@
         },
         "output": {
           "from": 0.4,
-          "to": 0.46
+          "to": 0.55
         }
       }
     }
