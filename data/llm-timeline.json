@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T14:07:51.288Z",
+  "generatedAt": "2026-12-21T20:44:49.472Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -838,8 +838,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.888,
-      "outputPerM": 1.508,
+      "inputPerM": 0.776,
+      "outputPerM": 1.586,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -855,11 +855,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.888
+          "to": 0.776
         },
         "output": {
           "from": 0.38,
-          "to": 1.508
+          "to": 1.586
         }
       }
     },
@@ -1831,11 +1831,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.888,
+          "from": 0.776,
           "to": 0.66
         },
         "output": {
-          "from": 1.508,
+          "from": 1.586,
           "to": 1.98
         }
       }
@@ -2812,8 +2812,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.3,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2829,11 +2829,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.15
+          "to": 0.075
         },
         "output": {
           "from": 1.2,
-          "to": 0.6
+          "to": 0.3
         }
       }
     },
@@ -3602,6 +3602,76 @@
         "output": {
           "from": 1.2,
           "to": 1.2
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-opus-5.6",
+      "provider": "anthropic",
+      "line": "opus",
+      "access": "closed",
+      "name": "Claude Opus 5.6",
+      "releaseDate": "2026-12-21",
+      "description": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price. Anthropic reports a large jump in coding, from 31% to 56% on FrontierCode 2.0 at medium effort, along with gains in vision, spatial reasoning, simulations, and visual work such as front-end interfaces, charts, documents, and 3D models.",
+      "descriptionFull": true,
+      "contextLength": 1000000,
+      "inputPerM": 4,
+      "outputPerM": 20,
+      "previous": {
+        "id": "anthropic/claude-opus-5.5",
+        "name": "Claude Opus 5.5",
+        "releaseDate": "2026-09-22"
+      },
+      "jump": "Claude Opus 5.6 succeeds Opus 5.5 at the same price and context length, delivering a large jump in coding performance from 31% to 56% on FrontierCode 2.0 at medium effort alongside gains in vision, spatial reasoning, simulations, and visual work.",
+      "summary": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price.",
+      "deltas": {
+        "daysSince": 90,
+        "context": {
+          "from": 1000000,
+          "to": 1000000
+        },
+        "input": {
+          "from": 4,
+          "to": 4
+        },
+        "output": {
+          "from": 20,
+          "to": 20
+        }
+      }
+    },
+    {
+      "id": "anthropic/claude-sonnet-5.6",
+      "provider": "anthropic",
+      "line": "sonnet",
+      "access": "closed",
+      "name": "Claude Sonnet 5.6",
+      "releaseDate": "2026-12-21",
+      "description": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price. Anthropic reports it is more intelligent and dependable than its predecessor, rising from 15% to 47% on FrontierCode 2.0 at medium effort.\n\nReasoning effort now defaults to medium (Sonnet 5.5 defaulted to high), so set effort explicitly for deeper thinking.",
+      "descriptionFull": true,
+      "contextLength": 1000000,
+      "inputPerM": 2,
+      "outputPerM": 10,
+      "previous": {
+        "id": "anthropic/claude-sonnet-5.5",
+        "name": "Claude Sonnet 5.5",
+        "releaseDate": "2026-09-28"
+      },
+      "jump": "Claude Sonnet 5.6 succeeds Claude Sonnet 5.5 at the same per-token price of $2/$10 per 1M tokens with a matching 1,000,000 context window, while improving intelligence and dependability. Specifically, its performance on FrontierCode 2.0 at medium effort rose from 15% to 47%, though its default reasoning effort changed from high to medium.",
+      "summary": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price.",
+      "deltas": {
+        "daysSince": 84,
+        "context": {
+          "from": 1000000,
+          "to": 1000000
+        },
+        "input": {
+          "from": 2,
+          "to": 2
+        },
+        "output": {
+          "from": 10,
+          "to": 10
         }
       }
     }
