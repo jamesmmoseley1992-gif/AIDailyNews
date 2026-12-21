@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:22:58.371Z",
+  "generatedAt": "2026-12-21T14:07:51.288Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -159,8 +159,8 @@
       "description": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm. Built on Kimi K2 with continued pretraining over approximately 15T mixed visual and text tokens, it delivers strong performance in general reasoning, visual coding, and agentic tool-calling.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.5,
-      "outputPerM": 2.5,
+      "inputPerM": 0.6,
+      "outputPerM": 3,
       "previous": null,
       "jump": "",
       "summary": "Kimi K2.5 is Moonshot AI's native multimodal model, delivering state-of-the-art visual coding capability and a self-directed agent swarm paradigm.",
@@ -648,7 +648,7 @@
           "to": 0.2
         },
         "output": {
-          "from": 0.45,
+          "from": 0.16,
           "to": 0.4
         }
       }
@@ -784,11 +784,11 @@
           "to": 262144
         },
         "input": {
-          "from": 0.5,
+          "from": 0.6,
           "to": 0.65
         },
         "output": {
-          "from": 2.5,
+          "from": 3,
           "to": 3.41
         }
       }
@@ -838,7 +838,7 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.881,
+      "inputPerM": 0.888,
       "outputPerM": 1.508,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
@@ -855,7 +855,7 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.881
+          "to": 0.888
         },
         "output": {
           "from": 0.38,
@@ -1798,8 +1798,8 @@
       "description": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total. It is suited for high-throughput agentic workloads and specialized tasks that benefit from domain-specific customization.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.02,
-      "outputPerM": 0.096,
+      "inputPerM": 0.025,
+      "outputPerM": 0.1,
       "previous": null,
       "jump": "New small, fast member of the Nemotron 3.5 generation: 30B total with only 3B active, a 1M-token context and open weights for high-throughput agents and customised domain tasks.",
       "summary": "NVIDIA Nemotron 3.5 Lightning is an open mixture-of-experts model from NVIDIA, with 3B active parameters out of 30B total.",
@@ -1831,7 +1831,7 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.881,
+          "from": 0.888,
           "to": 0.66
         },
         "output": {
@@ -1955,8 +1955,8 @@
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.\n\nReasoning is always on and cannot be disabled. Reasoning efforts `low`, `high`, and `max` are supported; `max` is the default.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.07,
-      "outputPerM": 1.4,
+      "inputPerM": 0.077,
+      "outputPerM": 1.554,
       "previous": {
         "id": "z-ai/glm-5.2",
         "name": "GLM 5.2",
@@ -1972,11 +1972,11 @@
         },
         "input": {
           "from": 0.62,
-          "to": 0.07
+          "to": 0.077
         },
         "output": {
           "from": 2.42,
-          "to": 1.4
+          "to": 1.554
         }
       }
     },
@@ -2235,8 +2235,8 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision Exp](https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp).\n\nIt is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis. Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds [V4 Pro](https://openrouter.ai/deepseek/deepseek-v4-pro-0813) on performance, speed, and task completion time.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.05,
-      "outputPerM": 0.48,
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
       "previous": {
         "id": "deepseek/deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -2252,11 +2252,11 @@
         },
         "input": {
           "from": 0.06,
-          "to": 0.05
+          "to": 0.13
         },
         "output": {
           "from": 0.18,
-          "to": 0.48
+          "to": 0.59
         }
       }
     },
@@ -2496,11 +2496,11 @@
           "to": 1000000
         },
         "input": {
-          "from": 0.07,
+          "from": 0.077,
           "to": 1.68
         },
         "output": {
-          "from": 1.4,
+          "from": 1.554,
           "to": 5.28
         }
       }
@@ -2793,11 +2793,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.05,
+          "from": 0.13,
           "to": 0.098
         },
         "output": {
-          "from": 0.48,
+          "from": 0.59,
           "to": 0.294
         }
       }
@@ -2812,8 +2812,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2829,11 +2829,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
@@ -2847,8 +2847,8 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D creation, financial research, and end-to-end agentic knowledge work, with native image and video understanding.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.207,
-      "outputPerM": 8.1,
+      "inputPerM": 0.23,
+      "outputPerM": 8.991,
       "previous": {
         "id": "moonshotai/kimi-k3",
         "name": "Kimi K3",
@@ -2864,11 +2864,11 @@
         },
         "input": {
           "from": 0.192,
-          "to": 0.207
+          "to": 0.23
         },
         "output": {
           "from": 15.9,
-          "to": 8.1
+          "to": 8.991
         }
       }
     },
@@ -3421,11 +3421,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.07,
+          "from": 0.077,
           "to": 1.4
         },
         "output": {
-          "from": 1.4,
+          "from": 1.554,
           "to": 4.4
         }
       }
