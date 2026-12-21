@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:44:49.472Z",
+  "generatedAt": "2026-12-21T22:02:33.282Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -838,8 +838,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.776,
-      "outputPerM": 1.586,
+      "inputPerM": 0.744,
+      "outputPerM": 1.51,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -855,11 +855,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.776
+          "to": 0.744
         },
         "output": {
           "from": 0.38,
-          "to": 1.586
+          "to": 1.51
         }
       }
     },
@@ -1831,11 +1831,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.776,
+          "from": 0.744,
           "to": 0.66
         },
         "output": {
-          "from": 1.586,
+          "from": 1.51,
           "to": 1.98
         }
       }
@@ -3672,6 +3672,41 @@
         "output": {
           "from": 10,
           "to": 10
+        }
+      }
+    },
+    {
+      "id": "openai/gpt-6.2-cyber",
+      "provider": "openai",
+      "line": "cyber",
+      "access": "closed",
+      "name": "GPT-6.2 Cyber",
+      "releaseDate": "2026-12-21",
+      "description": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research. It can help maintainers review code, write patches, and verify that fixes address reported vulnerabilities.\n\nAccess is limited to organizations approved under OpenAI’s Trusted Access for Cyber program; on OpenRouter it is available only through your own provider key.",
+      "descriptionFull": true,
+      "contextLength": 1050000,
+      "inputPerM": 40,
+      "outputPerM": 200,
+      "previous": {
+        "id": "openai/gpt-5.6-cyber",
+        "name": "GPT-5.6 Cyber",
+        "releaseDate": "2026-10-29"
+      },
+      "jump": "GPT-6.2 Cyber expanded its context window to 1,050,000 tokens and updated its pricing to $40/$200 per million tokens compared to the previous version. Additionally, it shifted its stated use case from vulnerability research and exploit validation to reviewing code, writing patches, and verifying fixes.",
+      "summary": "GPT-6.2 Cyber is a reasoning model from OpenAI for authorized security research.",
+      "deltas": {
+        "daysSince": 53,
+        "context": {
+          "from": 400000,
+          "to": 1050000
+        },
+        "input": {
+          "from": 12.5,
+          "to": 40
+        },
+        "output": {
+          "from": 75,
+          "to": 200
         }
       }
     }
