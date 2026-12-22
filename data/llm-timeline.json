@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:05:17.534Z",
+  "generatedAt": "2026-12-22T14:06:59.551Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -79,41 +79,6 @@
     }
   ],
   "models": [
-    {
-      "id": "z-ai/glm-4.7",
-      "provider": "z-ai",
-      "line": "core",
-      "access": "open",
-      "name": "GLM 4.7",
-      "releaseDate": "2025-12-22",
-      "description": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution. It demonstrates significant improvements in executing complex agent tasks while delivering more natural conversational experiences and superior front-end aesthetics.",
-      "descriptionFull": true,
-      "contextLength": 202752,
-      "inputPerM": 0.4,
-      "outputPerM": 1.75,
-      "previous": {
-        "id": "z-ai/glm-4.6",
-        "name": "GLM 4.6",
-        "releaseDate": "2025-09-30"
-      },
-      "jump": "GLM 4.7 improves upon GLM 4.6 with enhanced programming capabilities, more stable multi-step reasoning, better complex agent execution, more natural conversation, and superior front-end aesthetics. Additionally, pricing was reduced from $0.5/$2.00 to $0.4/$1.75 per 1M tokens, while the context window remained at 202,752 tokens.",
-      "summary": "GLM-4.7 is Z.ai’s latest flagship model, featuring upgrades in two key areas: enhanced programming capabilities and more stable multi-step reasoning/execution.",
-      "deltas": {
-        "daysSince": 83,
-        "context": {
-          "from": 202752,
-          "to": 202752
-        },
-        "input": {
-          "from": 0.5,
-          "to": 0.4
-        },
-        "output": {
-          "from": 2,
-          "to": 1.75
-        }
-      }
-    },
     {
       "id": "z-ai/glm-4.7-flash",
       "provider": "z-ai",
@@ -1815,8 +1780,8 @@
       "description": "DeepSeek V4 Pro 0813 is a large-scale mixture-of-experts model from DeepSeek. This is the GA release of DeepSeek V4 Pro.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 1.32,
-      "outputPerM": 3.96,
+      "inputPerM": 0.66,
+      "outputPerM": 1.98,
       "previous": {
         "id": "deepseek/deepseek-v4-pro",
         "name": "DeepSeek V4 Pro 0423",
@@ -1832,11 +1797,11 @@
         },
         "input": {
           "from": 0.888,
-          "to": 1.32
+          "to": 0.66
         },
         "output": {
           "from": 1.508,
-          "to": 3.96
+          "to": 1.98
         }
       }
     },
