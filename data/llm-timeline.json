@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:22:32.611Z",
+  "generatedAt": "2026-12-23T14:07:38.297Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -803,8 +803,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.639,
-      "outputPerM": 1.582,
+      "inputPerM": 0.888,
+      "outputPerM": 1.508,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -820,11 +820,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.639
+          "to": 0.888
         },
         "output": {
           "from": 0.38,
-          "to": 1.582
+          "to": 1.508
         }
       }
     },
@@ -1274,8 +1274,8 @@
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering, and complex multi-step automation.\n\nReasoning efforts `high` and `xhigh` are supported; `xhigh` maps to max reasoning. It is particularly strong at coding and tool use across long-running tasks, able to maintain engineering context and follow standards consistently through a full development workflow, from requirements to multi-platform deployment, in a single task.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.563,
-      "outputPerM": 1.769,
+      "inputPerM": 0.62,
+      "outputPerM": 2.42,
       "previous": {
         "id": "z-ai/glm-5.1",
         "name": "GLM 5.1",
@@ -1291,11 +1291,11 @@
         },
         "input": {
           "from": 0.966,
-          "to": 0.563
+          "to": 0.62
         },
         "output": {
           "from": 3.036,
-          "to": 1.769
+          "to": 2.42
         }
       }
     },
@@ -1796,11 +1796,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.639,
+          "from": 0.888,
           "to": 0.66
         },
         "output": {
-          "from": 1.582,
+          "from": 1.508,
           "to": 1.98
         }
       }
@@ -1936,11 +1936,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.563,
+          "from": 0.62,
           "to": 0.077
         },
         "output": {
-          "from": 1.769,
+          "from": 2.42,
           "to": 1.554
         }
       }
@@ -1990,8 +1990,8 @@
       "description": "GLM-5.3-Flash is a native multimodal model from Z.ai. It is suited for efficient coding and long-horizon agent tasks. Its hybrid sparse and linear attention architecture maintains accurate long-context behavior while reducing compute overhead.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.11,
-      "outputPerM": 0.6,
+      "inputPerM": 0.075,
+      "outputPerM": 0.25,
       "previous": {
         "id": "z-ai/glm-4.7-flash",
         "name": "GLM 4.7 Flash",
@@ -2007,11 +2007,11 @@
         },
         "input": {
           "from": 0.061,
-          "to": 0.11
+          "to": 0.075
         },
         "output": {
           "from": 0.4,
-          "to": 0.6
+          "to": 0.25
         }
       }
     },
@@ -2777,8 +2777,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2794,11 +2794,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
@@ -2812,8 +2812,8 @@
       "description": "Kimi K3.1 Pro is Moonshot AI's flagship open-weight multimodal reasoning model and a post-trained successor to Kimi K3, with a 1M-token context window. It is built for long-horizon coding, 3D creation, financial research, and end-to-end agentic knowledge work, with native image and video understanding.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.23,
-      "outputPerM": 8.991,
+      "inputPerM": 0.3,
+      "outputPerM": 8,
       "previous": {
         "id": "moonshotai/kimi-k3",
         "name": "Kimi K3",
@@ -2829,11 +2829,11 @@
         },
         "input": {
           "from": 0.192,
-          "to": 0.23
+          "to": 0.3
         },
         "output": {
           "from": 15.9,
-          "to": 8.991
+          "to": 8
         }
       }
     },
@@ -3510,8 +3510,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.15,
-      "outputPerM": 0.6,
+      "inputPerM": 0.02,
+      "outputPerM": 0.1,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3527,11 +3527,11 @@
         },
         "input": {
           "from": 0.098,
-          "to": 0.15
+          "to": 0.02
         },
         "output": {
           "from": 0.294,
-          "to": 0.6
+          "to": 0.1
         }
       }
     },
