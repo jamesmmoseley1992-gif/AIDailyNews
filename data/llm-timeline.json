@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:55:54.771Z",
+  "generatedAt": "2026-12-24T20:42:16.451Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -1920,8 +1920,8 @@
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.\n\nReasoning is always on and cannot be disabled. Reasoning efforts `low`, `high`, and `max` are supported; `max` is the default.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.077,
-      "outputPerM": 1.554,
+      "inputPerM": 0.45,
+      "outputPerM": 2,
       "previous": {
         "id": "z-ai/glm-5.2",
         "name": "GLM 5.2",
@@ -1937,11 +1937,11 @@
         },
         "input": {
           "from": 0.62,
-          "to": 0.077
+          "to": 0.45
         },
         "output": {
           "from": 2.42,
-          "to": 1.554
+          "to": 2
         }
       }
     },
@@ -2461,11 +2461,11 @@
           "to": 1000000
         },
         "input": {
-          "from": 0.077,
+          "from": 0.45,
           "to": 1.68
         },
         "output": {
-          "from": 1.554,
+          "from": 2,
           "to": 5.28
         }
       }
@@ -3386,11 +3386,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.077,
+          "from": 0.45,
           "to": 1.4
         },
         "output": {
-          "from": 1.554,
+          "from": 2,
           "to": 4.4
         }
       }
