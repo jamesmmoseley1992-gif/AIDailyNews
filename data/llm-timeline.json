@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T20:42:56.920Z",
+  "generatedAt": "2026-12-24T00:11:48.559Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -663,8 +663,8 @@
       "description": "GLM-5.1 delivers a major leap in coding capability, with particularly significant gains in handling long-horizon tasks. Unlike previous models built around minute-level interactions, GLM-5.1 can work independently and continuously on a single task for more than 8 hours, autonomously planning, executing, and improving itself throughout the process, ultimately delivering complete, engineering-grade results.",
       "descriptionFull": true,
       "contextLength": 204800,
-      "inputPerM": 1.25,
-      "outputPerM": 4,
+      "inputPerM": 0.966,
+      "outputPerM": 3.036,
       "previous": {
         "id": "z-ai/glm-5",
         "name": "GLM 5",
@@ -680,11 +680,11 @@
         },
         "input": {
           "from": 0.6,
-          "to": 1.25
+          "to": 0.966
         },
         "output": {
           "from": 1.92,
-          "to": 4
+          "to": 3.036
         }
       }
     },
@@ -803,8 +803,8 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.725,
-      "outputPerM": 1.53,
+      "inputPerM": 0.624,
+      "outputPerM": 1.502,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
         "name": "DeepSeek V3.2",
@@ -820,11 +820,11 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.725
+          "to": 0.624
         },
         "output": {
           "from": 0.38,
-          "to": 1.53
+          "to": 1.502
         }
       }
     },
@@ -1187,8 +1187,8 @@
       "description": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE). Built on a hybrid Transformer-Mamba mixture-of-experts architecture, it supports text input and output with a context window of up to 1M tokens. It is suited for long-running agentic workflows, including agent orchestration, coding agents, deep research, and complex enterprise tasks.\n\nIt is particularly strong at multi-step reasoning and planning, with high-throughput inference designed for high-volume agent pipelines. It is part of the NVIDIA Nemotron family of open models for agentic AI.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.3,
-      "outputPerM": 1.2,
+      "inputPerM": 0.25,
+      "outputPerM": 2,
       "previous": null,
       "jump": "Top of the Nemotron 3 line: a 550B hybrid Transformer-Mamba MoE with 55B active parameters, built for agent orchestration, coding agents and deep research, still open.",
       "summary": "NVIDIA Nemotron 3 Ultra is an open frontier-reasoning and orchestration model from NVIDIA, with 55B active parameters out of 550B total (MoE).",
@@ -1290,11 +1290,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 1.25,
+          "from": 0.966,
           "to": 0.62
         },
         "output": {
-          "from": 4,
+          "from": 3.036,
           "to": 2.42
         }
       }
@@ -1796,11 +1796,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.725,
+          "from": 0.624,
           "to": 0.66
         },
         "output": {
-          "from": 1.53,
+          "from": 1.502,
           "to": 1.98
         }
       }
@@ -3510,8 +3510,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.02,
-      "outputPerM": 0.1,
+      "inputPerM": 0.012,
+      "outputPerM": 0.12,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3527,11 +3527,11 @@
         },
         "input": {
           "from": 0.098,
-          "to": 0.02
+          "to": 0.012
         },
         "output": {
           "from": 0.294,
-          "to": 0.1
+          "to": 0.12
         }
       }
     },
