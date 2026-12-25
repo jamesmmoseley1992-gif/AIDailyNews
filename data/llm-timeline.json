@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:42:11.104Z",
+  "generatedAt": "2026-12-25T23:52:23.991Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -228,8 +228,8 @@
       "description": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency. It delivers state-of-the-art performance comparable to leading-edge models across a wide range of tasks, including language understanding, logical reasoning, code generation, agent-based tasks, image understanding, video understanding, and graphical user interface (GUI) interactions. With its robust code-generation and agent capabilities, the model exhibits strong generalization across diverse agent.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.45,
-      "outputPerM": 3,
+      "inputPerM": 0.5,
+      "outputPerM": 3.6,
       "previous": null,
       "jump": "Debut of Qwen3.5: a native vision-language mixture-of-experts model (397B total, 17B active) combining linear attention with sparse experts for higher inference efficiency, aimed at reasoning, coding, agents and GUI interaction.",
       "summary": "The Qwen3.5 series 397B-A17B native vision-language model is built on a hybrid architecture that integrates a linear attention mechanism with a sparse mixture-of-experts model, achieving higher inference efficiency.",
@@ -1046,11 +1046,11 @@
           "to": 1000000
         },
         "input": {
-          "from": 0.45,
+          "from": 0.5,
           "to": 1.475
         },
         "output": {
-          "from": 3,
+          "from": 3.6,
           "to": 4.425
         }
       }
