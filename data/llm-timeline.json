@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:54:04.402Z",
+  "generatedAt": "2026-12-29T14:07:09.399Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -540,8 +540,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function calling, and multilingual support across 140+ languages. Strong on coding, reasoning, and document understanding tasks. Apache 2.0 license.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.08,
-      "outputPerM": 0.133,
+      "inputPerM": 0.083,
+      "outputPerM": 0.139,
       "previous": {
         "id": "google/gemma-3-27b-it",
         "name": "Gemma 3 27B",
@@ -557,11 +557,11 @@
         },
         "input": {
           "from": 0.08,
-          "to": 0.08
+          "to": 0.083
         },
         "output": {
           "from": 0.45,
-          "to": 0.133
+          "to": 0.139
         }
       }
     },
@@ -3457,8 +3457,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.02,
-      "outputPerM": 0.1,
+      "inputPerM": 0.015,
+      "outputPerM": 0.06,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3474,11 +3474,11 @@
         },
         "input": {
           "from": 0.04,
-          "to": 0.02
+          "to": 0.015
         },
         "output": {
           "from": 0.3,
-          "to": 0.1
+          "to": 0.06
         }
       }
     },
