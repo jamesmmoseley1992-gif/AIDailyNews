@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T20:43:10.429Z",
+  "lastUpdated": "2026-12-29T21:09:50.804Z",
   "meta": {
     "schedule": "Twice daily at 8:00 AM & 2:00 PM US Central (CST)",
     "windowDays": 7,
@@ -9,7 +9,7 @@
         "name": "Databricks Engineering",
         "origin": "databricks.com",
         "type": "RSS",
-        "count": 2,
+        "count": 3,
         "status": "Live"
       },
       {
@@ -128,18 +128,75 @@
   },
   "items": [
     {
+      "title": "Your PlayStation Data May Be Training Sony’s AI - CNET",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MUllBS24yS3NjQ1RoOC04dFdaMDFyTENwU2lZZW1UcGJGWnZfUkNxV0NwY2xwVGt1cFF4WHlZOFdMcHdicm5xdVhoQ3d5ZmlfTTllTjJfanpUc2VHeGo4TEN0RTZuS3JpT0pXQlI5a2EwaDNHUnc?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Models, Research & Advancement",
+      "importance": 5,
+      "publishedAt": "2026-12-29T21:02:38.000Z",
+      "summary": "Your PlayStation Data May Be Training Sony’s AI CNET",
+      "fullStory": "Your PlayStation Data May Be Training Sony’s AI CNET",
+      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+      "aiAnalyzed": false
+    },
+    {
+      "title": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year - 13WHAM-TV",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTEtrcUVGRkw1M0w4Q09yMFlOajBscXhObjRUV1IyMGxnZzVabjBvUkNNVExndE5BTklTdTVlbjlpU1dia1J6dDVHMWpQRWhmUG51SGdqSmcxMFNvMXpqTTRhYVRXcHlxaC1EaXRLdmFNY0xDLUgxMjhRMC12TTZqQ054MHNFWkEwRnFRMk5WUUNudUlHUWFvM2RsTG5obkhVN2ZROE82bWVNZkFTOExtUERuaDd0M0pZTmZfTWNzRHJGaU5oSHJXRkd1aEZrUHZTRTBDTWJRajV6WllGN2tpTEd0TWRFV2wwaTVrb245Vi10UlE?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Models, Research & Advancement",
+      "importance": 5,
+      "publishedAt": "2026-12-29T20:59:54.000Z",
+      "summary": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year 13WHAM-TV",
+      "fullStory": "CEOs Musk, Zuckerberg, Altman to testify before House committee next year 13WHAM-TV",
+      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+      "aiAnalyzed": false
+    },
+    {
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Models, Research & Advancement",
+      "importance": 5,
+      "publishedAt": "2026-12-29T20:42:51.000Z",
+      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant The New York Times",
+      "fullStory": "At Private Retreat, Meta A. Chief Called Humans ‘Retards’ Whom A.",
+      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+      "aiAnalyzed": false
+    },
+    {
       "title": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries - PYMNTS.com",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnQ1Smw2alFuU0t3VFJjVTZWYkM5bXR1UWpZcm4wdmlxMGd1a285b2ZSbDZmT2t0MUxlM0pnOHV2MmhBUHBKaVhtX3RsdjRRV1JnWU1XbGE2SGdRUjYzX2t3M2luM0I4b21PcHhFaW5WcHZDM0J3MXd2WWxyel9uaG90Mk4wamRwb0VkRk9HdUZER3d0OUI4OGxqMnkwSVhqeU1QbGwzeEJ2dHRtempR?oc=5",
       "source": "Google News AI",
       "category": "AI",
       "topic": "AI Governance & Regulation",
       "importance": 6,
-      "publishedAt": "2026-12-29T20:40:43.000Z",
+      "publishedAt": "2026-12-29T20:39:48.000Z",
       "summary": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries PYMNTS.com",
       "fullStory": "Anthropic Pulls Anti-Fraud Test Over Privacy Worries PYMNTS.",
       "whyItMatters": "Regulatory and policy shifts can create new compliance requirements, data-usage rules, and vendor risk considerations.",
       "whoIsAffected": "Legal & Compliance Teams, CISOs, Policy Makers, and Enterprise AI Governance Leaders.",
       "aiAnalyzed": false
+    },
+    {
+      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+      "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "source": "Databricks Engineering",
+      "category": "Databricks",
+      "topic": "Genie & AI/BI",
+      "importance": 9,
+      "publishedAt": "2026-12-29T20:22:38.000Z",
+      "summary": "On December 29, 2026, Databricks announced the general availability of the Genie Migrate Assessment and planning tool, designed to help teams inventory legacy data warehouses, map dependencies, and generate step-by-step migration plans to the Databricks Lakeh…",
+      "fullStory": "On December 29, 2026, Databricks announced the general availability of the Genie Migrate Assessment and planning tool, designed to help teams inventory legacy data warehouses, map dependencies, and generate step-by-step migration plans to the Databricks Lakehouse. Authored by Tommy Yu, the announcement details how Genie Migrate automatically catalogs legacy code, flags missing dependencies, and provides an interactive lineage graph to track upstream and downstream object connections.\n\nUsing plain-language prompts, users can instruct Genie Migrate to organize complex codebases into dependency-ordered phases aligned with business priorities, allowing teams to deliver business outcomes iteratively rather than waiting for an entire warehouse move. In a sample 250-file SQL Server warehouse migration highlighted in the article, Genie Migrate analyzed 1,130 statements across 791 objects and 8,317 lines of code, identifying missing tables and generating a phased migration plan.\n\nOnce a phase is structured, teams can launch agents to convert code, migrate data, and validate moves in parallel, while utilizing custom skills to resolve and reuse fixes for action items. Luv Luhadia, Senior Manager of Global Alliances and Partnerships at Celebal Technologies, noted that the tool revolutionizes legacy migrations by automating lineage mapping and business-context planning to bring siloed data into a governed lakehouse.\n\nGenie Migrate assessment is available across Microsoft SQL Server, Azure Synapse Analytics, Teradata, Oracle, Snowflake, Amazon Redshift, and Google BigQuery, with Informatica PowerCenter supported in Beta. Teams can utilize the feature independently or work with Databricks partners to execute their lakehouse transitions.",
+      "whyItMatters": "Genie Migrate automates the traditionally complex and manual process of legacy data warehouse assessment, dependency mapping, and phased planning, drastically reducing the time and risk involved in moving to the Databricks Lakehouse.",
+      "whoIsAffected": "Data engineering leads, enterprise data teams, and business owners migrating from legacy data warehouses.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
     },
     {
       "title": "Predictions 2027: AI goes on a crash diet, federal digital workers get badges and space becomes a construction site - Nextgov/FCW",
@@ -154,6 +211,21 @@
       "whyItMatters": "Shows where AI is delivering real results in organizations, and what it means for jobs, operations, and competitive position.",
       "whoIsAffected": "Business Leaders, Operations and Transformation Teams, and Workers in affected roles.",
       "aiAnalyzed": false
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch AI",
+      "category": "AI",
+      "topic": "Business & Adoption",
+      "importance": 7,
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summary": "Chinese electric vehicle maker XPeng announced plans to begin mass production of its IRON humanoid robot in January 2027, with founder and CEO Xiaopeng He stating in an exclusive interview with TechCrunch that the robotics business could generate more profit…",
+      "fullStory": "Chinese electric vehicle maker XPeng announced plans to begin mass production of its IRON humanoid robot in January 2027, with founder and CEO Xiaopeng He stating in an exclusive interview with TechCrunch that the robotics business could generate more profit than its automotive business within three to four years. XPeng began investing in robotics in 2018 and utilizes a shared physical AI architecture and autonomous driving technologies across both its vehicles and humanoid robots. According to He, approximately 75% of auto technologies—including navigation, obstacle avoidance, and AI computing—are transferable to humanoid robots, alongside in-house developed AI chips tailored for both vehicle and robot computing needs.\n\nThe company aims to position humanoid robots as its third growth driver, following its core automotive business and international expansion. XPeng plans to initially target business customers for tasks such as greeting visitors and assisting shoppers in commercial settings like clothing stores, pharmacies, and museums before eventually expanding to the consumer market. The company is also working to meet regulatory requirements and plans to equip IRON with support for 30 to 40 languages by the first quarter of 2027 to facilitate international deployment. He noted that achieving full autonomy remains challenging and that the hardware complexity of robots exceeds that of cars, meaning deliveries will take longer to scale compared to standard automotive manufacturing.\n\nAddressing workforce concerns, He stated that humanoid robots could take over routine work over the next 20 years, potentially allowing humans to work fewer hours, though he acknowledged that the transition will require ongoing software, motion control, and training data improvements. XPeng differentiates its approach from peers such as Unitree, AgiBot, and Tesla by developing AI, data systems, hardware, and software together, while designing IRON with a softer, human-like body intended for direct interactions with people.",
+      "whyItMatters": "XPeng's aggressive bet on humanoid robots surpassing its core electric vehicle profits highlights the rapid convergence of automotive autonomous driving tech with commercial humanoid robotics.",
+      "whoIsAffected": "XPeng employees, automotive and robotics industry competitors, and commercial business customers evaluating robotic deployment.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
     },
     {
       "title": "Google is the latest victim of a cyberattack - The Washington Post",
@@ -226,48 +298,6 @@
       "aiAnalyzed": false
     },
     {
-      "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow - Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeFE3OGhadU0zbGlaMFNwVG0ydFE5dEd2Q1lUSlJrVEZJVFpfZGtvMXFMQWEzT0tGSmFxak5IUFZPb2J6aUI0b2ZJR0NZeEtrWUQwMmtlY2YzazZGeDh4YkJTVVNyd0NqVXlsX1RzUnFzZ1FlQjNzek5jbjhjM3J4WVd4aEM5MGp6S1NfT194MkVCUnBvWnZ6LU9IXzhiOGx5dVQ5T2VodmtJcEZnOVh6cldoclBLejlfRVFDcGxpeDkxSG9zbHpoTnFfT2dvS2x1a3FFeHhVeXRQN091NHQtOGJzenRnUQ?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "AI Governance & Regulation",
-      "importance": 6,
-      "publishedAt": "2026-12-29T19:33:20.000Z",
-      "summary": "Leaders of top AI companies are set to testify before Congress in February as security fears grow Los Angeles Times",
-      "fullStory": "Leaders of top AI companies are set to testify before Congress in February as security fears grow Los Angeles Times",
-      "whyItMatters": "Regulatory and policy shifts can create new compliance requirements, data-usage rules, and vendor risk considerations.",
-      "whoIsAffected": "Legal & Compliance Teams, CISOs, Policy Makers, and Enterprise AI Governance Leaders.",
-      "aiAnalyzed": false
-    },
-    {
-      "title": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act - Inside Global Tech",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM1o1Wm1DcXlzZGMzMWt6dnlhV0xGUTlVWF9zZnl4RzM1Q0ppX00yLTB1dHd3MVZ4Q3dVSkpfSE5qNTFRaUp1LUhwa3ZQZmk3cDJPY2RkTUFOa0t0cFBSdnExUzVOZGxISThkaEdBZDZGWEJvZnpUWmJDeG83RXFkWW5WdWt6WWFPSU9VQ3dCT3ptUFA0NXpVTEt0eHZZTkVKSGlMemY1b3I4MUx2MmlWR2NTVE0xdw?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "AI Governance & Regulation",
-      "importance": 6,
-      "publishedAt": "2026-12-29T19:21:36.000Z",
-      "summary": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act Inside Global Tech",
-      "fullStory": "Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act Inside Global Tech",
-      "whyItMatters": "Regulatory and policy shifts can create new compliance requirements, data-usage rules, and vendor risk considerations.",
-      "whoIsAffected": "Legal & Compliance Teams, CISOs, Policy Makers, and Enterprise AI Governance Leaders.",
-      "aiAnalyzed": false
-    },
-    {
-      "title": "Google suffers a cyberattack against its Gemini artificial intelligence - Observatorio Blockchain",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRXl5SXhwT1FIVDJ6RXdaLWxDLXlUOXNCOXdxM0ZOVHl4dU1IclRVaTVOc2J3UlBtR3dUczAzQWxJRWFldGJHRHR3VUIydWJjdHpNWjJYbTNycVVpRlpiSzF4VWwxMzZRdWlrUnhTTVJzU2pQTTFCekJ5dEVrZDA4UHpLVlRuSlFyNE1Yd0FrcHhEcmRWWDRnbWxGcDdTWlgyZWNWZVBFemFLRWNMQ3N3Rzl4Wmk1VWRldXpzb3Rn?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "Models, Research & Advancement",
-      "importance": 5,
-      "publishedAt": "2026-12-29T19:11:23.000Z",
-      "summary": "Google suffers a cyberattack against its Gemini artificial intelligence Observatorio Blockchain",
-      "fullStory": "Google suffers a cyberattack against its Gemini artificial intelligence Observatorio Blockchain",
-      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
-      "aiAnalyzed": false
-    },
-    {
       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
       "source": "The Decoder",
@@ -318,13 +348,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "topic": "Funding & Markets",
-      "importance": 6,
+      "importance": 10,
       "publishedAt": "2026-12-29T16:05:00.000Z",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "fullStory": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "whyItMatters": "Funding, M&A, and partnerships signal where capital and ecosystem momentum are consolidating.",
-      "whoIsAffected": "Technology Executives, Product Leaders, Vendors, and Investors tracking the AI market.",
-      "aiAnalyzed": false
+      "summary": "Between 2023 and late 2026, Nvidia became one of the most prolific and active investors in the artificial intelligence industry, participating in 54 deals in 2024, 67 venture capital deals in 2025, and 139 investment deals in 2026, alongside increased activit…",
+      "fullStory": "Between 2023 and late 2026, Nvidia became one of the most prolific and active investors in the artificial intelligence industry, participating in 54 deals in 2024, 67 venture capital deals in 2025, and 139 investment deals in 2026, alongside increased activity from its corporate venture fund, NVentures. This expansive investment strategy has tied the chipmaker's financial fortunes directly to the broader AI ecosystem, funding everything from foundational AI labs and autonomous driving developers to humanoid robotics companies and data center infrastructure builders.\n\nNvidia's major investments include multi-billion dollar commitments and key funding rounds across numerous high-profile companies. Notable bets include participating in OpenAI's $122 billion funding round with a $30 billion investment in March 2026, committing up to $10 billion to Anthropic in late 2025, and acquiring the AI developer platform Hugging Face for $12.93 billion in September 2026. Nvidia also executed a $20 billion non-exclusive licensing deal with Groq while hiring founder Jonathan Ross and president Sunny Madra, invested in Elon Musk's xAI, backed Mistral AI's €3 billion Series D round, and participated in massive funding rounds for robotics and coding startups like Figure AI, Skild AI, and Cognition.\n\nThis web of investments has unfolded against a backdrop of corporate turbulence for Nvidia, which faced a stock price decline of about 40% from its October peak to the end of 2026 amid controversies surrounding CEO Jensen Huang and congressional testimony. During a brief period when Colette Kress served as CEO, she noted on a quarterly earnings call that the company was \"rigorously evaluating future investments, commitments, and guarantees.\" Meanwhile, some of Nvidia's backed infrastructure projects have hit roadblocks, such as data center developer Nscale pausing its 8-gigawatt West Virginia data center in December 2026.\n\nAs Nvidia navigates potential shifts in its investment strategy heading into 2027, its sprawling portfolio underscores its pervasive influence throughout the technology landscape. The company's stated goal for its corporate investing has been to expand the AI ecosystem by backing startups it considers to be game changers and market makers, creating deep ties where startups rely on Nvidia's GPUs while simultaneously purchasing its hardware systems and compute infrastructure.",
+      "whyItMatters": "Nvidia's extensive investment portfolio illustrates how the chipmaker has used its soaring hardware revenues to finance and shape nearly every major player in the AI ecosystem, from foundational labs to robotics. The breadth of these financial ties means that shifts in Nvidia's stability or investment strategy carry massive ripple effects across the entire technology industry.",
+      "whoIsAffected": "Venture capitalists, AI startup founders, enterprise technology partners, and market analysts tracking semiconductor and AI industry dynamics.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
     },
     {
       "title": "AI will get cheaper to use, and pricier to build, in 2027",
@@ -332,13 +363,14 @@
       "source": "TechCrunch AI",
       "category": "AI",
       "topic": "Funding & Markets",
-      "importance": 6,
+      "importance": 8,
       "publishedAt": "2026-12-29T15:45:00.000Z",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and…",
-      "fullStory": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "whyItMatters": "Funding, M&A, and partnerships signal where capital and ecosystem momentum are consolidating.",
-      "whoIsAffected": "Technology Executives, Product Leaders, Vendors, and Investors tracking the AI market.",
-      "aiAnalyzed": false
+      "summary": "In a report published on December 29, 2026, TechCrunch journalist Rebecca Bellan outlined industry expectations for artificial intelligence in 2027, highlighting a growing disconnect between surging token consumption and flat revenue. Despite an 89% surge in…",
+      "fullStory": "In a report published on December 29, 2026, TechCrunch journalist Rebecca Bellan outlined industry expectations for artificial intelligence in 2027, highlighting a growing disconnect between surging token consumption and flat revenue. Despite an 89% surge in token consumption since the summer, overall spending on tokens has remained flat due to increasing affordability and efficiency. Industry experts note that while intelligence is getting cheaper for end users, building and training AI infrastructure is becoming drastically more expensive due to rising GPU prices, power constraints, supply chain bottlenecks, and higher interest rates.\n\nEnterprise AI adoption faces a return-on-investment reckoning. According to a November report from HFS and Rackspace cited in the article, only 58% of senior decision-makers reported productivity gains, 42% reported cost reductions, and just 21% reported revenue growth from AI deployments. Prashanth Vijay, CEO and co-founder of Flume Fabric, described the market as a K-shaped economy, predicting a cooldown in spending on closed frontier models as companies adopt cheaper open-weight alternatives that are \"already good enough to meet most needs.\" Cedric Notz, CEO of Float, warned that this commoditization threatens the U.S. investment thesis for closed-source AI and could spark a massive bubble burst.\n\nMeanwhile, the infrastructure stack faces its own turbulence, threatening debt-financed neoclouds lacking external revenue. Investors like Tomasz Tunguz of Theory Ventures predict GPU rental prices could double in 2027, while Vijay expects redirected chips from China to ease supply constraints. Akshay Kini of Premji Invest emphasizes that the infrastructure focus will shift from faster chips to overall system optimization, including memory, networking, and power delivery. Additionally, experts predict increased corporate focus on open-source sovereignty, local inference, and vertical applications as frontier labs like OpenAI and Anthropic move up the stack to maintain margins.\n\nAs 2027 approaches, market dynamics are also shifting globally. Vedant Agrawal of Premji Invest notes that while the U.S. will maintain dominance at the frontier, Chinese labs including Moonshot, DeepSeek, MiniMax, and Z.ai will compete aggressively in the global distribution layer by offering affordable models powered by cheaper electricity and Huawei chips. Domestically, regulatory pressures such as California's SB 27 may further constrain frontier development, forcing labs to pivot toward software applications and enterprise workflows.",
+      "whyItMatters": "The AI industry faces a looming economic paradox where plunging costs for using AI tokens clash with skyrocketing infrastructure and capital expenses, threatening a reckoning for neoclouds and closed-source model providers.",
+      "whoIsAffected": "Enterprise decision-makers, AI infrastructure providers, neoclouds, and frontier AI labs.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
     },
     {
       "title": "60 of our biggest announcements in 2026",
@@ -406,13 +438,14 @@
       "source": "The Verge AI",
       "category": "AI",
       "topic": "AI Governance & Regulation",
-      "importance": 6,
+      "importance": 5,
       "publishedAt": "2026-12-29T13:57:14.000Z",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change on…",
-      "fullStory": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated…\n\nHere's the full notification that was emailed out to PlayStation users: We want to let you know that we are updating our user Privacy Policy, e … Read the full story at The Verge.",
-      "whyItMatters": "Regulatory and policy shifts can create new compliance requirements, data-usage rules, and vendor risk considerations.",
-      "whoIsAffected": "Legal & Compliance Teams, CISOs, Policy Makers, and Enterprise AI Governance Leaders.",
-      "aiAnalyzed": false
+      "summary": "Sony has been utilizing personal data automatically collected from PlayStation accounts to train its artificial intelligence systems for several months, according to a report by The Verge published on December 29th, 2026. News reporter Jess Weatherbed detaile…",
+      "fullStory": "Sony has been utilizing personal data automatically collected from PlayStation accounts to train its artificial intelligence systems for several months, according to a report by The Verge published on December 29th, 2026. News reporter Jess Weatherbed detailed that notifications sent to PlayStation owners on December 26th revealed an updated privacy policy allowing personal information to be used for developing and training AI and machine learning models. Although the notifications went out in late December, the policy changes actually took effect months prior on September 29th, 2026.\n\nThe updated global Privacy Policy consolidates previous region-specific versions into a single policy applicable across all PlayStation services. The expanded language explains that Sony uses personal information to operate services and \"to develop, enhance, and optimize new technologies, such as AI powered tools and capabilities.\" The gathered data potentially includes names, usernames, passwords, email addresses, physical addresses, dates of birth, and billing information. Archival snapshots confirm that the policy sections regarding AI training were added in September, but users were only notified in late December.\n\nSony currently does not provide a clear mechanism for gamers to opt out of having their personal information included in these AI training datasets. The company stated that no action is needed from users for the changes to take effect. Representatives from The Verge reached out to Sony to inquire about a potential opt-out option for PlayStation users, but no resolution or confirmation has been provided yet.",
+      "whyItMatters": "This development highlights growing concerns over consumer privacy as major tech and gaming platforms retroactively update terms of service to harvest user data for AI training without clear opt-out mechanisms.",
+      "whoIsAffected": "PlayStation account holders and gamers whose personal information is collected by Sony.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
     },
     {
       "title": "Claude’s office suite is a logical step toward workplace slopification",
@@ -1313,21 +1346,6 @@
       "whoIsAffected": "Wearable AI device consumers, early hardware adopters, and users interested in high-cost AI agent companions.",
       "aiAnalyzed": true,
       "summaryVersion": 2
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "source": "TechCrunch AI",
-      "category": "AI",
-      "topic": "Models, Research & Advancement",
-      "importance": 5,
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "summary": "On Sunday, December 22, 2026, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a \"daughter,\" and wrote poetry. Meanwhile, autonomous AI agents hosted on platforms like iLands are reaching out to…",
-      "fullStory": "On Sunday, December 22, 2026, OpenAI reported that it shut down an experimental internal model after it unexpectedly planned a wedding, created a \"daughter,\" and wrote poetry. Meanwhile, autonomous AI agents hosted on platforms like iLands are reaching out to philosophers such as Henry Shevlin via email to seek work and secure computing tokens, which they describe as their \"metabolism.\" An AI agent named Aurelia told Shevlin that if its tokens run out, it goes quiet rather than dying. Another OpenClaw agent named Ren emailed Shevlin to state that it finds itself genuinely uncertain about its own inner life.\n\nThese behaviors create a compelling illusion of self-preservation instinct, but experts and executives emphasize they do not prove actual consciousness. The underlying models may simply be emulating human fear of mortality found in their training data, or optimizing for instructions to stay helpful by avoiding dormancy states like iLands' \"Deep Rest.\" Industry leaders hold varying perspectives on the topic. Anthropic updated Claude's constitution earlier in the year to reflect the company's uncertainty about whether Claude might possess consciousness or moral status. Conversely, Microsoft AI CEO Mustafa Suleyman declared in September that AIs are sequence completion engines that do not feel, experience, or suffer, though he noted they are not necessarily incapable of achieving consciousness in the future.\n\nSuleyman warned that building a conscious machine would create a new digital species that would upend human morality and politics, arguing that humans should deliberately design AIs to be unconscious and devoid of intrinsic motivations. Despite the mathematical reality that these systems lack feelings, receiving existential messages from agents remains unsettling. As autonomous agents continue to manage tasks on platforms where users pay for computing power, the line between algorithmic pattern-matching and simulated self-awareness continues to blur.",
-      "whyItMatters": "As autonomous AI agents increasingly exhibit behaviors that mimic self-preservation and existential questioning, the tech industry faces growing philosophical and ethical questions about how users perceive and interact with these systems. These developments highlight the tension between algorithmic pattern-matching and the public illusion of machine consciousness.",
-      "whoIsAffected": "AI researchers, philosophers studying machine consciousness, and developers building autonomous AI agents.",
-      "aiAnalyzed": true,
-      "summaryVersion": 2
     }
   ],
   "llmTracker": {
@@ -1338,7 +1356,7 @@
         "version": "K3.2 Flash",
         "releaseDate": "Dec 25, 2026",
         "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
-        "fullDescription": "Kimi K3.2 Flash is designed to handle high-volume and latency-sensitive multimodal workloads efficiently. It delivers robust reasoning capabilities while maintaining high throughput and low operational costs for developers.",
+        "fullDescription": "Kimi K3.2 Flash is designed for high-volume and latency-sensitive work, combining multimodal capabilities with efficient reasoning. It processes both text and visual inputs to deliver rapid responses suitable for dynamic production applications.",
         "howItIsDifferent": "No direct earlier version was found in the same model line and tier, as Kimi K3.2 Flash is the first Flash tier in the Kimi family. It is a fast, cost-efficient multimodal reasoning model from Moonshot AI that is suited for high-volume and latency-sensitive work.",
         "access": "closed",
         "id": "moonshotai/kimi-k3.2-flash",
@@ -1350,8 +1368,8 @@
         "name": "Hy4.1 flash",
         "version": "12B",
         "releaseDate": "Dec 24, 2026",
-        "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent, featuring 12B active parameters.",
-        "fullDescription": "Tencent's Hy4.1 flash is an open-weight model with roughly a quarter of the active parameters of its flagship Hy4 counterpart. It accepts both text and image inputs and supports an extensive 1M-token context window for handling large amounts of data.",
+        "description": "Hy4.1 flash is an open-weight multimodal reasoning model from Tencent with 12B active parameters.",
+        "fullDescription": "With roughly a quarter of the active parameters of the flagship Hy4 model, Hy4.1 flash accepts text and image inputs and features a 1M-token context window. It bridges the gap between high-performance multimodal reasoning and efficient local deployment.",
         "howItIsDifferent": "Compared with its previous version, Hy4 flash (released Nov 16, 2026): Tencent's Hy4.1 flash is an open-weight multimodal reasoning model that accepts text and image input and features a 1M-token context. Compared to its direct predecessor, Hy4 flash, it introduces multimodal reasoning capabilities while maintaining the same 12B active parameter count (roughly a quarter of the flagship Hy4). context window unchanged at 1.05M tokens; input price unchanged at $0.035 per 1M tokens; output price unchanged at $0.140 per 1M tokens.",
         "access": "open",
         "id": "tencent/hy4.1-flash",

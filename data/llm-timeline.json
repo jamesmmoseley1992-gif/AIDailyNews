@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:43:11.827Z",
+  "generatedAt": "2026-12-29T21:09:52.584Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -1221,8 +1221,8 @@
       "description": "GLM 5.2 is a large-scale reasoning model from Z.ai. It supports text input and output with a 1M-token context window, and is suited for long-horizon agent workflows, project-level software engineering, and complex multi-step automation.\n\nReasoning efforts `high` and `xhigh` are supported; `xhigh` maps to max reasoning. It is particularly strong at coding and tool use across long-running tasks, able to maintain engineering context and follow standards consistently through a full development workflow, from requirements to multi-platform deployment, in a single task.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.62,
-      "outputPerM": 2.42,
+      "inputPerM": 0.065,
+      "outputPerM": 5.2,
       "previous": {
         "id": "z-ai/glm-5.1",
         "name": "GLM 5.1",
@@ -1238,11 +1238,11 @@
         },
         "input": {
           "from": 1.95,
-          "to": 0.62
+          "to": 0.065
         },
         "output": {
           "from": 6.2,
-          "to": 2.42
+          "to": 5.2
         }
       }
     },
@@ -1883,11 +1883,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.62,
+          "from": 0.065,
           "to": 0.45
         },
         "output": {
-          "from": 2.42,
+          "from": 5.2,
           "to": 2
         }
       }
