@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:09:52.584Z",
+  "generatedAt": "2026-12-30T01:17:27.503Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -540,8 +540,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function calling, and multilingual support across 140+ languages. Strong on coding, reasoning, and document understanding tasks. Apache 2.0 license.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.103,
-      "outputPerM": 0.173,
+      "inputPerM": 0.083,
+      "outputPerM": 0.139,
       "previous": {
         "id": "google/gemma-3-27b-it",
         "name": "Gemma 3 27B",
@@ -557,11 +557,11 @@
         },
         "input": {
           "from": 0.08,
-          "to": 0.103
+          "to": 0.083
         },
         "output": {
           "from": 0.45,
-          "to": 0.173
+          "to": 0.139
         }
       }
     },
@@ -750,7 +750,7 @@
       "description": "DeepSeek V4 Pro is a large-scale Mixture-of-Experts model from DeepSeek with 1.6T total parameters and 49B activated parameters, supporting a 1M-token context window. It is designed for advanced reasoning, coding, and long-horizon agent workflows, with strong performance across knowledge, math, and software engineering benchmarks.\n\nBuilt on the same architecture as DeepSeek V4 Flash, it introduces a hybrid attention system for efficient long-context processing. Reasoning efforts high and xhigh are supported; xhigh maps to max reasoning. It is well suited for complex workloads such as full-codebase analysis, multi-step automation, and large-scale information synthesis, where both capability and efficiency are critical",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.879,
+      "inputPerM": 0.89,
       "outputPerM": 1.507,
       "previous": {
         "id": "deepseek/deepseek-v3.2",
@@ -767,7 +767,7 @@
         },
         "input": {
           "from": 0.26,
-          "to": 0.879
+          "to": 0.89
         },
         "output": {
           "from": 0.38,
@@ -1743,7 +1743,7 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.879,
+          "from": 0.89,
           "to": 1.32
         },
         "output": {
@@ -1867,8 +1867,8 @@
       "description": "GLM-5.3 is a large-scale reasoning model from Z.ai, built for complex software engineering and long-horizon agent tasks. It supports text input and output with a 1M-token context window, and improves on GLM-5.2 in coding and in the balance between performance and token efficiency.\n\nReasoning is always on and cannot be disabled. Reasoning efforts `low`, `high`, and `max` are supported; `max` is the default.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.45,
-      "outputPerM": 2,
+      "inputPerM": 0.077,
+      "outputPerM": 1.554,
       "previous": {
         "id": "z-ai/glm-5.2",
         "name": "GLM 5.2",
@@ -1884,11 +1884,11 @@
         },
         "input": {
           "from": 0.065,
-          "to": 0.45
+          "to": 0.077
         },
         "output": {
           "from": 5.2,
-          "to": 2
+          "to": 1.554
         }
       }
     },
@@ -2408,11 +2408,11 @@
           "to": 1000000
         },
         "input": {
-          "from": 0.45,
+          "from": 0.077,
           "to": 1.68
         },
         "output": {
-          "from": 2,
+          "from": 1.554,
           "to": 5.28
         }
       }
@@ -2724,8 +2724,8 @@
       "description": "MiniMax-M3.1-Flash is a multimodal model from MiniMax. Compared with M3, it delivers significant improvements across multiple benchmarks, particularly in complex agentic tasks, coding, and cybersecurity. It is built for complex, multi-step co-work automation, understanding real codebases, fixing bugs, and building features, and visual understanding and creation, including frontend and presentation creation. It is an open-weight mixture-of-experts model with 23B active / 428B total parameters.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.075,
-      "outputPerM": 0.3,
+      "inputPerM": 0.15,
+      "outputPerM": 0.6,
       "previous": {
         "id": "minimax/minimax-m3",
         "name": "MiniMax M3",
@@ -2741,11 +2741,11 @@
         },
         "input": {
           "from": 0.3,
-          "to": 0.075
+          "to": 0.15
         },
         "output": {
           "from": 1.2,
-          "to": 0.3
+          "to": 0.6
         }
       }
     },
@@ -3333,11 +3333,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.45,
+          "from": 0.077,
           "to": 1.4
         },
         "output": {
-          "from": 2,
+          "from": 1.554,
           "to": 4.4
         }
       }
@@ -3457,8 +3457,8 @@
       "description": "DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. It can call tools in parallel, so an agent can gather results from independent tasks in fewer rounds. DeepSeek reports shorter completion times than [Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) on multi-step coding and terminal tasks at similar output lengths.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.015,
-      "outputPerM": 0.06,
+      "inputPerM": 0.3,
+      "outputPerM": 1.2,
       "previous": {
         "id": "deepseek/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017",
@@ -3474,11 +3474,11 @@
         },
         "input": {
           "from": 0.04,
-          "to": 0.015
+          "to": 0.3
         },
         "output": {
           "from": 0.3,
-          "to": 0.06
+          "to": 1.2
         }
       }
     },
