@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T20:42:36.037Z",
+  "lastUpdated": "2026-12-31T20:52:56.901Z",
   "meta": {
     "schedule": "Twice daily at 8:00 AM & 2:00 PM US Central (CST)",
     "windowDays": 7,
@@ -127,6 +127,35 @@
     ]
   },
   "items": [
+    {
+      "title": "AI/SI and Employee Privacy: Navigating California’s Automated Decision-Making Technology Regulations and Beyond - Snell & Wilmer",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZm00dV9qX1ppZ0JKWTFOT01jWjl3VHhxc29vNGxncEcxc01Ma05TamhoZDhOM1lGY0hpZUxtMF93cElCdjNHbEhqS3RIUDZ0dEV6UFYybVVib2EtWVByZTNlMHNBdzdscXk2ZHBnVXQ0Vkg5LVV6dXM5VUZhWXJjSmFxOUVCM1ZSYnh3aTVlY3ZWUW5Dd3poZ3JhTC1UYnpfcU41VkpPM0tDNFdTVGhhVm03VEo3MkQ3SElWNkN4UlB4eXM1S1dRbmhTalJMZGV3aHgyY09QQ3o0S2Va?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "AI Governance & Regulation",
+      "importance": 5,
+      "publishedAt": "2026-12-31T20:45:19.000Z",
+      "summary": "Snell & Wilmer published an article discussing the intersection of artificial intelligence and synthetic intelligence (AI/SI) with employee privacy. The piece specifically focuses on navigating California’s Automated Decision-Making Technology (ADMT) regulati…",
+      "fullStory": "Snell & Wilmer published an article discussing the intersection of artificial intelligence and synthetic intelligence (AI/SI) with employee privacy. The piece specifically focuses on navigating California’s Automated Decision-Making Technology (ADMT) regulations and the broader implications for workplace privacy.\n\nThe publication highlights the legal and compliance considerations that employers must address when deploying automated systems in the workplace. As states begin to introduce specific regulatory frameworks for automated decision-making, organizations face new compliance obligations regarding employee data and monitoring.\n\nLegal experts and compliance teams are monitoring these regulatory developments closely to ensure their automated tools align with emerging privacy mandates. The guidance aims to help businesses adapt to California's strict oversight and prepare for similar rules in other jurisdictions.",
+      "whyItMatters": "As states like California enact stringent Automated Decision-Making Technology regulations, employers must navigate complex compliance requirements regarding employee privacy and automated monitoring.",
+      "whoIsAffected": "Employers, legal compliance teams, and HR professionals operating in California and other jurisdictions with emerging AI workplace regulations.",
+      "aiAnalyzed": true,
+      "summaryVersion": 2
+    },
+    {
+      "title": "AI Hardware Devices Could Take Center Stage in 2027 - PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcHByR1BYZFVyb2lXa2ZtdEpBbG45QlN6ZWk0WVl5LWZaTUNQN1hUVkt5RnlTNHFpck94dTBYa1hvSmZLR2lwVUhiaVpzMDYya2JwNGhBdWphZXVUaXlWaHFSU2laSzNpT0lseWpmZl9rM1dneHVjd29CZUtKWXRtUFN0V3pjQlo1NmN6cFhsQWR0M2lDalNtMzBUcDVCdlFRbW1VZVkwYXpJcFdzeUE?oc=5",
+      "source": "Google News AI",
+      "category": "AI",
+      "topic": "Models, Research & Advancement",
+      "importance": 5,
+      "publishedAt": "2026-12-31T20:44:54.000Z",
+      "summary": "AI Hardware Devices Could Take Center Stage in 2027 PYMNTS.com",
+      "fullStory": "AI Hardware Devices Could Take Center Stage in 2027 PYMNTS.",
+      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
+      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
+      "aiAnalyzed": false
+    },
     {
       "title": "How AI Could Make Government Budgeting Better: News Article - Independent Institute",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQR1VBWGJmazdLb1R1LTJ0eDEzdHZxTE5qZGRtTUQ0Z0ZOQTNiYnM0SVdIZ0VOR1pmR1lUU2VOOWdiTlBlRDhubzIzTnFtVVRuckFnck91NUo5U29rUndlZ3Z5Snc0TWhHR2xUSktXSE01SGNLVFdzYTZaMUtaOXA4YUxGTVk?oc=5",
@@ -266,20 +295,6 @@
       "publishedAt": "2026-12-31T19:20:59.000Z",
       "summary": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Reuters",
       "fullStory": "FAA finalizes deal for potential 10% stake in AI startup Air Space Intelligence, WSJ reports Reuters",
-      "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
-      "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
-      "aiAnalyzed": false
-    },
-    {
-      "title": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio - Tom's Hardware",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQdWtwR1NQX1ZYTzRpeDBRYVJ4VnBwTW9aRnNhSENQS3BBOGpVaHNsaV9ucm5DY1dHR0UzcTdfQW1aRDkyYW5FMmNOeEdJMVhGcjEyWHQ2XzBFTXQtWGlNODd1SGI5a1oyWl9CdEl3TF9scEF6cFZFTmdUTTFFYmRvUW9jUjlLX3NsX0UyRl93emlOUjI4ZzNIc1E4eGhnVEVzcVAzY2xmMmJJVFU3SFdYR2FCSHdYeC1HZGh3aTg5MEhyLVdfYnVzdFhTZEdKR0NWRzZxYm1lNlB1YUJkSFpackVxX21JU3hPUjllemZWX0dTc0UySXdkRHNTeC1CUWFmcWZxQ1l2OV9tQnRFVHhjbUJyMmJ2bl9FNlJ5TkRGNHdmcm82T2kxTFhQbw?oc=5",
-      "source": "Google News AI",
-      "category": "AI",
-      "topic": "Models, Research & Advancement",
-      "importance": 5,
-      "publishedAt": "2026-12-31T19:07:12.000Z",
-      "summary": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio Tom's Hardware",
-      "fullStory": "Meta’s AI chief apologizes for calling humans ‘so stupid’ and saying AI giants will hollow out the economy — apology comes after backlash from leaked audio Tom's Hardware",
       "whyItMatters": "Tracks fast-moving model capabilities, releases, and research shaping how AI is built and deployed.",
       "whoIsAffected": "AI Builders, ML Engineers, Researchers, and Product Teams evaluating new models.",
       "aiAnalyzed": false
@@ -1205,10 +1220,10 @@
       {
         "company": "MoonshotAI",
         "name": "Kimi K3.2 Flash",
-        "version": "3.2 Flash",
+        "version": "K3.2 Flash",
         "releaseDate": "Dec 25, 2026",
         "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
-        "fullDescription": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model developed by Moonshot AI, representing the first Flash tier in the Kimi product family. It is specifically designed to handle high-volume and latency-sensitive tasks efficiently while maintaining strong reasoning and multimodal capabilities. The model is well-suited for applications requiring rapid response times without sacrificing analytical depth.",
+        "fullDescription": "Kimi K3.2 Flash is designed for high-volume and latency-sensitive work, offering robust multimodal capabilities combined with advanced reasoning. It delivers quick response times and efficient processing for a wide variety of daily tasks and data analysis needs.",
         "howItIsDifferent": "No direct earlier version was found in the same model line and tier, as Kimi K3.2 Flash is the first Flash tier in the Kimi family. It is a fast, cost-efficient multimodal reasoning model from Moonshot AI that is suited for high-volume and latency-sensitive work.",
         "access": "closed",
         "id": "moonshotai/kimi-k3.2-flash",
