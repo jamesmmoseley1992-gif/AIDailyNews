@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:20:51.972Z",
+  "generatedAt": "2027-01-01T14:06:40.927Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -540,8 +540,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function calling, and multilingual support across 140+ languages. Strong on coding, reasoning, and document understanding tasks. Apache 2.0 license.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.079,
-      "outputPerM": 0.132,
+      "inputPerM": 0.059,
+      "outputPerM": 0.098,
       "previous": {
         "id": "google/gemma-3-27b-it",
         "name": "Gemma 3 27B",
@@ -557,11 +557,11 @@
         },
         "input": {
           "from": 0.08,
-          "to": 0.079
+          "to": 0.059
         },
         "output": {
           "from": 0.45,
-          "to": 0.132
+          "to": 0.098
         }
       }
     },
@@ -1518,8 +1518,8 @@
       "description": "Gemini 3.6 Flash is a high-efficiency model from Google for coding, agentic workflows, and web and app development. It is designed to produce polished outputs with fewer unnecessary edits and less hedging, while reducing token use and the number of model calls needed to complete a task.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
       "previous": {
         "id": "google/gemini-3.5-flash",
         "name": "Gemini 3.5 Flash",
@@ -1535,11 +1535,11 @@
         },
         "input": {
           "from": 1.5,
-          "to": 0.75
+          "to": 1.5
         },
         "output": {
           "from": 9,
-          "to": 3.75
+          "to": 7.5
         }
       }
     },
@@ -1832,8 +1832,8 @@
       "description": "Gemini 3.7 Flash is a multimodal model from Google for fast agentic workflows, coding, and complex multi-step reasoning. It is designed for tasks that require responsive performance and reliable multi-step problem solving.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.75,
-      "outputPerM": 3.75,
+      "inputPerM": 1.5,
+      "outputPerM": 7.5,
       "previous": {
         "id": "google/gemini-3.6-flash",
         "name": "Gemini 3.6 Flash",
@@ -1848,12 +1848,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.75,
-          "to": 0.75
+          "from": 1.5,
+          "to": 1.5
         },
         "output": {
-          "from": 3.75,
-          "to": 3.75
+          "from": 7.5,
+          "to": 7.5
         }
       }
     },
@@ -2007,8 +2007,8 @@
       "description": "Gemini 3.8 Flash is Google's most intelligent Flash model with significant gains from 3.7 Flash across software engineering, agentic tasks, and multi-step reasoning.",
       "descriptionFull": false,
       "contextLength": 1048576,
-      "inputPerM": 0.825,
-      "outputPerM": 4.125,
+      "inputPerM": 1.65,
+      "outputPerM": 8.25,
       "previous": {
         "id": "google/gemini-3.7-flash",
         "name": "Gemini 3.7 Flash",
@@ -2023,12 +2023,12 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.75,
-          "to": 0.825
+          "from": 1.5,
+          "to": 1.65
         },
         "output": {
-          "from": 3.75,
-          "to": 4.125
+          "from": 7.5,
+          "to": 8.25
         }
       }
     },
@@ -2147,8 +2147,8 @@
       "description": "DeepSeek V4.1 Flash is a sparse mixture-of-experts model from DeepSeek, and the first built on the company's Causal Encoder-Decoder (CED) architecture. It activates 8B parameters on input and 16B on output from a 552B-parameter backbone, an asymmetric split that keeps per-token compute low relative to the model's total size. Image understanding is native to the architecture, with visual and text embeddings trained jointly from the start of pre-training rather than added afterward as in the earlier experimental [V4 Flash Vision Exp](https://openrouter.ai/deepseek/deepseek-v4-flash-vision-exp).\n\nIt is suited for coding, terminal, and computer-use agents, along with long-horizon tasks that must run to completion across many steps and long-context analysis. Compressed KV caching cuts cache memory to roughly a quarter of the previous Flash generation, significantly reducing costs on agentic workloads. DeepSeek positions it as the cost-efficient tier of the V4.1 family and reports that it exceeds [V4 Pro](https://openrouter.ai/deepseek/deepseek-v4-pro-0813) on performance, speed, and task completion time.",
       "descriptionFull": true,
       "contextLength": 1048576,
-      "inputPerM": 0.05,
-      "outputPerM": 0.24,
+      "inputPerM": 0.13,
+      "outputPerM": 0.59,
       "previous": {
         "id": "deepseek/deepseek-v4-flash-0731",
         "name": "DeepSeek V4 Flash 0731",
@@ -2164,11 +2164,11 @@
         },
         "input": {
           "from": 0.06,
-          "to": 0.05
+          "to": 0.13
         },
         "output": {
           "from": 0.18,
-          "to": 0.24
+          "to": 0.59
         }
       }
     },
@@ -2705,11 +2705,11 @@
           "to": 1048576
         },
         "input": {
-          "from": 0.05,
+          "from": 0.13,
           "to": 0.04
         },
         "output": {
-          "from": 0.24,
+          "from": 0.59,
           "to": 0.3
         }
       }
