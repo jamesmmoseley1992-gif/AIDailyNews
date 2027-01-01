@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T20:42:28.225Z",
+  "generatedAt": "2027-01-01T21:16:27.164Z",
   "windowMonths": 12,
   "providers": [
     {
@@ -540,8 +540,8 @@
       "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function calling, and multilingual support across 140+ languages. Strong on coding, reasoning, and document understanding tasks. Apache 2.0 license.",
       "descriptionFull": true,
       "contextLength": 262144,
-      "inputPerM": 0.029,
-      "outputPerM": 0.049,
+      "inputPerM": 0.059,
+      "outputPerM": 0.098,
       "previous": {
         "id": "google/gemma-3-27b-it",
         "name": "Gemma 3 27B",
@@ -557,11 +557,11 @@
         },
         "input": {
           "from": 0.08,
-          "to": 0.029
+          "to": 0.059
         },
         "output": {
           "from": 0.45,
-          "to": 0.049
+          "to": 0.098
         }
       }
     },
